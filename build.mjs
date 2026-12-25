@@ -1,0 +1,6 @@
+import { mkdir, copyFile, readdir } from 'node:fs/promises';
+import { build } from 'esbuild';
+await mkdir('dist/icons', {recursive:true});
+for(const file of ['index.html','manifest.webmanifest','sw.js','auth.css']) await copyFile(file,'dist/'+file);
+for(const file of await readdir('icons')) if(file.endsWith('.png')) await copyFile('icons/'+file,'dist/icons/'+file);
+await build({entryPoints:['auth-client.mjs'],bundle:true,minify:true,format:'esm',platform:'browser',outfile:'dist/auth-client.js',target:['es2020'],external:['next/headers']});

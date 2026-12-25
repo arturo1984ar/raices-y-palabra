@@ -56,9 +56,33 @@ h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.04em}
 .install-guide .btn{margin-top:6px}
 @media(max-width:800px){.top-actions{gap:6px}.install-btn{font-size:.77rem;padding:7px 9px}.crumb{min-width:0;flex:1}.top{gap:8px}}
 </style>
+<link rel="stylesheet" href="/auth.css">
 </head>
 <body>
-<div class="app">
+<section id="authGate" class="auth-gate" aria-labelledby="authTitle">
+  <div class="auth-intro">
+    <div class="auth-brand"><span lang="he" dir="rtl">תנ״ך</span><div>Raíces y Palabra<small>Escuela bíblica</small></div></div>
+    <div class="auth-edition"><p class="label">FORMACIÓN BÍBLICA</p><h1>Volver a las raíces.<br>Descubrir la Palabra.</h1><p>Un itinerario de estudio para profundizar las Escrituras desde la tradición judía y la fe católica.</p><div class="auth-facts"><span>48 unidades</span><span>336 sesiones</span><span>A tu ritmo</span></div></div>
+  </div>
+  <div class="auth-column"><div class="auth-card">
+    <div class="label">TU ESPACIO DE ESTUDIO</div>
+    <h2 id="authTitle">Bienvenido</h2><p id="authSubtitle">Iniciá sesión para continuar tu recorrido.</p>
+    <div id="authMessage" role="status" aria-live="polite">Comprobando tu sesión…</div>
+    <form id="authForm" hidden>
+      <label id="nameLabel" for="authName" hidden>Nombre</label><input id="authName" autocomplete="name" maxlength="100" hidden>
+      <label id="emailLabel" for="authEmail">Correo electrónico</label><input id="authEmail" type="email" autocomplete="email" maxlength="254" required placeholder="tu@correo.com">
+      <label id="passwordLabel" for="authPassword">Contraseña</label><input id="authPassword" type="password" autocomplete="current-password" required placeholder="Tu contraseña">
+      <label id="confirmLabel" for="authConfirm" hidden>Repetí la contraseña</label><input id="authConfirm" type="password" autocomplete="new-password" hidden>
+      <button id="authSubmit" class="btn auth-primary" type="submit">Iniciar sesión</button>
+    </form>
+    <button id="authGoogle" type="button" class="btn secondary auth-primary" hidden>Continuar con Google</button>
+    <div id="authLinks" class="auth-links" hidden><button id="authSwitch" type="button">Crear cuenta</button><button id="forgotPassword" type="button">¿Olvidaste tu contraseña?</button></div>
+    <button id="authRetry" class="btn secondary auth-primary" hidden type="button">Reintentar conexión</button>
+    <p class="auth-privacy">Tu correo y tus avances pertenecen a tu cuenta. Tus apuntes no se publican ni se muestran a otros estudiantes. Evitá guardar información sensible en el cuaderno.</p>
+    <noscript>Activá JavaScript para iniciar sesión y estudiar.</noscript>
+  </div></div>
+</section>
+<div class="app" id="schoolApp" hidden>
 <aside class="sidebar">
   <div class="identity"><div class="mark" lang="he" dir="rtl">תנ״ך</div><div><strong>Raíces y Palabra</strong><span>Escuela bíblica</span></div></div>
   <nav class="nav" aria-label="Navegación principal">
@@ -72,14 +96,20 @@ h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.04em}
   <div class="aside-bottom">Ritmo libre de aprendizaje
     <button data-action="export">Descargar copia de progreso</button>
     <button data-action="import">Restaurar copia</button>
-    <small style="color:#c4cec6">Los datos se guardan en este navegador.</small>
+    <small style="color:#c4cec6">Tu progreso se sincroniza con tu cuenta cuando hay conexión.</small>
   </div>
 </aside>
 <main class="main">
-  <header class="top"><div class="crumb" id="crumb">Escuela bíblica / Inicio</div><div class="top-actions"><div class="pill" id="topProgress">0 / 336 sesiones</div><button id="installApp" class="install-btn" type="button" hidden>Instalar app</button></div></header>
+  <header class="top"><div class="crumb" id="crumb">Escuela bíblica / Inicio</div><div class="top-actions"><div class="pill" id="topProgress">0 / 336 sesiones</div><button id="installApp" class="install-btn" type="button" hidden>Instalar app</button><button id="accountButton" type="button" class="account-btn" aria-label="Mi cuenta">Mi cuenta</button></div></header>
+  <div id="syncStrip" class="sync-strip" role="status"><span id="syncStatus">Preparando sincronización…</span><button id="syncRetry" type="button" hidden>Reintentar</button></div>
   <section class="page" id="view" aria-live="polite"></section>
 </main>
 </div>
+<dialog id="accountDialog" class="account-dialog" aria-labelledby="accountTitle">
+<h2 id="accountTitle">Mi cuenta</h2><p id="accountName"></p><p id="accountEmail"></p><p id="accountStatus"></p>
+<div class="actions"><button type="button" class="btn secondary" id="accountSync">Sincronizar ahora</button><button type="button" class="btn secondary" data-action="export">Descargar copia</button><button type="button" class="btn secondary" id="accountLegacy" hidden>Importar avances anteriores</button><button type="button" class="btn" id="accountLogout">Cerrar sesión</button><button type="button" class="btn secondary" id="accountClose">Volver</button></div>
+</dialog>
+<dialog id="conflictDialog" class="account-dialog" aria-labelledby="conflictTitle"><h2 id="conflictTitle">Hay dos versiones de tus avances</h2><p>Otra sesión modificó el progreso. Se conservará tu copia en este dispositivo hasta que elijas. Descargala antes de reemplazarla.</p><div class="actions"><button type="button" class="btn secondary" data-action="export">Descargar copia local</button><button type="button" class="btn" id="conflictCloud">Usar versión de la nube</button><button type="button" class="btn secondary" id="conflictLocal">Guardar mi versión local</button><button type="button" class="btn secondary" id="conflictLater">Decidir después</button></div></dialog>
 <div id="toastRoot" role="status"></div>
 <input type="file" id="importFile" accept="application/json,.json" hidden>
 <dialog id="copyDialog"><h2>Trabajo preparado</h2><p>Copiá el texto y compartilo con tu tutor para recibir una devolución.</p><textarea id="copyText" readonly></textarea><div class="actions"><button class="btn" id="selectCopy">Seleccionar texto</button><button class="btn secondary" id="closeCopy">Cerrar</button></div></dialog>
@@ -686,9 +716,10 @@ const classOneHTML=`
 const STORAGE="raices-palabra.v1";
 const clone=o=>JSON.parse(JSON.stringify(o)), blank=()=>({version:1,last:{unit:1,session:1},sessions:{},evaluations:{},answers:{},journal:[],vocabulary:clone(initialVocabulary),connections:clone(initialConnections),timer:null});
 let storageProblem=false;
-function norm(x){if(!x||x.version!==1||typeof x!=="object"||!x.sessions||!x.evaluations||!Array.isArray(x.journal)||!Array.isArray(x.vocabulary)||!Array.isArray(x.connections))throw new Error("Formato de copia no compatible");let d=blank();d.last={unit:Math.min(48,Math.max(1,Number(x.last?.unit)||1)),session:Math.min(7,Math.max(1,Number(x.last?.session)||1))};for(const [k,v] of Object.entries(x.sessions)){if(/^(?:[1-9]|[1-3][0-9]|4[0-8])-[1-7]$/.test(k)&&v&&typeof v==="object")d.sessions[k]={minutes:Math.max(0,Math.min(100000,Number(v.minutes)||0)),done:!!v.done,notes:String(v.notes||"")};}for(const [k,v] of Object.entries(x.evaluations)){if(Number(k)>=1&&Number(k)<=48&&v&&typeof v==="object")d.evaluations[k]={grade:v.grade===""||v.grade==null?"":Math.min(100,Math.max(0,Number(v.grade)||0)),submitted:!!v.submitted};}if(x.answers&&typeof x.answers==="object")for(const [k,v] of Object.entries(x.answers))if(Array.isArray(v))d.answers[k]=v.map(a=>String(a||"")).slice(0,5);const arr=(items,keys)=>items.filter(v=>v&&typeof v==="object").slice(0,2000).map(v=>Object.fromEntries(keys.map(k=>[k,String(v[k]??"")])));d.journal=arr(x.journal,["date","unit","note"]);d.vocabulary=arr(x.vocabulary,["original","word","language","meaning","context","status"]);d.connections=arr(x.connections,["at","nt","type","jewish","christian","evidence"]);if(x.timer&&/^(?:[1-9]|[1-3][0-9]|4[0-8])-[1-7]$/.test(x.timer.key)&&Number.isFinite(x.timer.start)&&x.timer.start<=Date.now())d.timer={key:x.timer.key,start:x.timer.start};return d;}
+function norm(x){if(!x||x.version!==1||typeof x!=="object"||!x.sessions||!x.evaluations||!Array.isArray(x.journal)||!Array.isArray(x.vocabulary)||!Array.isArray(x.connections))throw new Error("Formato de copia no compatible");let d=blank();d.last={unit:Math.min(48,Math.max(1,Math.trunc(Number(x.last?.unit))||1)),session:Math.min(7,Math.max(1,Math.trunc(Number(x.last?.session))||1))};for(const [k,v] of Object.entries(x.sessions)){if(/^(?:[1-9]|[1-3][0-9]|4[0-8])-[1-7]$/.test(k)&&v&&typeof v==="object")d.sessions[k]={minutes:Math.max(0,Math.min(100000,Number(v.minutes)||0)),done:!!v.done,notes:String(v.notes||"")};}for(const [k,v] of Object.entries(x.evaluations)){if(/^(?:[1-9]|[1-3][0-9]|4[0-8])$/.test(k)&&v&&typeof v==="object")d.evaluations[k]={grade:v.grade===""||v.grade==null?"":Math.min(100,Math.max(0,Number(v.grade)||0)),submitted:!!v.submitted};}if(x.answers&&typeof x.answers==="object")for(const [k,v] of Object.entries(x.answers))if(/^(?:[1-9]|[1-3][0-9]|4[0-8])$/.test(k)&&Array.isArray(v))d.answers[k]=v.map(a=>String(a||"")).slice(0,5);const arr=(items,keys)=>items.filter(v=>v&&typeof v==="object").slice(0,2000).map(v=>Object.fromEntries(keys.map(k=>[k,String(v[k]??"")])));d.journal=arr(x.journal,["date","unit","note"]);d.vocabulary=arr(x.vocabulary,["original","word","language","meaning","context","status"]);d.connections=arr(x.connections,["at","nt","type","jewish","christian","evidence"]);if(x.timer&&/^(?:[1-9]|[1-3][0-9]|4[0-8])-[1-7]$/.test(x.timer.key)&&Number.isFinite(x.timer.start)&&x.timer.start<=Date.now())d.timer={key:x.timer.key,start:x.timer.start};return d;}
 let state=blank();try{const v=localStorage.getItem(STORAGE);if(v)state=norm(JSON.parse(v));}catch(e){storageProblem=true}
-function save(){try{localStorage.setItem(STORAGE,JSON.stringify(state));storageProblem=false;}catch(e){storageProblem=true;}updateTop();}
+let activeStorage=STORAGE, accountSave=null;
+function save(){try{if(activeStorage)localStorage.setItem(activeStorage,JSON.stringify(state));storageProblem=false;}catch(e){storageProblem=true;}updateTop();if(accountSave)accountSave(clone(state));}
 let page="inicio",search="",filter="all",openModule=1,notebookTab="notas",libraryTab="Todas",current={...state.last};
 const root=document.getElementById("view"), escape=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>Number(n).toLocaleString("es-AR",{maximumFractionDigits:1}), unit=id=>course[id-1], key=(u,s)=>u+"-"+s, get=(u,s)=>state.sessions[key(u,s)]||{minutes:0,done:false,notes:""};
@@ -737,6 +768,17 @@ document.addEventListener("change",e=>{const t=e.target;if(t.id==="filter"){filt
 document.addEventListener("toggle",e=>{if(e.target.matches(".module")&&e.target.open){openModule=Number(e.target.querySelector("summary").dataset.module)}},true);
 document.addEventListener("submit",e=>{let f=e.target;if(!["journalForm","vocabForm","conForm"].includes(f.id))return;e.preventDefault();if(f.id==="journalForm"){const n=document.getElementById("jNote").value.trim();if(!n){toast("Escribí una nota.");return}state.journal.push({date:new Date().toLocaleDateString("es-AR"),unit:document.getElementById("jUnit").value,note:n})}else{const d=Object.fromEntries(new FormData(f));if(f.id==="vocabForm")state.vocabulary.push({...d,status:"Por revisar"});else state.connections.push(d);}save();render();toast("Guardado en tu cuaderno.")});
 document.getElementById("importFile").addEventListener("change",async e=>{let f=e.target.files[0];if(!f)return;try{const d=norm(JSON.parse(await f.text()));if(!confirm("¿Reemplazar el progreso actual con esta copia?"))return;state=d;current={...state.last};save();render();toast("Copia restaurada.");}catch(err){toast("No se pudo restaurar: "+err.message)}finally{e.target.value=""}});
+// La interfaz de cuenta controla el acceso y separa el almacenamiento de cada identidad.
+window.RaicesApp={
+  legacy(){try{const r=localStorage.getItem(STORAGE);return r?norm(JSON.parse(r)):null}catch{return null}},
+  loadAccount(id){activeStorage=id?STORAGE+".account."+encodeURIComponent(id):null;accountSave=null;state=blank();let found=false;try{const raw=activeStorage&&localStorage.getItem(activeStorage);if(raw){state=norm(JSON.parse(raw));found=true}}catch{storageProblem=true}current={...state.last};page="inicio";search="";filter="all";openModule=unit(current.unit).module;notebookTab="notas";libraryTab="Todas";render();return found?clone(state):null},
+  snapshot(){return clone(state)},
+  replace(value){state=norm(value);current={...state.last};const handler=accountSave;accountSave=null;save();accountSave=handler;render()},
+  onSave(handler){accountSave=handler},
+  isLegacyMeaningful(value){return !!value&&(JSON.stringify(value)!==JSON.stringify(blank()))},
+  backup
+};
 render();
 </script>
+<script type="module" src="/auth-client.js"></script>
 </body></html>

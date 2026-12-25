@@ -1,0 +1,28 @@
+{
+  "name": "raices-y-palabra",
+  "version": "3.0.0",
+  "description": "Aplicación web personal de estudio bíblico con un programa de 48 unidades, 7 sesiones orientativas por unidad (336 en total), método judío-cristiano y ritmo libre. La clase inicial está desarrollada; el resto del programa contiene guías de estudio, lecturas, preguntas de investigación y trabajos, que se podrán profundizar progresivamente.",
+  "main": "sw.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/app.test.cjs && node tests/pwa.test.cjs && node --test tests/progress.test.mjs",
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@netlify/database": "^2.0.6",
+    "@netlify/identity": "^2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

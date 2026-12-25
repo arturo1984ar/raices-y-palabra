@@ -36,7 +36,7 @@ vm.runInContext(read('sw.js'),context);
 (async()=>{
  let promise;
  handlers.install({waitUntil:p=>{promise=p}});await promise;
- assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.equal(entries.size,7);
+ assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.equal(entries.size,9);
  handlers.activate({waitUntil:p=>{promise=p}});await promise;
  assert.ok(claimed);assert.deepEqual(deleted,['raices-y-palabra-shell-v0']);
  const request={url:'https://demo.test/?utm_source=test',method:'GET',mode:'navigate'};

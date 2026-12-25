@@ -1,5 +1,5 @@
 [build]
-  command = "mkdir -p dist/icons && cp index.html manifest.webmanifest sw.js dist/ && cp icons/*.png dist/icons/"
+  command = "npm run build"
   publish = "dist"
 
 [[headers]]
@@ -13,3 +13,15 @@
   [headers.values]
     Cache-Control = "no-cache"
     Service-Worker-Allowed = "/"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Cache-Control = "private, no-store"
