@@ -503,6 +503,18 @@ h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.04em}
 ]</script>
 <script>
 "use strict";
+// Retirar parámetros publicitarios del enlace sin recargar la página ni tocar el progreso.
+function cleanTrackingUrl(){
+  try{
+    if(!window.location || !window.history || !/^https?:$/.test(window.location.protocol)) return;
+    const url=new URL(window.location.href);
+    const keys=[...url.searchParams.keys()].filter(key=>/^utm_/i.test(key));
+    if(!keys.length) return;
+    keys.forEach(key=>url.searchParams.delete(key));
+    window.history.replaceState(window.history.state,"",url.pathname+url.search+url.hash);
+  }catch(error){ /* La navegación sigue disponible aun si no se admite History API. */ }
+}
+cleanTrackingUrl();
 const course=JSON.parse(document.getElementById("course").textContent);
 const contexts=[
 ["Jesús vivió en el judaísmo del Segundo Templo, donde Escrituras, oración y culto formaban una unidad. El Tanaj actual tiene tres grandes divisiones; no debemos proyectar su delimitación definitiva sobre el siglo I.","¿Qué cambia en nuestra lectura de Lucas cuando reconocemos que Jesús lee las Escrituras de Israel como judío?"],
