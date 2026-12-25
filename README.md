@@ -17,3 +17,6 @@ El código, estilos, estructura y programa están reunidos en `index.html`; pod�
 
 ## Privacidad
 La aplicación no envía datos a nuestro servidor ni recopila analíticas. Las consultas a bibliotecas externas se abren por decisión del estudiante. Guardá copias de tus avances: borrar datos del navegador también borra las notas locales.
+
+## Instalación en celulares (PWA)
+En Android, desde Chrome, elegí "Instalar app" en la escuela (o "Instalar aplicación" en el menú). En iPhone, desde Safari, usá Compartir > Añadir a pantalla de inicio > Abrir como app web. Se abre en modo independiente. Luego de la primera visita en línea, el contenido propio queda disponible sin conexión; las fuentes externas requieren Internet. El progreso sigue guardado en el navegador o el almacenamiento de la app. Exportá una copia antes de instalar o cambiar de dispositivo.
