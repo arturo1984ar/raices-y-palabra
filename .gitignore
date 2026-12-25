@@ -2,3 +2,5 @@
 raices-y-palabra-progreso-*.json
 *.log
 .DS_Store
+.netlify/
+dist/
