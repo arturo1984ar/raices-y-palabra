@@ -15,6 +15,16 @@ const doc={
 const context=vm.createContext({document:doc,window:{scrollTo(){}},localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},console,setInterval(){},setTimeout(){return 1},clearTimeout(){},Date,confirm:()=>true});
 vm.runInContext(source,context,{filename:"app-script.js"});
 const run=x=>vm.runInContext(x,context);
+context.URL=URL;
+const urlCalls=[];
+context.window.location={protocol:"https:",href:"https://raices-y-palabra.netlify.app/?utm_source=chatgpt.com&tema=torah&utm_medium=referral#estudio"};
+context.window.history={state:null,replaceState:(state,title,url)=>urlCalls.push(url)};
+run("cleanTrackingUrl()");
+assert.deepEqual(urlCalls,["/?tema=torah#estudio"]);
+context.window.location={protocol:"https:",href:"https://raices-y-palabra.netlify.app/"};
+run("cleanTrackingUrl()");
+assert.equal(urlCalls.length,1);
+
 assert.equal(run('course.length'),48);
 assert.equal(run('contexts.length'),48);
 assert.equal(run('lessonPhases.length'),7);
