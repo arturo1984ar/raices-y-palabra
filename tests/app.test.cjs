@@ -70,7 +70,7 @@ assert.equal(run('quizScore()'),null);
 assert.equal(run('state.checks["1-1"].answers.filter(x=>x!==null).length'),0);
 run('study(1,2)');
 assert.equal(run('publishedLessons()'),336);
-assert.equal(run('foundationLessons()'),196);
+assert.equal(run('foundationLessons()'),168);
 assert.equal(run('Object.keys(window.RaicesAcademic.routes).length'),44);
 assert.equal(run('Object.values(window.RaicesAcademic.routes).flat().length'),308);
 assert.equal(run('course.every(u=>Array.from({length:7},(_,i)=>lessonTitle(u.id,i+1)).every(t=>t && t.length>5))'),true);
@@ -103,7 +103,7 @@ assert.ok(doc.getElementById("view").innerHTML.includes("Catecismo: la Eucarist�
 assert.equal(run('course.every(u=>Array.from({length:7},(_,i)=>hasLesson(u.id,i+1)).every(Boolean))'),true);
 assert.equal(run('Object.keys(window.RaicesAcademic.frameworks).length'),44);
 assert.equal(run('Object.values(window.RaicesAcademic.lessons).every(l=>l.readings.length>=1&&l.theory.length>=1&&l.quiz.length>=1&&l.work.length>20&&l.sources.length>=1&&l.quiz.every(q=>q.right>=0&&q.right<q.choices.length))'),true);
-assert.equal(run('new Set(Object.values(window.RaicesAcademic.lessons).filter(l=>l.level==="base").map(l=>l.theory[0][1])).size'),196);
+assert.equal(run('new Set(Object.values(window.RaicesAcademic.lessons).filter(l=>l.level==="base").map(l=>l.theory[0][1])).size'),168);
 run('study(48,7)');
 assert.ok(doc.getElementById("view").innerHTML.includes("Presentación, reflexión y continuidad del estudio"));
 assert.ok(!doc.getElementById("view").innerHTML.includes("5 a 10 minutos"));
