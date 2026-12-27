@@ -67,8 +67,8 @@ listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDe
 assert.equal(run('quizScore()'),null);
 assert.equal(run('state.checks["1-1"].answers.filter(x=>x!==null).length'),0);
 run('study(1,2)');
-assert.equal(run('publishedLessons()'),10);
-for(const ref of ['1-2','1-3','1-4','1-5','1-6','1-7','2-1','3-1','4-1']){
+assert.equal(run('publishedLessons()'),16);
+for(const ref of Object.keys(context.window.RaicesAcademic.lessons)){
  const [u,s]=ref.split('-').map(Number);
  run('study('+u+','+s+')');
  const view=doc.getElementById("view").innerHTML;
@@ -80,7 +80,7 @@ for(const ref of ['1-2','1-3','1-4','1-5','1-6','1-7','2-1','3-1','4-1']){
  assert.equal(run('quizScore()'),3);
  assert.ok(doc.getElementById("view").innerHTML.includes("3 de 3 respuestas correctas"));
 }
-assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),10);
+assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),16);
 run('study(1,2)');
 listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDefault(){}});
 assert.equal(run('quizScore()'),null);

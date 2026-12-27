@@ -745,6 +745,502 @@ window.RaicesAcademic = {
           "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
         ]
       ]
+    },
+    "2-2": {
+      "title": "Escribas, rollos y memoria de Israel",
+      "intro": "La escritura bíblica tiene una materialidad: personas que transmiten palabras, soportes que se conservan o se destruyen y comunidades que leen. Jeremías 36 nos permite entrar en ese mundo.",
+      "goals": "Distinguir transmisión oral y escrita; reconocer el papel de los escribas; situar los textos en el contexto de crisis de Judá.",
+      "readings": [
+        [
+          "Jr 36,1–4",
+          "En el cuarto año de Joaquim, hijo de Josías, rey de Judá, llegó esta palabra del Señor a Jeremías: toma un rollo y escribe en él todas las palabras que te he dirigido acerca de Israel, Judá y las naciones, desde los días de Josías hasta ahora. Quizá la casa de Judá escuche lo que pienso traer sobre ella y cada uno abandone su mal camino, y yo perdone su culpa y pecado. Jeremías llamó a Baruc, hijo de Nerías, y Baruc escribió en el rollo, al dictado de Jeremías, todas las palabras que el Señor le había dirigido."
+        ],
+        [
+          "Jr 36,27–28",
+          "Después de que el rey quemara el rollo con las palabras que Baruc había escrito al dictado de Jeremías, llegó a Jeremías la palabra del Señor: toma otro rollo y escribe todas las palabras que estaban en el primer rollo que quemó Joaquim, rey de Judá."
+        ],
+        [
+          "Neh 8,8",
+          "Leían el libro de la ley de Dios, explicando y dando sentido, para que se comprendiera lo leído."
+        ]
+      ],
+      "theory": [
+        [
+          "La situación histórica",
+          "Jeremías ejerce su ministerio en el último período del reino de Judá, amenazado por la expansión de Babilonia. Joaquim gobernó entre 609 y 598 a. C. El cuarto año de su reinado se suele ubicar cerca de 605/604 a. C. El texto sitúa el conflicto profético dentro de una coyuntura política concreta. No es una denuncia abstracta de cualquier gobernante."
+        ],
+        [
+          "De la voz al rollo",
+          "Baruc recibe palabras dictadas y las consigna. El relato distingue al profeta del escriba; luego narra la lectura ante otros destinatarios. La palabra pasa de la proclamación a la escritura y vuelve a ser escuchada. La destrucción del rollo y su reescritura muestran que un soporte puede desaparecer sin que la tradición desaparezca. Jr 36,32 añade que se incorporaron otras palabras semejantes."
+        ],
+        [
+          "Leer es interpretar",
+          "Neh 8 presenta una lectura pública que se hace comprensible. El verbo empleado en 8,8 admite matices que los intérpretes han discutido, por lo que no debemos deducir sin más cómo era cada explicación lingüística. Teológicamente sobresale la comunidad convocada por una palabra escuchada y comprendida. Este modelo ayuda a entender el lugar de la enseñanza en la transmisión."
+        ],
+        [
+          "Inspiración e historia material",
+          "Dei Verbum 11 permite comprender la actividad de autores humanos sin contraponerla a la acción divina. Jeremías 36 no resuelve todos los problemas de la formación del libro, pero ofrece una escena que permite observar la mediación de escritor, escriba, soporte y comunidad. El proceso literario no es una amenaza para la fe."
+        ]
+      ],
+      "work": "Trazá el recorrido de la palabra en Jr 36 desde Jeremías a Baruc, el rollo, la audiencia y la reescritura. Separá lo narrado de una hipótesis sobre la composición final.",
+      "quiz": [
+        {
+          "q": "¿Qué función cumple Baruc?",
+          "choices": [
+            "Escribe las palabras que Jeremías dicta.",
+            "Compone el Evangelio de Lucas.",
+            "Reemplaza a Jeremías como rey."
+          ],
+          "right": 0,
+          "why": "Jr 36,4 identifica al escriba y su tarea."
+        },
+        {
+          "q": "¿Qué muestra la quema del rollo?",
+          "choices": [
+            "La desaparición definitiva de la tradición.",
+            "La diferencia entre la palabra transmitida y un soporte material que puede perderse.",
+            "Que nunca existió transmisión escrita."
+          ],
+          "right": 1,
+          "why": "El relato continúa con otro rollo."
+        },
+        {
+          "q": "¿Qué enseña Neh 8 sobre la lectura?",
+          "choices": [
+            "Toda interpretación es idéntica.",
+            "La lectura debía ser secreta.",
+            "La comprensión de la comunidad es parte de la proclamación."
+          ],
+          "right": 2,
+          "why": "El texto vincula lectura y explicación."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Textos primarios: Jr 36; Neh 8; Dt 31",
+          ""
+        ]
+      ]
+    },
+    "2-3": {
+      "title": "Manuscritos, Septuaginta y crítica textual",
+      "intro": "Ningún manuscrito bíblico conservado es una grabación del momento de composición. Compararemos diversos testigos de transmisión para comprender por qué las ediciones pueden diferir.",
+      "goals": "Identificar texto masorético, manuscritos de Qumrán y Septuaginta; comprender el objeto de la crítica textual y evitar conclusiones precipitadas.",
+      "readings": [
+        [
+          "Is 7,14",
+          "Por eso el Señor mismo les dará una señal: la joven está encinta y dará a luz un hijo, y lo llamará Emmanuel."
+        ],
+        [
+          "Mt 1,22–23",
+          "Todo esto sucedió para que se cumpliera lo dicho por el Señor por medio del profeta: La virgen concebirá y dará a luz un hijo, y lo llamarán Emmanuel, que significa Dios con nosotros."
+        ],
+        [
+          "Lc 4,17–18",
+          "Le entregaron el rollo del profeta Isaías. Al desenrollarlo encontró el lugar donde estaba escrito: El Espíritu del Señor está sobre mí, porque me ungió para anunciar buenas noticias a los pobres."
+        ]
+      ],
+      "theory": [
+        [
+          "Testigos de transmisión",
+          "El texto masorético representa una tradición hebrea transmitida y anotada por especialistas judíos, llamados masoretas, durante la Edad Media. Su consonantismo remite a tradiciones más antiguas. Los rollos recuperados cerca del mar Muerto desde 1947 contienen manuscritos bíblicos y otros textos anteriores al período masorético medieval. El gran rollo de Isaías es un testigo casi completo y muy antiguo de ese libro; permite observar continuidad junto con variantes."
+        ],
+        [
+          "Tradiciones griegas",
+          "La Septuaginta designa la antigua traducción griega judía que comenzó con el Pentateuco y se amplió a otros libros. Algunas diferencias respecto de textos hebreos conocidos se deben a la traducción; otras pueden reflejar una base hebrea diferente. No corresponde decidir el origen de una variante solo por intuición."
+        ],
+        [
+          "Un caso: Is 7 y Mt 1",
+          "En Is 7,14 el término hebreo ‘almáh (עַלְמָה) designa a una mujer joven; el griego de la Septuaginta emplea parthénos (παρθένος), que habitualmente significa virgen. Mateo cita la forma griega en su relato de la concepción de Jesús. La investigación debe reconocer primero el oráculo en la crisis del rey Ajaz, después la historia de su traducción y finalmente la recepción cristológica del Evangelio. La fe cristiana en la concepción virginal no exige negar el horizonte histórico de Isaías."
+        ],
+        [
+          "Qué puede demostrar una variante",
+          "Una variante informa acerca de la historia de un pasaje, no resuelve automáticamente su interpretación teológica. El especialista sopesa antigüedad y calidad de los testigos, relaciones entre copias, lectura más plausible y hábitos escribales. No se elige siempre la forma más larga, más difícil u ortográficamente moderna."
+        ]
+      ],
+      "work": "Registrá Is 7,14 y Mt 1,23 en el cuaderno de conexiones. Escribí por separado sentido del pasaje hebreo, recepción griega y uso narrativo de Mateo. Consultá el catálogo del Museo de Israel si tenés conexión.",
+      "quiz": [
+        {
+          "q": "¿Qué aportan los manuscritos de Qumrán?",
+          "choices": [
+            "Una edición del Nuevo Testamento del siglo XVI.",
+            "Testigos antiguos para comparar continuidad y variantes.",
+            "Una única traducción oficial moderna."
+          ],
+          "right": 1,
+          "why": "Los hallazgos permiten comparar textos anteriores a las grandes copias medievales."
+        },
+        {
+          "q": "¿La Septuaginta fue una traducción cristiana tardía?",
+          "choices": [
+            "Sí, creada por Mateo.",
+            "Sí, encargada por Jerónimo.",
+            "No, surgió en comunidades judías antes del cristianismo."
+          ],
+          "right": 2,
+          "why": "Su historia comienza antes de los escritos cristianos."
+        },
+        {
+          "q": "¿Qué diferencia hay entre el estudio de una variante y una interpretación?",
+          "choices": [
+            "La variante investiga la transmisión textual; la interpretación estudia el sentido.",
+            "Ninguna, son idénticos.",
+            "La variante siempre elimina la interpretación."
+          ],
+          "right": 0,
+          "why": "Los métodos se complementan sin confundirse."
+        }
+      ],
+      "sources": [
+        [
+          "Israel Museum, Digital Dead Sea Scrolls",
+          "https://dss.collections.imj.org.il/"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ],
+        [
+          "Textos primarios: Is 7; Mt 1; Lc 4",
+          ""
+        ]
+      ]
+    },
+    "2-4": {
+      "title": "Canon judío y canon cristiano",
+      "intro": "¿Por qué un Tanaj, una Biblia católica y una Biblia protestante no tienen exactamente el mismo índice? La respuesta requiere comprender las tradiciones de recepción.",
+      "goals": "Distinguir colección, orden, numeración y canon; conocer los 73 libros católicos y el recuento judío tradicional; evitar una teoría simplista de una única decisión.",
+      "readings": [
+        [
+          "Lc 24,44",
+          "Les dijo: estas son las palabras que les dirigí cuando estaba con ustedes: es necesario que se cumpla todo lo escrito sobre mí en la Ley de Moisés, los Profetas y los Salmos."
+        ],
+        [
+          "2 Tim 3,15–16",
+          "Desde niño conoces las letras sagradas, capaces de darte sabiduría para la salvación por la fe en Cristo Jesús. Toda Escritura inspirada por Dios es útil para enseñar, refutar, corregir y educar en la justicia."
+        ],
+        [
+          "2 Mac 12,43–45 · síntesis del pasaje",
+          "Judas hace recoger una contribución para ofrecer un sacrificio por los caídos. El narrador relaciona ese acto con la esperanza en la resurrección y la oración por los difuntos."
+        ]
+      ],
+      "theory": [
+        [
+          "Las colecciones de Israel",
+          "La tradición judía cuenta 24 libros organizados en Torá, Profetas y Escritos. El orden y agrupamiento difieren del Antiguo Testamento cristiano: Samuel, Reyes o Crónicas pueden contar como una sola unidad en el recuento judío. Lucas 24,44 muestra un lenguaje que abarca Ley, Profetas y Salmos; la frase no es un catálogo completo de libros. La historia de la delimitación de la colección no se reduce a una asamblea única que fijó de golpe todos los límites."
+        ],
+        [
+          "Canon católico",
+          "El Catecismo 120 presenta 46 libros del Antiguo y 27 del Nuevo Testamento. En el Antiguo Testamento católico se reciben Tobías, Judit, Sabiduría, Eclesiástico, Baruc y 1–2 Macabeos, además de secciones griegas de Ester y Daniel. Se suelen llamar deuterocanónicos; esta palabra no expresa una inspiración de segundo grado. Las iglesias de la Reforma utilizan otro recuento del Antiguo Testamento, y las tradiciones ortodoxas presentan variaciones propias."
+        ],
+        [
+          "Orden y lectura",
+          "Un mismo texto puede adquirir resonancias diferentes al ocupar otro lugar en una colección. En un orden cristiano habitual, los profetas aparecen antes del Nuevo Testamento; en el Tanaj, los Escritos ocupan la sección final. Estas diferencias de organización no implican que la totalidad del contenido compartido sea distinta."
+        ],
+        [
+          "Por qué importa 2 Macabeos",
+          "La recepción de este libro permite estudiar la esperanza de resurrección y la oración por los difuntos en el judaísmo anterior al cristianismo, sin atribuir esas posiciones indistintamente a todos los judíos. La Iglesia encuentra allí un testimonio relevante en su comprensión de la oración por quienes murieron. La diferencia de canon debe explicarse históricamente, sin convertirla en una descalificación de otras comunidades."
+        ]
+      ],
+      "work": "Armá una ficha con Tanaj, Antiguo Testamento católico y Nuevo Testamento: número tradicional, secciones y libros compartidos. Explicá por qué diferencia de recuento no equivale a diferencia total de contenido.",
+      "quiz": [
+        {
+          "q": "¿Cuántos libros enumera el canon católico?",
+          "choices": [
+            "24 en total.",
+            "39 en total.",
+            "46 del Antiguo y 27 del Nuevo Testamento."
+          ],
+          "right": 2,
+          "why": "El Catecismo 120 da ese recuento."
+        },
+        {
+          "q": "¿Por qué algunos recuentos de libros compartidos difieren?",
+          "choices": [
+            "Por agrupación y orden diferentes además de diferencias de colección.",
+            "Porque todos los textos son distintos.",
+            "Porque el Tanaj contiene los Evangelios."
+          ],
+          "right": 0,
+          "why": "Samuel o Reyes pueden contarse como una unidad en una colección."
+        },
+        {
+          "q": "¿Qué significa deuterocanónico en el uso católico?",
+          "choices": [
+            "Escrito sin inspiración.",
+            "Libro recibido como canónico pese a una historia de reconocimiento diferenciada.",
+            "Libro del Nuevo Testamento."
+          ],
+          "right": 1,
+          "why": "No indica una autoridad bíblica de segunda categoría."
+        }
+      ],
+      "sources": [
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ]
+      ]
+    },
+    "2-5": {
+      "title": "Inspiración, verdad y Tradición",
+      "intro": "La fe católica no reduce la Biblia a un dictado ni a una colección literaria sin relación con Dios. Vamos a precisar qué significa la inspiración, qué lugar tiene la verdad y cómo se transmite la Revelación.",
+      "goals": "Comprender Dei Verbum 7–13; distinguir inspiración de dictado mecánico, verdad salvífica y género; precisar la relación entre Escritura, Tradición y Magisterio.",
+      "readings": [
+        [
+          "2 Tim 3,16–17",
+          "Toda Escritura inspirada por Dios es útil para enseñar, refutar, corregir y educar en la justicia, para que la persona de Dios esté preparada para toda obra buena."
+        ],
+        [
+          "2 Pe 1,20–21",
+          "Sepan ante todo que ninguna profecía de la Escritura nace de una interpretación privada, porque jamás fue producida una profecía por voluntad humana; unas personas hablaron de parte de Dios movidas por el Espíritu Santo."
+        ],
+        [
+          "1 Tes 2,13",
+          "Damos gracias a Dios constantemente porque, al recibir la palabra de Dios que escucharon de nosotros, la acogieron no como palabra humana, sino como lo que realmente es, palabra de Dios que actúa en ustedes que creen."
+        ]
+      ],
+      "theory": [
+        [
+          "La inspiración divina",
+          "Dei Verbum 11 reconoce la acción de Dios y la verdadera autoría humana. El escritor emplea sus capacidades, lenguaje y formas expresivas. La inspiración no obliga a concebir una voz que dicta palabra por palabra al oído de un autor pasivo. Tampoco convierte en irrelevante la intención del hagiógrafo. El estudio crítico de su trabajo es coherente con la encarnación de la palabra en lenguaje humano."
+        ],
+        [
+          "La verdad que busca la Escritura",
+          "El Concilio vincula la verdad de la Escritura con la finalidad salvífica de Dios. La pregunta por el género y la finalidad del pasaje es determinante. Un poema de alabanza puede expresar verdadera confianza mediante imágenes; un relato transmite enseñanza en una forma narrativa. Esto no permite declarar que la historia carezca de importancia, sino investigar qué sostiene cada texto y cómo."
+        ],
+        [
+          "Tradición y Magisterio",
+          "Dei Verbum 7–10 describe la transmisión de la Revelación apostólica en la Escritura y en la Tradición. La Tradición viva no es sinónimo de cualquier hábito religioso local. El Magisterio tiene la tarea de interpretar auténticamente la palabra de Dios, al servicio de ella, no como autoridad desligada de la Revelación. En el estudio es importante distinguir una enseñanza magisterial de una opinión particular de un comentarista."
+        ],
+        [
+          "Lectura y comunidad",
+          "1 Tes 2 describe la acogida creyente de una predicación recibida como palabra de Dios. La Escritura es leída en relación con la comunidad que escucha, transmite y celebra la fe. La lectura personal y la proclamación comunitaria son complementarias. Una interpretación responsable puede formular preguntas difíciles sin negar por ello la inspiración."
+        ]
+      ],
+      "work": "Explicá en tus palabras qué significa que los autores sean verdaderos autores humanos e inspirados. Usá un ejemplo de poesía y uno de narración; indicá cómo cambia el tipo de pregunta que se hace al texto.",
+      "quiz": [
+        {
+          "q": "¿Qué sostiene Dei Verbum sobre los escritores bíblicos?",
+          "choices": [
+            "Son verdaderos autores humanos en la acción inspiradora de Dios.",
+            "No participaron en la redacción.",
+            "Son simples copistas sin facultades propias."
+          ],
+          "right": 0,
+          "why": "La inspiración comprende la mediación humana."
+        },
+        {
+          "q": "¿Cómo debe interpretarse una imagen poética?",
+          "choices": [
+            "Siempre como una medición física.",
+            "Teniendo en cuenta género, intención y contexto.",
+            "No tiene ningún sentido teológico."
+          ],
+          "right": 1,
+          "why": "El género permite comprender la verdad comunicada."
+        },
+        {
+          "q": "¿Cuál es la relación del Magisterio con la palabra de Dios?",
+          "choices": [
+            "Está por encima de ella como fuente independiente.",
+            "La sustituye con cualquier costumbre.",
+            "Se encuentra a su servicio y ejerce su interpretación auténtica."
+          ],
+          "right": 2,
+          "why": "Dei Verbum 10 distingue el servicio interpretativo de la supremacía sobre la palabra."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ]
+      ]
+    },
+    "2-6": {
+      "title": "Taller de transmisión y variantes",
+      "intro": "Vamos a aplicar la información histórica a un caso que el estudiante puede identificar en su propia Biblia: pasajes cuyo texto o extensión aparecen con una nota editorial.",
+      "goals": "Aprender a leer notas textuales, distinguir variante, traducción y diferente numeración; elaborar una ficha documentada sin convertir incertidumbres en escándalo.",
+      "readings": [
+        [
+          "Mc 16,1–2",
+          "Pasado el sábado, María Magdalena, María la madre de Santiago y Salomé compraron aromas para ir a ungirlo. Muy de mañana, el primer día de la semana, fueron al sepulcro cuando salía el sol."
+        ],
+        [
+          "Mc 16,7–8",
+          "Vayan, digan a sus discípulos y a Pedro que va delante de ustedes a Galilea. Allí lo verán, como les dijo. Ellas salieron y huyeron del sepulcro, porque las dominaban el temblor y el asombro. Y no dijeron nada a nadie, porque tenían miedo."
+        ],
+        [
+          "Mc 16,9–11 · síntesis del pasaje",
+          "La sección siguiente presenta a Jesús resucitado apareciéndose a María Magdalena; ella comunica la noticia, pero los otros no la creen."
+        ]
+      ],
+      "theory": [
+        [
+          "Leer la nota de edición",
+          "Marcos 16,9–20 se conoce como final largo. Algunos testigos antiguos terminan en 16,8 y hay tradiciones manuscritas con otras conclusiones. Muchas ediciones bíblicas señalan esta diferencia en una nota o separación tipográfica. La crítica textual estudia la forma más antigua recuperable del Evangelio, mientras la recepción eclesial del final largo plantea también la dimensión canónica. Ambos problemas deben distinguirse."
+        ],
+        [
+          "Tres fenómenos distintos",
+          "Una variante textual afecta la forma del texto transmitido; una diferencia de traducción puede existir aunque los traductores partan del mismo texto; una numeración diferente de capítulo o versículo puede cambiar la referencia sin cambiar necesariamente el contenido. Por ejemplo, la numeración hebrea y griega de los salmos no coincide en todos los casos. Antes de afirmar que dos Biblias se contradicen hay que identificar cuál de los tres fenómenos está ocurriendo."
+        ],
+        [
+          "El valor teológico del testimonio",
+          "El final en Mc 16,8 deja al lector ante el asombro y la promesa del Resucitado, sin narrar allí la aparición anunciada. La sección larga incorpora relatos y motivos pascuales compartidos con otras tradiciones. La resurrección no depende de una sola variante: es testimoniada en distintos escritos del Nuevo Testamento, entre ellos 1 Cor 15 y Lc 24."
+        ],
+        [
+          "Cómo documentar una comparación",
+          "Escribí la referencia, identificación de edición, fecha, forma textual y nota editorial. Señalá si no tuviste a disposición una edición completa. Elaborá una conclusión provisional que distinga evidencia y recepción. Si una nota emplea una sigla de manuscrito desconocida, no inventes su nombre: anotá la pregunta para el glosario."
+        ]
+      ],
+      "work": "Usá los extractos correspondientes a Mc 16,1–8 y la síntesis de 16,9–11 para comparar forma narrativa. Explicá por qué la existencia de variantes no equivale a la ausencia de testimonio pascual.",
+      "quiz": [
+        {
+          "q": "¿Qué es el final largo de Marcos?",
+          "choices": [
+            "Un nombre de toda la Torá.",
+            "La sección Mc 16,9–20 con una historia textual particular.",
+            "Un capítulo de Lucas."
+          ],
+          "right": 1,
+          "why": "Algunos testigos terminan antes de esa sección."
+        },
+        {
+          "q": "¿Una diferencia de numeración prueba una variante textual?",
+          "choices": [
+            "Siempre.",
+            "Solo en el Evangelio de Juan.",
+            "No: es necesario comparar el contenido."
+          ],
+          "right": 2,
+          "why": "Cambiar la referencia no implica cambiar el texto."
+        },
+        {
+          "q": "¿Cuál es una ficha responsable de comparación?",
+          "choices": [
+            "Una que registra edición, texto, nota, conclusión y límites.",
+            "Una que ignora la edición.",
+            "Una que afirma que todas las diferencias son falsificaciones."
+          ],
+          "right": 0,
+          "why": "El método exige evidencias verificables."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Textos primarios: Mc 16; Lc 24; 1 Cor 15",
+          ""
+        ]
+      ]
+    },
+    "2-7": {
+      "title": "Síntesis: cómo llegó la Biblia hasta nosotros",
+      "intro": "La Escritura tiene historia, unidad y diversidad. Cerramos la unidad organizando sus procesos de transmisión y pensando cómo explicar el valor de la Biblia en un contexto de preguntas críticas.",
+      "goals": "Integrar memoria, escritura, textos, canon e inspiración; demostrar el aprendizaje con argumentos y no con una calificación de tutor.",
+      "readings": [
+        [
+          "Sal 119,105",
+          "Tu palabra es una lámpara para mis pasos y una luz para mi camino."
+        ],
+        [
+          "Lc 1,3–4",
+          "También yo, tras investigar todo cuidadosamente desde su origen, decidí escribirte un relato ordenado, ilustre Teófilo, para que conozcas la solidez de la enseñanza que recibiste."
+        ],
+        [
+          "Jn 20,30–31",
+          "Jesús realizó ante sus discípulos muchos otros signos que no están escritos en este libro. Estos han sido escritos para que crean que Jesús es el Mesías, el Hijo de Dios, y para que creyendo tengan vida en su nombre."
+        ]
+      ],
+      "theory": [
+        [
+          "Organizar las etapas",
+          "La memoria y transmisión oral conservan relatos, oraciones, leyes y proclamaciones. La composición configura testimonios en textos con una intención. La copia y traducción preservan y difunden esos escritos, a veces con variantes. El reconocimiento canónico los acoge como norma de fe. Estas etapas se superponen: no son cuatro fechas universales que sirvan para todos los libros."
+        ],
+        [
+          "La unidad del propósito",
+          "Juan 20,30–31 señala explícitamente la selección de signos en función de la fe y la vida del lector. El evangelista no propone un registro exhaustivo. Lucas 1 también reconoce selección e investigación. Juntos permiten entender por qué la formulación humana y el propósito teológico no se excluyen."
+        ],
+        [
+          "Confianza crítica y diálogo",
+          "La crítica textual ilumina formas de transmisión; la historia contextualiza; el género ayuda a precisar el sentido; la lectura católica recibe el texto en la vida de la Iglesia. Ningún método individual agota el estudio. La existencia de diferencias de canon o variantes no autoriza ni el desprecio de otras tradiciones ni la negación de todo valor histórico de la Biblia."
+        ],
+        [
+          "Responsabilidad del estudiante",
+          "El aprendizaje puede reconocerse cuando lográs explicar los conceptos, señalar fuentes y reconocer límites. Una reflexión abierta no se aprueba con una fórmula automática. La práctica objetiva indica qué ideas revisar; la apropiación personal requiere lectura perseverante y diálogo con una comunidad de estudio."
+        ]
+      ],
+      "work": "Elaborá una página titulada Cómo llegó la Biblia a nuestras manos. Utilizá Jr 36, Lc 1 y Jn 20, explicá manuscrito y canon, incorporá un criterio de Dei Verbum y una pregunta abierta que quisieras investigar.",
+      "quiz": [
+        {
+          "q": "¿Qué distingue composición de canon?",
+          "choices": [
+            "La composición forma un texto; el canon reconoce una colección normativa.",
+            "Son dos traducciones del mismo salmo.",
+            "El canon elimina toda composición humana."
+          ],
+          "right": 0,
+          "why": "Los procesos están relacionados pero no son equivalentes."
+        },
+        {
+          "q": "¿Qué expresa Jn 20,30–31?",
+          "choices": [
+            "Que el Evangelio contiene todos los hechos sin selección.",
+            "Que su selección de signos busca suscitar la fe y la vida.",
+            "Que el autor desconoce la identidad de Jesús."
+          ],
+          "right": 1,
+          "why": "El narrador declara una finalidad."
+        },
+        {
+          "q": "¿Qué es una señal de buen aprendizaje?",
+          "choices": [
+            "Memorizar fechas inventadas.",
+            "Evitar las fuentes.",
+            "Fundamentar conclusiones y reconocer preguntas abiertas."
+          ],
+          "right": 2,
+          "why": "El rigor incluye argumentación y límites."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ]
+      ]
     }
   }
 };
