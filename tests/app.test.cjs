@@ -68,8 +68,8 @@ listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDe
 assert.equal(run('quizScore()'),null);
 assert.equal(run('state.checks["1-1"].answers.filter(x=>x!==null).length'),0);
 run('study(1,2)');
-assert.equal(run('publishedLessons()'),196);
-assert.equal(run('foundationLessons()'),168);
+assert.equal(run('publishedLessons()'),252);
+assert.equal(run('foundationLessons()'),224);
 assert.equal(run('Object.keys(window.RaicesAcademic.routes).length'),44);
 assert.equal(run('Object.values(window.RaicesAcademic.routes).flat().length'),308);
 assert.equal(run('course.every(u=>Array.from({length:7},(_,i)=>lessonTitle(u.id,i+1)).every(t=>t && t.length>5))'),true);
@@ -86,7 +86,7 @@ for(const ref of Object.keys(context.window.RaicesAcademic.lessons)){
  assert.equal(run('quizScore()'),count);
  assert.ok(doc.getElementById("view").innerHTML.includes(`${count} de ${count} respuestas correctas`));
 }
-assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),196);
+assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),252);
 run('study(1,2)');
 listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDefault(){}});
 assert.equal(run('quizScore()'),null);
@@ -96,7 +96,7 @@ assert.ok(doc.getElementById("view").innerHTML.includes("Material de estudio"));
 assert.ok(doc.getElementById("view").innerHTML.includes("Creación en Génesis 1 y 2"));
 assert.ok(doc.getElementById("view").innerHTML.includes("Comprobá lo que aprendiste"));
 assert.ok(doc.getElementById("view").innerHTML.includes("Marco de la unidad: historia y teología"));
-run('study(29,1)');
+run('study(37,1)');
 assert.ok(doc.getElementById("view").innerHTML.includes("Guía de estudio"));
 run('study(1,2)');
 assert.equal(run('sessionCount()'),1);

@@ -3,7 +3,7 @@
 // en el almacenamiento local del usuario; las bibliotecas externas no se cachean.
 const CACHE = "raices-y-palabra-shell-v5";
 const SHELL = [
-  "/", "/index.html", "/manifest.webmanifest", "/auth-client.js", "/auth.css", "/academic-content.js", "/academic-module-02.js", "/academic-module-03.js", "/academic-module-04.js", "/academic-module-05.js", "/academic-module-06.js", "/academic-module-07.js",
+  "/", "/index.html", "/manifest.webmanifest", "/auth-client.js", "/auth.css", "/academic-content.js", "/academic-module-02.js", "/academic-module-03.js", "/academic-module-04.js", "/academic-module-05.js", "/academic-module-06.js", "/academic-module-07.js", "/academic-module-08.js", "/academic-module-09.js",
   "/icons/icon-192.png", "/icons/icon-512.png",
   "/icons/icon-maskable.png", "/icons/apple-touch-icon.png"
 ];

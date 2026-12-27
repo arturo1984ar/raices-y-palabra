@@ -1,6 +1,6 @@
 # Raíces y Palabra — Escuela bíblica
 
-Escuela web de 48 unidades, 336 sesiones orientativas, método judío-cristiano y ritmo libre. Las cuatro unidades del primer módulo contienen sus siete clases desarrolladas, 28 sesiones en total. Los módulos 2 a 7 cuentan además con 168 materiales de estudio de base (un marco histórico y teológico por unidad, síntesis de pasajes, explicación específica, práctica y autoevaluación). Las 140 sesiones restantes conservan su itinerario en guías. El contenido nuevo está separado de la interfaz en `academic-content.js` y los archivos `academic-module-XX.js`. Cada nueva clase incorpora introducción, objetivos, pasajes seleccionados, formación, actividades, fuentes y autoevaluación.
+Escuela web de 48 unidades, 336 sesiones orientativas, método judío-cristiano y ritmo libre. Las cuatro unidades del primer módulo contienen sus siete clases desarrolladas, 28 sesiones en total. Los módulos 2 a 9 cuentan además con 224 materiales de estudio de base (un marco histórico y teológico por unidad, síntesis de pasajes, explicación específica, práctica y autoevaluación). Las 84 sesiones restantes conservan su itinerario en guías. El contenido nuevo está separado de la interfaz en `academic-content.js` y los archivos `academic-module-XX.js`. Cada nueva clase incorpora introducción, objetivos, pasajes seleccionados, formación, actividades, fuentes y autoevaluación.
 
 ## Programa y aprendizaje
 
@@ -21,4 +21,4 @@ Despliegue: `npm ci && npm run build`; Netlify aplica las migraciones de `netlif
 
 ## Reconstrucción académica (rama de trabajo)
 
-Estado: 196 de 336 sesiones con contenido (28 clases avanzadas de unidades 1–4 y 168 materiales de base de unidades 5–28). 140 guías pendientes de desarrollo. Los materiales de base tienen síntesis de pasajes y requieren ampliar las lecturas íntegras, la bibliografía académica, la profundidad y revisión editorial. No publicar ni fusionar en `main` hasta terminar el contenido, revisar las referencias y probar registro, sincronización, caché, navegación y construcción completa. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.
+Estado: 252 de 336 sesiones con contenido (28 clases avanzadas de unidades 1–4 y 224 materiales de base de unidades 5–36). 84 guías pendientes de desarrollo. Los materiales de base tienen síntesis de pasajes y requieren ampliar las lecturas íntegras, la bibliografía académica, la profundidad y revisión editorial. No publicar ni fusionar en `main` hasta terminar el contenido, revisar las referencias y probar registro, sincronización, caché, navegación y construcción completa. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.
