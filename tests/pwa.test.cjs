@@ -36,12 +36,14 @@ vm.runInContext(read('sw.js'),context);
 (async()=>{
  let promise;
  handlers.install({waitUntil:p=>{promise=p}});await promise;
- assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.ok(entries.has('/academic-content.js'));for(const [,file] of html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g))assert.ok(entries.has("/"+file));assert.equal(entries.size,10+[...html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g)].length);
+ assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.ok(entries.has('/academic-content.js'));for(const [,file] of html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g))assert.ok(entries.has("/"+file));assert.ok(entries.has('/bible-reader.js'));assert.equal(entries.size,11+[...html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g)].length);
  handlers.activate({waitUntil:p=>{promise=p}});await promise;
  assert.ok(claimed);assert.deepEqual(deleted,['raices-y-palabra-shell-v0']);
  const request={url:'https://demo.test/?utm_source=test',method:'GET',mode:'navigate'};
  handlers.fetch({request,respondWith:p=>{promise=p}});assert.equal(await promise,response);assert.equal(fetched,1);
+ handlers.fetch({request:{url:'https://demo.test/bible-corpus.json',method:'GET'},respondWith:p=>{promise=p}});assert.equal(await promise,response);assert.ok(entries.has('/bible-corpus.json'));
  offline=true;
+ handlers.fetch({request:{url:'https://demo.test/bible-corpus.json',method:'GET'},respondWith:p=>{promise=p}});assert.equal(await promise,response);
  handlers.fetch({request,respondWith:p=>{promise=p}});assert.equal(await promise,response);
  handlers.fetch({request:{url:'https://demo.test/academic-content.js',method:'GET'},respondWith:p=>{promise=p}});assert.equal(await promise,response);
  handlers.fetch({request:{url:'https://external.test/verse',method:'GET'},respondWith:()=>assert.fail('must not cache external sources')});

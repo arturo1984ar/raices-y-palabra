@@ -13,6 +13,7 @@ const doc={
  addEventListener(type,handler){listeners[type]=handler},
 };
 const context=vm.createContext({document:doc,window:{scrollTo(){}},localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},console,setInterval(){},setTimeout(){return 1},clearTimeout(){},Date,confirm:()=>true});
+vm.runInContext(fs.readFileSync(path.join(__dirname,"../bible-reader.js"),"utf8"),context,{filename:"bible-reader.js"});
 vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-content.js"),"utf8"),context,{filename:"academic-content.js"});
 for(const [,file] of html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g))vm.runInContext(fs.readFileSync(path.join(__dirname,"../",file),"utf8"),context,{filename:file});
 vm.runInContext(source,context,{filename:"app-script.js"});

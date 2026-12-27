@@ -7,7 +7,7 @@
     "test": "tests"
   },
   "scripts": {
-    "test": "node tests/app.test.cjs && node tests/pwa.test.cjs && node --test tests/progress-schema.test.mjs tests/progress.test.mjs",
+    "test": "node tests/app.test.cjs && node tests/pwa.test.cjs && node --test tests/bible.test.mjs && node --test tests/progress-schema.test.mjs tests/progress.test.mjs",
     "build": "node build.mjs"
   },
   "keywords": [],

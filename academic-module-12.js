@@ -889,8 +889,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Esquematizá los criterios y su función en el diálogo.",
     "readings": [
       [
-        "Dei Verbum 12.14-16; PCB, El pueblo judío y sus Sagradas Escrituras (2001) · síntesis de lectura",
-        "El Concilio invita a interpretar géneros y unidad; el documento bíblico examina las relaciones entre la Biblia cristiana y el pueblo judío."
+        "Lc 24,25-27.44-45; 2 Tim 3,14-17; Dei Verbum 12.14-16; PCB, El pueblo judío y sus Sagradas Escrituras (2001) · síntesis de lectura",
+        "Lucas narra cómo Jesús interpreta las Escrituras; Segunda Timoteo relaciona su inspiración con la formación. El Concilio invita a interpretar géneros y unidad; el documento bíblico examina las relaciones entre la Biblia cristiana y el pueblo judío."
       ]
     ],
     "theory": [
