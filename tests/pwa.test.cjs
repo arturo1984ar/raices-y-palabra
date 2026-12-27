@@ -36,7 +36,7 @@ vm.runInContext(read('sw.js'),context);
 (async()=>{
  let promise;
  handlers.install({waitUntil:p=>{promise=p}});await promise;
- assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.ok(entries.has('/academic-content.js'));assert.equal(entries.size,10);
+ assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.ok(entries.has('/academic-content.js'));for(const [,file] of html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g))assert.ok(entries.has("/"+file));assert.equal(entries.size,10+[...html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g)].length);
  handlers.activate({waitUntil:p=>{promise=p}});await promise;
  assert.ok(claimed);assert.deepEqual(deleted,['raices-y-palabra-shell-v0']);
  const request={url:'https://demo.test/?utm_source=test',method:'GET',mode:'navigate'};
