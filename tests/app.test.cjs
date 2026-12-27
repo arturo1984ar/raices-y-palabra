@@ -68,8 +68,8 @@ listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDe
 assert.equal(run('quizScore()'),null);
 assert.equal(run('state.checks["1-1"].answers.filter(x=>x!==null).length'),0);
 run('study(1,2)');
-assert.equal(run('publishedLessons()'),252);
-assert.equal(run('foundationLessons()'),224);
+assert.equal(run('publishedLessons()'),336);
+assert.equal(run('foundationLessons()'),308);
 assert.equal(run('Object.keys(window.RaicesAcademic.routes).length'),44);
 assert.equal(run('Object.values(window.RaicesAcademic.routes).flat().length'),308);
 assert.equal(run('course.every(u=>Array.from({length:7},(_,i)=>lessonTitle(u.id,i+1)).every(t=>t && t.length>5))'),true);
@@ -86,7 +86,7 @@ for(const ref of Object.keys(context.window.RaicesAcademic.lessons)){
  assert.equal(run('quizScore()'),count);
  assert.ok(doc.getElementById("view").innerHTML.includes(`${count} de ${count} respuestas correctas`));
 }
-assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),252);
+assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),336);
 run('study(1,2)');
 listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDefault(){}});
 assert.equal(run('quizScore()'),null);
@@ -97,7 +97,15 @@ assert.ok(doc.getElementById("view").innerHTML.includes("Creación en Génesis 1
 assert.ok(doc.getElementById("view").innerHTML.includes("Comprobá lo que aprendiste"));
 assert.ok(doc.getElementById("view").innerHTML.includes("Marco de la unidad: historia y teología"));
 run('study(37,1)');
-assert.ok(doc.getElementById("view").innerHTML.includes("Guía de estudio"));
+assert.ok(doc.getElementById("view").innerHTML.includes("Material de estudio"));
+assert.ok(doc.getElementById("view").innerHTML.includes("Catecismo: la Eucaristía"));
+assert.equal(run('course.every(u=>Array.from({length:7},(_,i)=>hasLesson(u.id,i+1)).every(Boolean))'),true);
+assert.equal(run('Object.keys(window.RaicesAcademic.frameworks).length'),44);
+assert.equal(run('Object.values(window.RaicesAcademic.lessons).every(l=>l.readings.length>=1&&l.theory.length>=1&&l.quiz.length>=1&&l.work.length>20&&l.sources.length>=1&&l.quiz.every(q=>q.right>=0&&q.right<q.choices.length))'),true);
+assert.equal(run('new Set(Object.values(window.RaicesAcademic.lessons).filter(l=>l.level==="base").map(l=>l.theory[0][1])).size'),308);
+run('study(48,7)');
+assert.ok(doc.getElementById("view").innerHTML.includes("Presentación, reflexión y continuidad del estudio"));
+assert.ok(!doc.getElementById("view").innerHTML.includes("5 a 10 minutos"));
 run('study(1,2)');
 assert.equal(run('sessionCount()'),1);
 run('state=norm(JSON.parse(localStorage.getItem(STORAGE)))');
