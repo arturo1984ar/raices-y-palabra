@@ -36,13 +36,14 @@ vm.runInContext(read('sw.js'),context);
 (async()=>{
  let promise;
  handlers.install({waitUntil:p=>{promise=p}});await promise;
- assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.equal(entries.size,9);
+ assert.ok(skipped);assert.ok(entries.has('/'));assert.ok(entries.has('/manifest.webmanifest'));assert.ok(entries.has('/academic-content.js'));assert.equal(entries.size,10);
  handlers.activate({waitUntil:p=>{promise=p}});await promise;
  assert.ok(claimed);assert.deepEqual(deleted,['raices-y-palabra-shell-v0']);
  const request={url:'https://demo.test/?utm_source=test',method:'GET',mode:'navigate'};
  handlers.fetch({request,respondWith:p=>{promise=p}});assert.equal(await promise,response);assert.equal(fetched,1);
  offline=true;
  handlers.fetch({request,respondWith:p=>{promise=p}});assert.equal(await promise,response);
+ handlers.fetch({request:{url:'https://demo.test/academic-content.js',method:'GET'},respondWith:p=>{promise=p}});assert.equal(await promise,response);
  handlers.fetch({request:{url:'https://external.test/verse',method:'GET'},respondWith:()=>assert.fail('must not cache external sources')});
  console.log('PASS: manifiesto, iconos, instalación, caché sin conexión y límites de alcance');
 })().catch(error=>{console.error(error);process.exitCode=1});

@@ -13,6 +13,7 @@ const doc={
  addEventListener(type,handler){listeners[type]=handler},
 };
 const context=vm.createContext({document:doc,window:{scrollTo(){}},localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},console,setInterval(){},setTimeout(){return 1},clearTimeout(){},Date,confirm:()=>true});
+vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-content.js"),"utf8"),context,{filename:"academic-content.js"});
 vm.runInContext(source,context,{filename:"app-script.js"});
 const run=x=>vm.runInContext(x,context);
 context.URL=URL;
@@ -40,16 +41,13 @@ assert.ok(doc.getElementById("view").innerHTML.includes("Resurrección y Emaús"
 run('search="";study(1,1)');
 assert.ok(doc.getElementById("view").innerHTML.includes("Clase magistral completa"));
 run('ensure(1,1).notes="Apuntes de prueba";state.answers[1]=["Respuesta de prueba"];save()');
-doc.getElementById("minutes").value="90";
-listeners.click({target:{closest:()=>({dataset:{action:"addMinutes"}})},preventDefault(){}});
+run('ensure(1,1).minutes=90;save()'); // Preserve old backups without exposing time entry.
 assert.equal(run('get(1,1).minutes'),90);
 run('shift(1,true)');
 assert.equal(run('get(1,1).done'),true);
 assert.equal(run('current.session'),2);
-doc.getElementById("minutes").value="75";
-listeners.click({target:{closest:()=>({dataset:{action:"addMinutes"}})},preventDefault(){}});
-assert.equal(run('totalMinutes()'),165);
-assert.equal(run('get(1,2).minutes'),75);
+assert.ok(!doc.getElementById("view").innerHTML.includes('addMinutes'));
+assert.ok(!doc.getElementById("view").innerHTML.includes('Organización sugerida'));
 assert.ok(!doc.getElementById("view").innerHTML.includes("timerClock"));
 assert.ok(!doc.getElementById("view").innerHTML.includes("Nota del tutor"));
 run('study(1,1)');
@@ -68,6 +66,28 @@ assert.ok(doc.getElementById("view").innerHTML.includes("Para repasar"));
 listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDefault(){}});
 assert.equal(run('quizScore()'),null);
 assert.equal(run('state.checks["1-1"].answers.filter(x=>x!==null).length'),0);
+run('study(1,2)');
+assert.equal(run('publishedLessons()'),10);
+for(const ref of ['1-2','1-3','1-4','1-5','1-6','1-7','2-1','3-1','4-1']){
+ const [u,s]=ref.split('-').map(Number);
+ run('study('+u+','+s+')');
+ const view=doc.getElementById("view").innerHTML;
+ for(const title of ["Clase desarrollada","Qué vas a aprender","La Escritura que vamos a estudiar","Marco bíblico, histórico y teológico","Fuentes y referencias","Comprobá lo que aprendiste"])assert.ok(view.includes(title),ref+" "+title);
+ assert.ok(!view.includes("addMinutes"));
+ assert.ok(!view.includes("Organización sugerida"));
+ run('state.checks["'+ref+'"]={answers:quizFor('+u+','+s+').map(q=>q.right),checked:false}');
+ listeners.submit({target:{id:"lessonQuiz"},preventDefault(){}});
+ assert.equal(run('quizScore()'),3);
+ assert.ok(doc.getElementById("view").innerHTML.includes("3 de 3 respuestas correctas"));
+}
+assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),10);
+run('study(1,2)');
+listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDefault(){}});
+assert.equal(run('quizScore()'),null);
+assert.equal(run('quizScore(1,3)'),3);
+run('study(5,1)');
+assert.ok(doc.getElementById("view").innerHTML.includes("Guía de estudio"));
+assert.ok(!doc.getElementById("view").innerHTML.includes("Comprobá lo que aprendiste"));
 run('study(1,2)');
 assert.equal(run('sessionCount()'),1);
 run('state=norm(JSON.parse(localStorage.getItem(STORAGE)))');

@@ -1,9 +1,9 @@
 "use strict";
 // Sólo se almacena el contenido estático de la escuela. Los apuntes permanecen
 // en el almacenamiento local del usuario; las bibliotecas externas no se cachean.
-const CACHE = "raices-y-palabra-shell-v3";
+const CACHE = "raices-y-palabra-shell-v4";
 const SHELL = [
-  "/", "/index.html", "/manifest.webmanifest", "/auth-client.js", "/auth.css",
+  "/", "/index.html", "/manifest.webmanifest", "/auth-client.js", "/auth.css", "/academic-content.js",
   "/icons/icon-192.png", "/icons/icon-512.png",
   "/icons/icon-maskable.png", "/icons/apple-touch-icon.png"
 ];

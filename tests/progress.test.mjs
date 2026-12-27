@@ -32,3 +32,5 @@ test('per-user data separation and optimistic revision checks',async()=>{
   let read=await handler('a')(req());assert.equal(read.headers.get('cache-control'),'private, no-store');assert.equal((await read.json()).snapshot.sessions['1-1'].notes,'updated A');
 });
 test('reject invalid backups',()=>{assert.equal(validSnapshot({version:1}),false);assert.equal(validSnapshot(snapshot()),true);assert.equal(validSnapshot({...snapshot(),last:{unit:49,session:1}}),false)});
+
+test("supports separate checks for every session and rejects invalid check keys",()=>{const checks={"1-1":{answers:[0,1],checked:true},"1-2":{answers:[null,2],checked:false},"48-7":{answers:[1],checked:true}};assert.equal(validSnapshot({...snapshot(),checks}),true);assert.equal(validSnapshot({...snapshot(),checks:{"49-1":{answers:[0],checked:true}}}),false);assert.equal(validSnapshot({...snapshot(),checks:{"2-3":{answers:[99],checked:true}}}),false);});
