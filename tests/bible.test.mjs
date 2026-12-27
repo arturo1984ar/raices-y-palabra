@@ -20,7 +20,13 @@ test('edición católica íntegra, origen y licencia',()=>{
 });
 test('lecturas de 336 clases tienen capítulos accesibles y referencias complementarias separadas',()=>{
   for(const [key,l] of Object.entries(course.lessons)){
-    const parsed=l.readings.flatMap(([r])=>reader.parse(r).passages);
+    const all=l.readings.map(([r])=>reader.parse(r));
+    for(const row of all) {
+      // Las fuentes no bíblicas se presentan separadamente. No permitir que
+      // una abreviatura bíblica no reconocida se pierda silenciosamente.
+      for(const other of row.other) assert.match(other,/^(Catecismo|Dei Verbum|Nostra aetate|Josefo|Regla de la Comunidad|Sal 151 \(tradición griega\)|1QIsa|Pirkei Avot|Mishná Yadayim|PCB,)/,key+': referencia sin reconocer '+other);
+    }
+    const parsed=all.flatMap(r=>r.passages);
     assert.ok(parsed.length,key+' no tiene referencia bíblica');
     for(const p of parsed)for(const r of reader.resolve(p,corpus))assert.ok(!r.missing,key+': '+p.book+' '+p.ch);
   }
@@ -30,6 +36,7 @@ test('lecturas de 336 clases tienen capítulos accesibles y referencias compleme
   function awaitSourcePlaceholder(){return reader.placeholder('Lucas 4,16–21');}
 });
 test('selección de rangos, numeración de Salmos y Joel, y referencias no bíblicas',()=>{
+  assert.equal(reader.parse('Lev 19,18').passages[0].book,'LEV');
   const p=reader.parse('Lc 24,25–27.44–49; Is 52,13–53,12; Dei Verbum 12');
   assert.equal(p.passages.length,3);
   assert.equal(p.other.length,1);
