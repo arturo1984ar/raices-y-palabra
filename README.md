@@ -1,6 +1,6 @@
 # Raíces y Palabra — Escuela bíblica
 
-Escuela web de 48 unidades, 336 sesiones orientativas, método judío-cristiano y ritmo libre. Las primeras ocho unidades contienen sus siete clases desarrolladas, 56 sesiones en total. Los módulos 3 a 12 cuentan además con 280 materiales de estudio de base (un marco histórico y teológico por unidad, síntesis de pasajes, explicación específica, práctica y autoevaluación). No quedan sesiones solamente con guías vacías: las 336 cuentan con contenido de estudio. No se considera concluida la revisión académica ni la profundidad de las 280 clases de base. El contenido nuevo está separado de la interfaz en `academic-content.js` y los archivos `academic-module-XX.js`. Cada nueva clase incorpora introducción, objetivos, pasajes seleccionados, formación, actividades, fuentes y autoevaluación.
+Escuela web de 48 unidades, 336 sesiones orientativas, método judío-cristiano y ritmo libre. Las primeras doce unidades contienen sus siete clases desarrolladas, 84 sesiones en total. Los módulos 4 a 12 cuentan además con 252 materiales de estudio de base (un marco histórico y teológico por unidad, síntesis de pasajes, explicación específica, práctica y autoevaluación). No quedan sesiones solamente con guías vacías: las 336 cuentan con contenido de estudio. No se considera concluida la revisión académica ni la profundidad de las 252 clases de base. El contenido nuevo está separado de la interfaz en `academic-content.js` y los archivos `academic-module-XX.js`. Cada nueva clase incorpora introducción, objetivos, pasajes seleccionados, formación, actividades, fuentes y autoevaluación.
 
 ## Programa y aprendizaje
 
@@ -21,7 +21,7 @@ Despliegue: `npm ci && npm run build`; Netlify aplica las migraciones de `netlif
 
 ## Reconstrucción académica (rama de trabajo)
 
-Estado: 336 de 336 sesiones con contenido (56 clases avanzadas de unidades 1–8 y 280 materiales de base de unidades 9–48). No quedan guías sin contenido. Las 280 sesiones de base todavía no alcanzan el nivel de desarrollo de las 56 clases avanzadas. Los materiales de base cuentan ahora con una edición bíblica completa integrada, además de comentarios; requieren ampliar la bibliografía académica, profundidad y revisión editorial. No publicar ni fusionar en `main` hasta terminar el contenido, revisar las referencias y probar registro, sincronización, caché, navegación y construcción completa. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.
+Estado: 336 de 336 sesiones con contenido (84 clases avanzadas de unidades 1–12 y 252 materiales de base de unidades 13–48). No quedan guías sin contenido. Las 252 sesiones de base todavía no alcanzan el nivel de desarrollo de las 84 clases avanzadas. Los materiales de base cuentan ahora con una edición bíblica completa integrada, además de comentarios; requieren ampliar la bibliografía académica, profundidad y revisión editorial. No publicar ni fusionar en `main` hasta terminar el contenido, revisar las referencias y probar registro, sincronización, caché, navegación y construcción completa. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.
 
 
 ## Biblia integrada (edición histórica)
