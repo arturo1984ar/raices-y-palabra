@@ -1241,6 +1241,1404 @@ window.RaicesAcademic = {
           "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
         ]
       ]
+    },
+    "3-2": {
+      "title": "Narración bíblica e historia antigua",
+      "intro": "¿Una narración antigua funciona como un informe contemporáneo? La Biblia contiene memoria histórica y elaboración literaria. Aprender a distinguir ambas dimensiones nos acerca al texto.",
+      "goals": "Reconocer narrador, trama y perspectivas; distinguir afirmación textual, dato histórico e hipótesis; analizar el relato de Jonás como composición narrativa.",
+      "readings": [
+        [
+          "Jon 1,1–3",
+          "La palabra del Señor llegó a Jonás, hijo de Amitay: Levántate, ve a Nínive, la gran ciudad, y proclama contra ella, porque su maldad ha llegado hasta mí. Jonás se levantó para huir a Tarsis, lejos de la presencia del Señor. Bajó a Jope, encontró una nave que iba a Tarsis, pagó el pasaje y embarcó para irse lejos del Señor."
+        ],
+        [
+          "Jon 4,10–11",
+          "El Señor dijo: Tú te preocupas por una planta por la que no trabajaste ni hiciste crecer, que nació en una noche y pereció en otra. ¿Y no voy a preocuparme yo por Nínive, esa gran ciudad, con tantas personas que no distinguen su derecha de su izquierda, y tantos animales?"
+        ]
+      ],
+      "theory": [
+        [
+          "La construcción del relato",
+          "Jonás recibe una misión, huye en dirección contraria y atraviesa peripecias hasta llegar a Nínive. El narrador crea contrastes: los marineros extranjeros temen a Dios, los ninivitas reaccionan y el profeta se resiste. La pregunta final no se responde dentro del libro; dirige al lector hacia una reflexión sobre misericordia y límites propios. La arquitectura literaria es relevante para el significado."
+        ],
+        [
+          "Historia y mundo narrado",
+          "Nínive fue una gran ciudad asiria y su caída ocurrió en 612 a. C. El nombre de Jonás hijo de Amitay también aparece en 2 Re 14,25. El libro de Jonás presenta esos elementos en una composición cuya datación y género preciso son discutidos; muchos estudios la leen como narración didáctica de marcada ironía. Identificar lugares históricos no demuestra automáticamente la historicidad de cada escena. Tampoco la forma didáctica elimina la pregunta por la presencia histórica de Israel y Asiria."
+        ],
+        [
+          "El mundo de los lectores",
+          "Para un pueblo que conoció el poder asirio, representar la salvación de Nínive cuestiona una visión de la misericordia reservada únicamente a la propia comunidad. El autor hace trabajar al lector mediante exageración, inversión de papeles y pregunta abierta. Una lectura católica puede reconocer la universalidad de la compasión divina sin usar el relato para despreciar al pueblo de Israel: el propio libro pertenece a su tradición."
+        ],
+        [
+          "Método histórico-literario",
+          "La investigación distingue los acontecimientos del mundo narrado, las circunstancias de composición y la recepción posterior. Para establecer una afirmación histórica conviene consultar documentación externa, arqueología e historiografía. Para interpretar al personaje observamos acciones, diálogos, repetición y desenlace. No pretendemos que uno de los métodos sustituya al otro."
+        ]
+      ],
+      "work": "Explicá la diferencia entre el dato histórico de Nínive y el mensaje de Jonás 4. Registrá tres contrastes del relato y cómo ayudan a comprender la pregunta final.",
+      "quiz": [
+        {
+          "q": "¿Qué identifica una lectura literaria de Jonás?",
+          "choices": [
+            "Solo el mapa de rutas comerciales.",
+            "Contrastes, ironía, acciones y pregunta final.",
+            "La doctrina de todos los asirios."
+          ],
+          "right": 1,
+          "why": "La organización narrativa comunica el sentido."
+        },
+        {
+          "q": "¿Un lugar histórico demuestra todos los episodios del relato?",
+          "choices": [
+            "No; exige distinguir evidencia geográfica y género.",
+            "Sí, necesariamente.",
+            "Solo si el relato tiene diálogo."
+          ],
+          "right": 0,
+          "why": "La existencia del escenario no es verificación de cada escena."
+        },
+        {
+          "q": "¿Qué cuestión plantea Jon 4?",
+          "choices": [
+            "La cantidad de monedas del pasaje.",
+            "La longitud de los rollos.",
+            "La misericordia de Dios más allá de la expectativa del profeta."
+          ],
+          "right": 2,
+          "why": "El contraste entre planta y ciudad culmina en esa pregunta."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ],
+        [
+          "Textos primarios: Jon 1–4; 2 Re 14,25",
+          ""
+        ]
+      ]
+    },
+    "3-3": {
+      "title": "Poesía hebrea y el lenguaje de los salmos",
+      "intro": "Los salmos fueron escritos para decir, cantar y rezar. Sus imágenes y repeticiones hacen audible una experiencia de Dios que no puede reducirse a información.",
+      "goals": "Reconocer paralelismo, metáfora y voz poética; distinguir súplica, alabanza y confianza; leer el salmo en su propio género.",
+      "readings": [
+        [
+          "Sal 19,2–3",
+          "Los cielos cuentan la gloria de Dios y el firmamento anuncia la obra de sus manos. Un día transmite la palabra a otro día, y una noche comunica conocimiento a otra noche."
+        ],
+        [
+          "Sal 23,1–3",
+          "El Señor es mi pastor: nada me falta. En verdes pastos me hace descansar, me conduce a aguas tranquilas y restaura mi vida. Me guía por sendas de justicia por causa de su nombre."
+        ],
+        [
+          "Sal 13,2–3",
+          "¿Hasta cuándo, Señor, me olvidarás para siempre? ¿Hasta cuándo esconderás de mí tu rostro? ¿Hasta cuándo llevaré preocupaciones en mi alma y tristeza en mi corazón todo el día?"
+        ]
+      ],
+      "theory": [
+        [
+          "Paralelismo y semántica",
+          "La poesía hebrea construye relaciones entre miembros de una oración. En Sal 19, cielos y firmamento, gloria y obra de las manos, narran mediante expresiones paralelas. Un segundo miembro puede repetir, precisar, contrastar o ampliar el primero. No siempre es una simetría perfecta: el lector debe observar la relación particular en vez de aplicar una fórmula rígida."
+        ],
+        [
+          "Metáfora y experiencia",
+          "Sal 23 utiliza la imagen del pastor, con acciones de alimentar, guiar y proteger. No afirma que Dios tenga físicamente la profesión de pastor. La metáfora comunica cercanía y confianza mediante un mundo cultural comprensible. Recuperar el sentido figurado hace que el salmo tenga densidad, no que pierda verdad."
+        ],
+        [
+          "Géneros de oración",
+          "Sal 19 se abre con alabanza; Sal 23 expresa confianza; Sal 13 comienza con lamento. La súplica de quien siente abandono es una forma real de oración, no necesariamente una negación de la fe. El salterio recoge experiencias diversas de Israel que la comunidad puede hacer propias. Un salmo también puede reunir más de una forma de oración."
+        ],
+        [
+          "Recepción cristiana",
+          "El cristianismo heredó la oración de los salmos. Jesús y los primeros creyentes viven dentro de esta tradición; los salmos siguen presentes en la liturgia católica. Su lectura cristiana no borra la primera voz israelita. Distinguir la oración original y su uso litúrgico posterior permite escuchar ambas dimensiones."
+        ]
+      ],
+      "work": "Marcá los pares paralelos en Sal 19 y la metáfora central de Sal 23. Compará las emociones del salmo de confianza con el lamento y escribí por qué ambas pueden pertenecer a la oración.",
+      "quiz": [
+        {
+          "q": "¿Cómo funciona el paralelismo?",
+          "choices": [
+            "Relaciona miembros que se repiten, contrastan o amplían.",
+            "Convierte toda poesía en cronología.",
+            "Impide interpretar imágenes."
+          ],
+          "right": 0,
+          "why": "Es un recurso central de la poesía hebrea."
+        },
+        {
+          "q": "¿Qué comunica el pastor en Sal 23?",
+          "choices": [
+            "Una descripción anatómica de Dios.",
+            "Una imagen de cuidado, guía y confianza.",
+            "Un censo de rebaños."
+          ],
+          "right": 1,
+          "why": "La metáfora permite expresar una relación."
+        },
+        {
+          "q": "¿El lamento de Sal 13 excluye la fe?",
+          "choices": [
+            "Siempre.",
+            "Solo si se lee en voz alta.",
+            "No: la súplica puede ser diálogo creyente en el dolor."
+          ],
+          "right": 2,
+          "why": "El salterio contiene distintas experiencias de oración."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Textos primarios: Sal 13; 19; 23; 104",
+          ""
+        ]
+      ]
+    },
+    "3-4": {
+      "title": "Ley, profecía y sabiduría: tres modos de enseñar",
+      "intro": "La instrucción legal, el oráculo profético y la máxima sapiencial tienen funciones distintas. Leerlos de la misma forma oculta sus preguntas centrales.",
+      "goals": "Identificar las características de ley, profecía y sabiduría; distinguir precepto, denuncia y máxima; relacionarlos sin borrar sus géneros.",
+      "readings": [
+        [
+          "Lv 19,9–10",
+          "Cuando recojan la cosecha de su tierra, no segarás hasta el borde de tu campo ni recogerás las espigas caídas. No rebuscarás tu viña ni recogerás sus uvas caídas: las dejarás para el pobre y el extranjero. Yo soy el Señor, su Dios."
+        ],
+        [
+          "Am 5,24",
+          "Que el derecho fluya como el agua y la justicia como un torrente que no se seca."
+        ],
+        [
+          "Prov 26,4–5",
+          "No respondas al necio de acuerdo con su necedad, para que no te vuelvas semejante a él. Responde al necio según su necedad, para que no se crea sabio a sus propios ojos."
+        ]
+      ],
+      "theory": [
+        [
+          "La ley como instrucción",
+          "La Torá incluye normas rituales, sociales, narraciones e instrucción. Lv 19,9–10 presenta un precepto que protege al pobre y al extranjero mediante prácticas agrícolas. Su forma imperativa y destinatarios son concretos. El sentido teológico reconoce la santidad de Dios vinculada a la convivencia. La aplicación contemporánea exige distinguir sociedad agraria antigua y condiciones actuales."
+        ],
+        [
+          "El oráculo profético",
+          "Amós desarrolla su predicación en el siglo VIII a. C., en un contexto de desigualdad y denuncia de prácticas que contradicen la alianza. Am 5 emplea imágenes de agua para reclamar justicia. El profeta no se limita a predecir el futuro: interpreta la situación de su comunidad a la luz de la relación con Dios."
+        ],
+        [
+          "La máxima sapiencial",
+          "Prov 26 presenta dos consejos aparentemente opuestos lado a lado. El propósito de un proverbio no es establecer una regla mecánica aplicable a todo momento. Enseña discernimiento: en una situación conviene no entrar en una disputa necia; en otra conviene responder para cuestionar su falsa seguridad. El contexto es decisivo."
+        ],
+        [
+          "Relación entre géneros",
+          "La ley, la profecía y la sabiduría convergen en el cuidado de una vida justa, pero no son intercambiables. El profeta lleva una norma o una relación de alianza a una situación de crisis; la sabiduría examina la conducta particular. Distinguir sus modos de hablar ayuda a formular aplicaciones responsables."
+        ]
+      ],
+      "work": "Compará el precepto agrícola, la imagen profética y las máximas de Proverbios. Explicá un riesgo de interpretar cada uno como si fuera el mismo género.",
+      "quiz": [
+        {
+          "q": "¿Qué forma tiene Lv 19,9–10?",
+          "choices": [
+            "Un precepto que regula una situación agrícola y protege a personas vulnerables.",
+            "Una parábola de Jesús.",
+            "Un himno de alabanza."
+          ],
+          "right": 0,
+          "why": "El texto ordena dejar parte de la cosecha."
+        },
+        {
+          "q": "¿Amós es solamente un predictor de acontecimientos?",
+          "choices": [
+            "Sí.",
+            "No, también denuncia e interpreta su tiempo a la luz de Dios.",
+            "Sí, excluye la justicia."
+          ],
+          "right": 1,
+          "why": "Am 5 expresa una exigencia profética."
+        },
+        {
+          "q": "¿Cómo leer Prov 26,4–5?",
+          "choices": [
+            "Como un error sin sentido.",
+            "Como dos normas que deben cumplirse simultáneamente.",
+            "Como consejos que requieren discernir situaciones."
+          ],
+          "right": 2,
+          "why": "La proximidad de ambos obliga a evaluar el contexto."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Textos primarios: Lv 19; Am 5; Prov 26",
+          ""
+        ]
+      ]
+    },
+    "3-5": {
+      "title": "Parábolas y apocalíptica: figuras que enseñan",
+      "intro": "Un relato figurado y una visión simbólica pueden comunicar verdades profundas sin ser descripciones fotográficas. Las parábolas de Jesús y Daniel 7 permiten comparar dos géneros.",
+      "goals": "Reconocer la función narrativa de una parábola y los símbolos de una visión apocalíptica; evitar alegorías arbitrarias y predicciones sensacionalistas.",
+      "readings": [
+        [
+          "Lc 10,36–37",
+          "¿Cuál de los tres te parece que se hizo prójimo del que cayó en manos de los asaltantes? Él respondió: el que practicó misericordia con él. Jesús le dijo: ve y haz tú lo mismo."
+        ],
+        [
+          "Dn 7,13–14",
+          "Miraba en visiones nocturnas: con las nubes del cielo venía alguien semejante a un hijo de hombre. Llegó hasta el Anciano y fue presentado ante él. Le fueron dados dominio, gloria y reino, para que le sirvieran todos los pueblos, naciones y lenguas. Su dominio es eterno y su reino no será destruido."
+        ],
+        [
+          "Dn 7,17–18",
+          "Esas cuatro grandes bestias son cuatro reyes que se levantarán de la tierra. Pero los santos del Altísimo recibirán el reino y lo poseerán por siempre."
+        ]
+      ],
+      "theory": [
+        [
+          "La parábola como pregunta",
+          "En Lc 10 un experto en la Ley pregunta quién es su prójimo. Jesús narra el encuentro con una persona herida y transforma la cuestión: no se trata de trazar el límite de quien merece ayuda sino de hacerse prójimo. El desenlace explícito orienta la interpretación. No es necesario asignar a cada detalle del camino un código doctrinal."
+        ],
+        [
+          "La visión apocalíptica",
+          "Daniel 7 presenta bestias, figuras celestiales y un tribunal. La propia visión interpreta las bestias como reyes. El género apocalíptico utiliza señales simbólicas para revelar una perspectiva divina sobre crisis de la historia. Su mundo está ligado a conflictos y opresión; la forma final de Daniel se sitúa habitualmente en la crisis del siglo II a. C., aunque incluye tradiciones anteriores."
+        ],
+        [
+          "Historia y esperanza",
+          "El contraste entre poderes bestiales y la figura humana expresa esperanza en un dominio que proviene de Dios. Los Evangelios emplean el título Hijo del hombre, con resonancias diversas, y en ciertos pasajes se relaciona con Daniel 7. La lectura cristológica es una recepción posterior del símbolo, no una licencia para identificar cada lengua, nube o bestia con una noticia actual."
+        ],
+        [
+          "Una regla de interpretación",
+          "Antes de extraer una aplicación, preguntá quién habla, qué explica el propio texto y cuál es el efecto sobre su audiencia. En una parábola el giro narrativo interpela; en una visión apocalíptica las imágenes interpretan una realidad desde la esperanza. Ambos géneros pueden sostener una ética de perseverancia y misericordia, mediante recursos diferentes."
+        ]
+      ],
+      "work": "Escribí para cada género su situación, símbolo o giro decisivo, mensaje y un ejemplo de lectura equivocada. Contrastá una visión de Daniel con la explicación que el mismo texto ofrece.",
+      "quiz": [
+        {
+          "q": "¿Qué cambio propone Lc 10?",
+          "choices": [
+            "Clasificar quién es digno de ayuda.",
+            "Convertirse en prójimo mediante misericordia.",
+            "Describir todas las rutas de Judea."
+          ],
+          "right": 1,
+          "why": "El cierre responde mediante una acción."
+        },
+        {
+          "q": "¿Qué indica Dn 7 sobre las bestias?",
+          "choices": [
+            "Las identifica como reyes dentro de la visión.",
+            "Las presenta como especies zoológicas modernas.",
+            "No les atribuye ningún significado."
+          ],
+          "right": 0,
+          "why": "La explicación interna orienta los símbolos."
+        },
+        {
+          "q": "¿Cómo usar un texto apocalíptico hoy?",
+          "choices": [
+            "Para fechar con certeza el fin del mundo.",
+            "Para identificar sin evidencia gobernantes concretos.",
+            "Para comprender símbolos en su contexto y recibir la esperanza que expresan."
+          ],
+          "right": 2,
+          "why": "La lectura contextual evita la especulación."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Textos primarios: Lc 10; Dn 7",
+          ""
+        ]
+      ]
+    },
+    "3-6": {
+      "title": "Taller: comparar relatos de creación",
+      "intro": "Génesis 1 y 2 son dos modos de presentar la creación y la persona humana. Vamos a comparar sus estructuras para aprender a leer diferencias con rigor.",
+      "goals": "Observar organización, vocabulario y centro de interés; distinguir finalidad teológica y pregunta científica; redactar una comparación textual.",
+      "readings": [
+        [
+          "Gn 1,26–27",
+          "Dios dijo: hagamos al ser humano a nuestra imagen, conforme a nuestra semejanza, y que tenga dominio sobre los peces del mar, las aves del cielo, los animales y toda la tierra. Dios creó al ser humano a su imagen; a imagen de Dios lo creó; varón y mujer los creó."
+        ],
+        [
+          "Gn 2,7",
+          "El Señor Dios formó al ser humano del polvo del suelo, sopló en su nariz aliento de vida y el ser humano llegó a ser un ser viviente."
+        ],
+        [
+          "Gn 2,15",
+          "El Señor Dios tomó al ser humano y lo puso en el jardín de Edén para trabajarlo y cuidarlo."
+        ]
+      ],
+      "theory": [
+        [
+          "Estructura y vocabulario",
+          "Gn 1 ordena su narración en secuencias de días, fórmulas de palabra divina, observaciones de bondad y un ritmo que culmina en el descanso. Gn 2,4b en adelante se concentra en el jardín, la formación del humano, su relación con el suelo y la convivencia. Las diferentes imágenes y secuencias indican enfoques literarios distintos. La delimitación de las tradiciones que componen el Pentateuco sigue siendo objeto de investigación."
+        ],
+        [
+          "Adam y adamá",
+          "El hebreo establece un vínculo sonoro y semántico entre el ser humano (adám) y el suelo (adamá). Gn 2,7 presenta la criatura vinculada a la materia y animada por el aliento recibido de Dios. No es un tratado moderno de anatomía; su imagen sitúa la vida humana como don, dependencia y relación con la tierra."
+        ],
+        [
+          "Imagen y responsabilidad",
+          "Gn 1,26–27 afirma la imagen divina del ser humano, varón y mujer. En 2,15 el humano recibe la tarea de trabajar y cuidar el jardín. Juntos, los textos fundamentan una lectura de dignidad y responsabilidad. El dominio no equivale automáticamente a explotación sin límites. La doctrina católica sobre la creación y la dignidad humana recibe estas afirmaciones en una comprensión más amplia de la Escritura."
+        ],
+        [
+          "Qué no deducir",
+          "Las diferencias en la presentación no deben resolverse imponiendo a ambos textos una cronología que no enuncian. El análisis literario reconoce sus afirmaciones propias; la historia de la composición formula hipótesis; las ciencias naturales investigan procesos del mundo físico. La relación entre esos campos requiere precisión, no enfrentamiento simplista."
+        ]
+      ],
+      "work": "Hacé una comparación de Gn 1 y Gn 2 con cuatro campos: organización, sujeto de la acción divina, imagen del humano y tarea encomendada. Escribí una conclusión teológica común que no borre las diferencias.",
+      "quiz": [
+        {
+          "q": "¿Cómo se organiza Gn 1?",
+          "choices": [
+            "Mediante secuencias y fórmulas de palabra y bondad de la creación.",
+            "Como una carta personal de Pablo.",
+            "Como una visión de bestias."
+          ],
+          "right": 0,
+          "why": "La estructura repetitiva forma parte de su significado."
+        },
+        {
+          "q": "¿Qué expresa el vínculo adám–adamá?",
+          "choices": [
+            "Una identificación de dos reyes.",
+            "La relación del ser humano con el suelo en el relato.",
+            "La fecha de composición exacta."
+          ],
+          "right": 1,
+          "why": "La relación verbal ayuda a entender la imagen."
+        },
+        {
+          "q": "¿Qué actitud favorece Gn 2,15?",
+          "choices": [
+            "La explotación ilimitada.",
+            "El rechazo de toda actividad humana.",
+            "El trabajo y cuidado de la tierra."
+          ],
+          "right": 2,
+          "why": "El texto une cultivo y cuidado."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Textos primarios: Gn 1–2",
+          ""
+        ]
+      ]
+    },
+    "3-7": {
+      "title": "Síntesis: elegir un método según el texto",
+      "intro": "Llegamos al cierre de géneros literarios. El objetivo es distinguir formas de lenguaje y elegir preguntas adecuadas antes de formular una interpretación.",
+      "goals": "Reconocer seis familias literarias, establecer límites de una lectura y justificar decisiones interpretativas con ejemplos.",
+      "readings": [
+        [
+          "Lc 1,1–2",
+          "Muchos han intentado organizar un relato de los hechos cumplidos entre nosotros, según lo transmitieron quienes fueron desde el principio testigos y servidores de la palabra."
+        ],
+        [
+          "Sal 104,24",
+          "¡Cuántas son tus obras, Señor! Las hiciste todas con sabiduría; la tierra está llena de tus criaturas."
+        ],
+        [
+          "Prov 1,5–6",
+          "Que el sabio escuche y aumente su saber, que el inteligente adquiera orientación, para entender proverbios y comparaciones, dichos de sabios y sus enigmas."
+        ]
+      ],
+      "theory": [
+        [
+          "Una matriz de lectura",
+          "Para un relato preguntá por acciones, narrador, trama y relación con el mundo histórico. Para un poema, por voz, imágenes y paralelismo. Para la instrucción legal, por destinatarios, situación regulada y propósito. Para la profecía, por crisis, denuncia y promesa. Para un proverbio, por situaciones en las que resulta válido. Para apocalíptica, por imágenes e interpretación interna."
+        ],
+        [
+          "Géneros mixtos",
+          "Los libros bíblicos no se reducen necesariamente a una sola forma. Dentro de un relato puede haber poemas, oráculos o listas; en un libro profético puede haber narración y discursos; un salmo puede pasar del lamento a la confianza. El género se identifica a partir del pasaje concreto y su función en el conjunto."
+        ],
+        [
+          "El criterio eclesial",
+          "Dei Verbum 12 vincula la interpretación con las formas literarias y la situación histórica de los autores. El lector creyente no queda dispensado de investigar. Leer en la unidad de la Escritura significa relacionar textos respetando sus voces, no uniformarlas. El mismo Dios se hace conocer a través de la diversidad de lenguajes humanos."
+        ],
+        [
+          "Comprobar lo aprendido",
+          "Una buena exégesis responde preguntas observables y explica por qué el género modifica la lectura. Un error típico consiste en tomar una poesía como ciencia, una máxima como ley inflexible, una parábola como crónica o una visión como calendario. Corregir esas confusiones es parte del progreso."
+        ]
+      ],
+      "work": "Elegí un pasaje narrativo, uno poético y otro profético. Redactá para cada uno dos preguntas de análisis y una afirmación que no podría deducirse de su género. Terminá con una explicación de Dei Verbum 12.",
+      "quiz": [
+        {
+          "q": "¿Cómo se reconoce un género?",
+          "choices": [
+            "Por el nombre del libro solamente.",
+            "Por recursos, forma y función de la unidad textual.",
+            "Por la cantidad de versículos."
+          ],
+          "right": 1,
+          "why": "Un mismo libro puede reunir distintos géneros."
+        },
+        {
+          "q": "¿Qué pregunta corresponde a un poema?",
+          "choices": [
+            "Qué imagen y paralelismo expresan su voz.",
+            "Qué fecha exacta tiene cada metáfora.",
+            "Qué tribunal civil dictó el verso."
+          ],
+          "right": 0,
+          "why": "La poesía comunica mediante imágenes y relaciones."
+        },
+        {
+          "q": "¿Qué exige Dei Verbum 12?",
+          "choices": [
+            "Que no se estudie la historia.",
+            "Uniformar todos los géneros.",
+            "Examinar la intención y las formas literarias, entre otros criterios de interpretación."
+          ],
+          "right": 2,
+          "why": "El criterio eclesial reconoce la diversidad de lenguajes."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ]
+      ]
+    },
+    "4-2": {
+      "title": "Contexto histórico y contexto literario",
+      "intro": "La interpretación empieza situando el texto dentro de un libro y un mundo histórico. Vamos a distinguir ambos contextos y a aprender a formular preguntas que puedan responderse con evidencia.",
+      "goals": "Delimitar una unidad textual; reconocer su contexto inmediato y histórico; diferenciar acontecimientos documentados de reconstrucciones probables.",
+      "readings": [
+        [
+          "Jr 7,3–4",
+          "Así dice el Señor de los ejércitos, Dios de Israel: mejoren sus caminos y sus acciones, y los haré habitar en este lugar. No confíen en palabras engañosas que dicen: templo del Señor, templo del Señor, templo del Señor."
+        ],
+        [
+          "Jr 7,9–11",
+          "¿Robar, matar, adulterar, jurar falsamente, ofrecer incienso a Baal, seguir dioses que no conocían, y después venir a presentarse delante de mí en esta casa sobre la que se invoca mi nombre y decir: estamos a salvo, para seguir haciendo todas estas abominaciones? ¿Se ha convertido esta casa en una cueva de ladrones a sus ojos?"
+        ],
+        [
+          "Mc 11,17",
+          "Les enseñaba diciendo: ¿No está escrito: mi casa será llamada casa de oración para todos los pueblos? Pero ustedes la han convertido en cueva de ladrones."
+        ]
+      ],
+      "theory": [
+        [
+          "Delimitación y contexto inmediato",
+          "Jr 7 abre un discurso de denuncia en torno al templo. El triple grito de seguridad del versículo 4 contrasta con la lista de acciones que desmienten la confianza. Si leemos solo la expresión cueva de ladrones perdemos la relación entre lugar de culto, conducta y protección presumida. La secuencia narrativa y retórica delimita el problema."
+        ],
+        [
+          "Horizonte histórico",
+          "El ministerio de Jeremías ocurre en la crisis del reino de Judá, bajo la presión de grandes potencias y antes de la destrucción del templo por Babilonia. La confianza en Jerusalén podía convertirse en seguridad religiosa desligada de la justicia. El relato de Jr 26 presenta una predicación vinculada a este tema. La datación exacta de cada versión del discurso y su proceso de transmisión requieren estudio; no todos sus versículos son una transcripción periodística."
+        ],
+        [
+          "Recepción en Marcos",
+          "Mc 11,17 reúne Is 56,7 con Jr 7,11 dentro del gesto de Jesús en el templo. El lector del Evangelio reconoce una tradición profética de crítica a un culto que contradice la misión de la casa de Dios. Jesús no denuncia la mera existencia del templo como si la religión de Israel fuera intrínsecamente injusta; la formulación debe situarse en la escena y el argumento."
+        ],
+        [
+          "Texto, contexto y evidencia",
+          "Un contexto literario se verifica leyendo lo anterior y lo posterior. Un contexto histórico se reconstruye comparando relatos, datos independientes, instituciones y cronologías. La exégesis responsable indica de dónde procede cada información. Si una hipótesis es discutida, se presenta como hipótesis y no como dato demostrado."
+        ]
+      ],
+      "work": "Leé las tres selecciones y redactá una ficha que delimite Jr 7, describa su conflicto, identifique las citas de Marcos y señale una pregunta histórica que necesitaría otras fuentes.",
+      "quiz": [
+        {
+          "q": "¿Por qué leer el discurso de Jr 7 entero?",
+          "choices": [
+            "Para reconocer cómo la denuncia del templo se relaciona con las acciones injustas.",
+            "Porque cada versículo es independiente.",
+            "Para sustituir el texto por una fecha."
+          ],
+          "right": 0,
+          "why": "El contexto inmediato enlaza el culto y la conducta."
+        },
+        {
+          "q": "¿Qué citas reúne Mc 11,17?",
+          "choices": [
+            "Gn 1 y Ex 12.",
+            "Is 56 y Jr 7.",
+            "Sal 23 y Dn 7."
+          ],
+          "right": 1,
+          "why": "Las formulaciones de oración y cueva de ladrones remiten a esos profetas."
+        },
+        {
+          "q": "¿Qué distingue contexto histórico de literario?",
+          "choices": [
+            "Ambos se deducen siempre de una frase.",
+            "No existe diferencia.",
+            "El histórico reconstruye circunstancias; el literario examina el lugar del pasaje en su obra."
+          ],
+          "right": 2,
+          "why": "Las dos dimensiones se complementan."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ],
+        [
+          "Textos primarios: Jr 7; Jr 26; Is 56; Mc 11",
+          ""
+        ]
+      ]
+    },
+    "4-3": {
+      "title": "Palabras, traducción y lectura judía",
+      "intro": "Un término no tiene siempre un único equivalente. Vamos a leer una palabra clave de la alianza y su recepción en el Nuevo Testamento, respetando las tradiciones de interpretación.",
+      "goals": "Comprobar el sentido contextual de jésed y éleos; identificar el papel de una traducción y los límites de un estudio de palabras.",
+      "readings": [
+        [
+          "Os 6,6",
+          "Porque quiero fidelidad amorosa y no sacrificio, conocimiento de Dios más que holocaustos."
+        ],
+        [
+          "Mt 9,12–13",
+          "Jesús lo oyó y dijo: no necesitan médico los sanos, sino los enfermos. Vayan a aprender qué significa: quiero misericordia y no sacrificio. Porque no vine a llamar a justos, sino a pecadores."
+        ],
+        [
+          "Sal 136,1",
+          "Den gracias al Señor porque es bueno, porque para siempre permanece su amor fiel."
+        ]
+      ],
+      "theory": [
+        [
+          "La palabra en la alianza",
+          "Jésed (חֶסֶד) expresa matices de bondad, lealtad, amor fiel o misericordia. Su sentido depende de las relaciones y acciones que describe. En Oseas 6 se contrasta la fidelidad deseada por Dios con un culto practicado sin conocimiento verdadero de él. Sal 136 repite la permanencia del amor divino como estribillo que interpreta las acciones recordadas por Israel."
+        ],
+        [
+          "Del hebreo al Evangelio",
+          "La tradición griega traduce jésed con términos que en diferentes contextos pueden expresar misericordia, como éleos (ἔλεος). Mateo 9 cita Os 6,6 en una escena de comida con publicanos y pecadores. La cita aporta una clave para interpretar la conducta de Jesús. El vínculo se apoya en un pasaje concreto, no solamente en una semejanza de diccionario."
+        ],
+        [
+          "No equivocarse de método",
+          "La etimología puede orientar, pero el significado no se deduce siempre de raíces ni se exporta idéntico a todas las apariciones. El contexto permite seleccionar matices. Comparar traducciones ayuda a reconocer opciones legítimas: amor fiel puede destacar lealtad y misericordia puede destacar compasión. Ninguno debe convertirse sin prueba en el único sentido universal."
+        ],
+        [
+          "Tradición y respeto",
+          "Un comentario judío sobre Oseas puede iluminar el pacto y el culto en Israel. Si se trata de una fuente posterior, se registra su época. La formulación cristiana sobre Jesús es distinta sin que por ello se anule el sentido del profeta para el judaísmo. El lector católico debe señalar qué proviene del texto compartido y qué de la confesión cristológica."
+        ]
+      ],
+      "work": "Creá dos fichas de vocabulario para jésed y éleos. Anotá Os 6 y Mt 9, los matices propuestos, la escena de Mateo y una conclusión que no dependa de la etimología sola.",
+      "quiz": [
+        {
+          "q": "¿Cómo interpretar jésed?",
+          "choices": [
+            "Con un único equivalente en todos los versículos.",
+            "Según su contexto y las relaciones que describe.",
+            "Solo por su sonido."
+          ],
+          "right": 1,
+          "why": "El significado depende del uso."
+        },
+        {
+          "q": "¿Qué texto cita Mt 9,13?",
+          "choices": [
+            "Os 6,6.",
+            "Gn 22,1.",
+            "Sal 110,1."
+          ],
+          "right": 0,
+          "why": "Mateo aplica la frase de Oseas al contexto de misericordia."
+        },
+        {
+          "q": "¿Qué límite tiene un comentario posterior?",
+          "choices": [
+            "No puede aportar reflexión alguna.",
+            "Es necesariamente idéntico a la lectura del siglo I.",
+            "Hay que distinguir su contexto y no convertirlo por sí solo en prueba antigua."
+          ],
+          "right": 2,
+          "why": "La historia de recepción requiere ubicar fechas y géneros."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ],
+        [
+          "Textos primarios: Os 6; Sal 136; Mt 9",
+          ""
+        ]
+      ]
+    },
+    "4-4": {
+      "title": "Cita, alusión, tipología y unidad de la Escritura",
+      "intro": "La Biblia interpreta la Biblia. Los autores reciben tradiciones anteriores y les dan nuevas funciones. Aprenderemos a distinguir diferentes tipos de conexión.",
+      "goals": "Distinguir cita explícita, alusión, paralelo y tipología; justificar una relación mediante evidencia; respetar el sentido anterior y la recepción cristiana.",
+      "readings": [
+        [
+          "Ex 12,13",
+          "La sangre será para ustedes una señal en las casas donde estén. Al ver la sangre pasaré de largo, y no caerá sobre ustedes la plaga destructora cuando golpee la tierra de Egipto."
+        ],
+        [
+          "1 Cor 5,7–8",
+          "Limpien la levadura vieja para ser una masa nueva, pues son sin levadura. Porque nuestro cordero pascual, Cristo, ha sido sacrificado. Celebremos la fiesta, no con levadura vieja, ni con levadura de maldad y perversidad, sino con panes sin levadura de sinceridad y verdad."
+        ],
+        [
+          "Mt 2,14–15",
+          "José se levantó, tomó de noche al niño y a su madre y se retiró a Egipto. Allí permaneció hasta la muerte de Herodes, para que se cumpliera lo dicho por el Señor por medio del profeta: de Egipto llamé a mi hijo."
+        ]
+      ],
+      "theory": [
+        [
+          "Cita, alusión y paralelo",
+          "Una cita reproduce o introduce un fragmento reconocible, a veces con fórmula de cumplimiento. Una alusión evoca palabras o imágenes de otro texto sin marcarlo necesariamente como cita. Un paralelo temático puede no implicar dependencia literaria: dos relatos comparten un motivo. Para argumentar una alusión observamos vocabulario, estructura, contexto y relevancia dentro de la obra posterior."
+        ],
+        [
+          "Tipología",
+          "La tipología cristiana relaciona personas, acontecimientos o instituciones del Antiguo Testamento con su recepción en Cristo y la vida de la Iglesia. No se reduce a encontrar coincidencias sueltas ni niega el sentido de Israel. Pablo vincula la Pascua de Israel con Cristo en 1 Cor 5,7 y desarrolla una exhortación comunitaria mediante la imagen de la levadura. El Éxodo tiene su propio significado de liberación y memoria de la alianza."
+        ],
+        [
+          "El hijo llamado de Egipto",
+          "Mt 2,15 cita Os 11,1, donde la salida de Egipto se recuerda como historia del amor de Dios por Israel. Mateo emplea esa cita para presentar a Jesús en continuidad con la trayectoria de su pueblo. No es necesario afirmar que Oseas describía originalmente la huida de una familia del siglo I. Distinguir situación histórica y recepción del Evangelio desarrolla una lectura más rigurosa."
+        ],
+        [
+          "Unidad sin uniformidad",
+          "Dei Verbum 14–16 presenta la relación entre ambos Testamentos desde la economía de la salvación. La unidad no significa igualdad de géneros, contextos y voces. Una conexión responsable explicita el tipo de vínculo, lo que el pasaje anterior comunica y lo que el texto posterior hace con él."
+        ]
+      ],
+      "work": "Armá dos conexiones: Ex 12 con 1 Cor 5 y Os 11 con Mt 2. Identificá la función de la fiesta en Pablo y del cumplimiento en Mateo. Escribí una cautela para cada caso.",
+      "quiz": [
+        {
+          "q": "¿Qué vínculo presenta Mt 2,15 con Os 11,1?",
+          "choices": [
+            "Una cita reconocible con fórmula de cumplimiento.",
+            "Una coincidencia de números.",
+            "Una referencia a un documento medieval."
+          ],
+          "right": 0,
+          "why": "La expresión reproduce la llamada del hijo de Egipto."
+        },
+        {
+          "q": "¿Qué implica la tipología cristiana?",
+          "choices": [
+            "Que el acontecimiento de Israel no importa.",
+            "Que cualquier palabra idéntica es una profecía.",
+            "Que se reconoce una correspondencia teológica sin anular el sentido anterior."
+          ],
+          "right": 2,
+          "why": "La continuidad no exige borrar la primera historia."
+        },
+        {
+          "q": "¿Qué hace Pablo en 1 Cor 5?",
+          "choices": [
+            "Niega la memoria de la Pascua.",
+            "Relaciona la Pascua con Cristo y una exhortación ética comunitaria.",
+            "Describe la construcción del templo."
+          ],
+          "right": 1,
+          "why": "La imagen pascual sostiene el llamado a sinceridad y verdad."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ]
+      ]
+    },
+    "4-5": {
+      "title": "Los sentidos de la Escritura y la lectura católica",
+      "intro": "¿Qué distingue una lectura cristológica fundada de una alegoría imaginada? Estudiaremos los sentidos literal y espiritual y sus límites según la enseñanza de la Iglesia.",
+      "goals": "Diferenciar las dimensiones literal, alegórica, moral y anagógica; distinguir interpretación eclesial de opinión privada; aplicar los criterios a la imagen de la roca.",
+      "readings": [
+        [
+          "Ex 17,5–6",
+          "El Señor dijo a Moisés: pasa delante del pueblo, lleva contigo a algunos ancianos de Israel y toma en tu mano el bastón con el que golpeaste el Nilo. Yo estaré allí delante de ti, sobre la roca en Horeb; golpearás la roca y saldrá agua para que beba el pueblo."
+        ],
+        [
+          "1 Cor 10,1–4",
+          "No quiero que ignoren que nuestros padres estuvieron todos bajo la nube y pasaron por el mar. Todos fueron bautizados en Moisés en la nube y el mar; todos comieron el mismo alimento espiritual y bebieron la misma bebida espiritual, porque bebían de una roca espiritual que los acompañaba, y la roca era Cristo."
+        ],
+        [
+          "Heb 3,7–8",
+          "Por eso, como dice el Espíritu Santo: si hoy escuchan su voz, no endurezcan sus corazones como en la rebelión, en el día de la prueba en el desierto."
+        ]
+      ],
+      "theory": [
+        [
+          "El sentido literal",
+          "En Ex 17 el relato del pueblo sediento y la provisión de agua expresa un conflicto de confianza en el camino del desierto. El sentido literal atiende a lo que el relato comunica en su género y no se define simplemente por lo que una palabra significa fuera del texto. La roca es parte de la narración de la providencia y de la prueba."
+        ],
+        [
+          "El sentido espiritual",
+          "El Catecismo 115–119 distingue el sentido literal de los sentidos espirituales. La lectura alegórica descubre conexiones con Cristo; la moral orienta la vida; la anagógica mira al destino último de la historia en Dios. No se exige que cada detalle de un pasaje tenga cuatro significados independientes. La lectura espiritual se funda en el texto y en la unidad de la Escritura."
+        ],
+        [
+          "Pablo y Hebreos",
+          "En 1 Cor 10 Pablo relee el relato del desierto para advertir a la comunidad contra una falsa seguridad. Su identificación de la roca con Cristo pertenece a la lectura espiritual explícita de un autor neotestamentario. Heb 3 cita el salmo 95 y actualiza la advertencia del desierto para sus oyentes. La doble recepción muestra una conexión cristológica y una exhortación moral."
+        ],
+        [
+          "Evitar la arbitrariedad",
+          "Una interpretación es limitada por el sentido textual, la tradición de fe y la coherencia de la Escritura. La regla no significa que cualquier asociación personal sea doctrina, ni que todos los comentaristas deban resolver igual las cuestiones históricas. El estudiante debe diferenciar observación, lectura teológica reconocida, reflexión propia y propuesta pastoral."
+        ]
+      ],
+      "work": "Describí el relato de Ex 17, su recepción cristológica en Pablo y el llamado moral en Hebreos. Proponé una aplicación actual y explicá por qué nace del pasaje sin inventar un significado para cada detalle.",
+      "quiz": [
+        {
+          "q": "¿Qué significa sentido literal?",
+          "choices": [
+            "Lo que comunica el texto en su género y contexto.",
+            "Leer cualquier imagen en sentido físico.",
+            "Descartar toda recepción espiritual."
+          ],
+          "right": 0,
+          "why": "Lo literal reconoce incluso metáforas e imágenes."
+        },
+        {
+          "q": "¿Dónde aparece explícitamente la identificación de la roca con Cristo?",
+          "choices": [
+            "En Proverbios.",
+            "En 1 Cor 10,4.",
+            "En una nota personal del estudiante."
+          ],
+          "right": 1,
+          "why": "Es una conexión cristológica de Pablo."
+        },
+        {
+          "q": "¿Cómo se fundamenta el sentido espiritual?",
+          "choices": [
+            "Por asociación libre sin límites.",
+            "Por un código secreto de cada palabra.",
+            "En el sentido literal y la unidad de la Escritura y la fe."
+          ],
+          "right": 2,
+          "why": "La lectura espiritual no es arbitrariedad."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ]
+      ]
+    },
+    "4-6": {
+      "title": "Taller de exégesis: amar al prójimo",
+      "intro": "Vamos a llevar el método a una lectura exigente. El estudiante aprenderá a separar texto, contexto, interpretación, recepción cristiana y aplicación pastoral.",
+      "goals": "Delimitar una unidad, identificar el problema, sustentar una interpretación y formular una aplicación responsable.",
+      "readings": [
+        [
+          "Lc 10,25–28",
+          "Un experto en la Ley se levantó para ponerlo a prueba: Maestro, ¿qué debo hacer para heredar la vida eterna? Jesús le dijo: ¿qué está escrito en la Ley? ¿Cómo lees? Respondió: amarás al Señor, tu Dios, con todo el corazón, toda el alma, todas las fuerzas y toda la mente; y a tu prójimo como a ti mismo. Jesús le dijo: has respondido bien; haz esto y vivirás."
+        ],
+        [
+          "Lc 10,29–30",
+          "Pero él, queriendo justificarse, dijo a Jesús: ¿y quién es mi prójimo? Jesús respondió: un hombre bajaba de Jerusalén a Jericó y cayó en manos de asaltantes, que lo despojaron, lo golpearon y se fueron dejándolo medio muerto."
+        ],
+        [
+          "Lc 10,33–37",
+          "Un samaritano que viajaba llegó junto a él, lo vio y se compadeció. Se acercó, vendó sus heridas, les puso aceite y vino, lo montó sobre su cabalgadura, lo llevó a una posada y cuidó de él. Al día siguiente entregó dinero al posadero y le pidió que lo cuidara. Jesús preguntó: ¿cuál de los tres se hizo prójimo del hombre herido? El otro dijo: quien practicó misericordia con él. Jesús respondió: ve y haz tú lo mismo."
+        ]
+      ],
+      "theory": [
+        [
+          "Delimitación y lectura",
+          "La unidad de Lc 10,25–37 comienza con la pregunta sobre vida eterna y continúa con la pregunta más precisa acerca del prójimo. El relato incluye el paso de un sacerdote y un levita antes de la llegada del samaritano. El marco se cierra con la pregunta de Jesús y una orden de acción. El propósito de la parábola se descubre en ese cierre."
+        ],
+        [
+          "Contexto judío y samaritano",
+          "Las relaciones entre judíos y samaritanos tuvieron una historia compleja, incluidas diferencias en torno al lugar de culto. El samaritano de la parábola funciona como figura sorprendente dentro de ese mundo. El texto no explica todos los motivos del sacerdote y el levita para pasar de largo: atribuirles una intención psicológica o una norma única de pureza como hecho demostrado excede la evidencia del relato."
+        ],
+        [
+          "Argumentación",
+          "La pregunta inicial busca delimitar quién cuenta como prójimo. La pregunta final reorienta el problema hacia quién actúa como prójimo. El criterio decisivo señalado por el interlocutor es la misericordia realizada, no la identidad social del benefactor. La referencia a Dt 6 y Lv 19 muestra que la discusión nace dentro de la Torá."
+        ],
+        [
+          "Aplicación verificable",
+          "Una comunidad cristiana puede reconocer aquí una exigencia de servicio al que necesita ayuda, incluso cuando pertenece a otro grupo. Una aplicación concreta podría revisar barreras de acogida, pero el texto no determina por sí solo un protocolo o presupuesto. Esas decisiones deben formularse como mediaciones y evaluarse según sus circunstancias."
+        ]
+      ],
+      "work": "Prepará una ficha de exégesis de Lc 10,25–37 con delimitación, observación, contexto, interpretación y aplicación. Incluí dos referencias y un límite de lo que puede afirmarse sobre los personajes.",
+      "quiz": [
+        {
+          "q": "¿Qué cambio hace Jesús en la pregunta?",
+          "choices": [
+            "De quién debe ser llamado prójimo a quién se hace prójimo.",
+            "De la misericordia a la cantidad de monedas.",
+            "De la Torá al rechazo de la Ley."
+          ],
+          "right": 0,
+          "why": "La pregunta final transforma la perspectiva."
+        },
+        {
+          "q": "¿El relato explica el motivo de cada persona que pasa de largo?",
+          "choices": [
+            "Sí, de modo exhaustivo.",
+            "No; debemos evitar atribuir motivos no expresados.",
+            "Sí, mediante una lista de doctrinas."
+          ],
+          "right": 1,
+          "why": "El silencio del texto no autoriza inventar motivos."
+        },
+        {
+          "q": "¿Qué distingue una aplicación de un dato textual?",
+          "choices": [
+            "La aplicación siempre es una cita literal.",
+            "La aplicación puede declararse texto bíblico.",
+            "La aplicación es una respuesta actual fundamentada que debe reconocer sus mediaciones."
+          ],
+          "right": 2,
+          "why": "El lector debe separar el texto de la propuesta práctica."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ],
+        [
+          "Textos primarios: Dt 6; Lv 19; Lc 10",
+          ""
+        ]
+      ]
+    },
+    "4-7": {
+      "title": "Síntesis del módulo: una lectura creyente y fundamentada",
+      "intro": "Concluimos los fundamentos de esta escuela. Aprendiste qué Escrituras conoció Jesús, cómo se transmitieron, qué géneros emplean y cómo interpretarlas. Ahora integrarás el método completo.",
+      "goals": "Aplicar una secuencia de exégesis e interpretación católica; defender conclusiones con referencias y reconocer desacuerdos legítimos.",
+      "readings": [
+        [
+          "Hch 17,11",
+          "Estos eran más nobles que los de Tesalónica: recibieron la palabra con toda disposición y examinaban cada día las Escrituras para comprobar si las cosas eran así."
+        ],
+        [
+          "Lc 24,32",
+          "Se dijeron unos a otros: ¿no ardía nuestro corazón mientras nos hablaba por el camino y nos explicaba las Escrituras?"
+        ],
+        [
+          "Sant 1,22",
+          "Sean realizadores de la palabra y no solo oyentes que se engañan a sí mismos."
+        ]
+      ],
+      "theory": [
+        [
+          "La secuencia de trabajo",
+          "Comenzá por delimitar el pasaje y leerlo varias veces. Anotá género, voz, estructura, repeticiones y preguntas. Después estudiá palabras y contexto histórico, prestando atención a los límites de la evidencia. Identificá conexiones con otros pasajes, indicando su tipo. Finalmente articulá el sentido textual, la recepción católica y una aplicación responsable."
+        ],
+        [
+          "La fe que investiga",
+          "Hechos 17 presenta una escucha abierta que examina las Escrituras. Lucas 24 vincula explicación y reconocimiento pascual. Santiago recuerda que escuchar se ordena a la vida. Las tres escenas permiten organizar un método de estudio, oración y práctica. No se trata de competir entre información académica y compromiso creyente: uno puede nutrir y examinar al otro."
+        ],
+        [
+          "Cómo evaluar un argumento",
+          "Una conclusión es más sólida si especifica el texto, ofrece observaciones verificables, distingue géneros y utiliza fuentes relevantes. La conclusión debe ser proporcional a los datos. Si dos estudios proponen interpretaciones diferentes, compará qué evidencias consideran y qué supuestos tienen. Un desacuerdo histórico no equivale automáticamente a un conflicto de fe."
+        ],
+        [
+          "Puente hacia el Pentateuco",
+          "El módulo siguiente comienza por creación, dignidad humana, ruptura, alianza y patriarcas. El lector llevará consigo estas herramientas: reconocer géneros, contextualizar relatos, comprender el significado de Israel y advertir cómo el Nuevo Testamento los recibe. La reflexión espiritual será más fecunda si está alimentada por una lectura atenta."
+        ]
+      ],
+      "work": "Trabajo de cierre: elegí un texto de la unidad 1–4. Presentá referencia y género, observaciones, contexto, una conexión bíblica fundamentada, criterio de Dei Verbum y aplicación. Terminá con dos preguntas pendientes. Conservá tus respuestas en el cuaderno.",
+      "quiz": [
+        {
+          "q": "¿Cuál es el primer paso de una exégesis?",
+          "choices": [
+            "Elegir una conclusión y buscar palabras que la apoyen.",
+            "Delimitar y observar el texto.",
+            "Pasar inmediatamente a una aplicación."
+          ],
+          "right": 1,
+          "why": "La observación inicia la interpretación."
+        },
+        {
+          "q": "¿Qué muestran Hch 17 y Lc 24?",
+          "choices": [
+            "Que la acogida creyente puede incluir examen y comprensión de las Escrituras.",
+            "Que estudiar la Biblia es innecesario.",
+            "Que la fe depende solo de memorizar fechas."
+          ],
+          "right": 0,
+          "why": "Los relatos valoran tanto recepción como comprensión."
+        },
+        {
+          "q": "¿Cómo debe formularse una conclusión?",
+          "choices": [
+            "Como una certeza absoluta aunque falten fuentes.",
+            "Sin distinguir recepción cristiana de historia.",
+            "Con evidencia proporcionada, contexto y límites reconocidos."
+          ],
+          "right": 2,
+          "why": "La solidez de una conclusión depende de su fundamentación."
+        }
+      ],
+      "sources": [
+        [
+          "Concilio Vaticano II, Dei Verbum, nn. 11–16",
+          "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        ],
+        [
+          "Catecismo de la Iglesia Católica, nn. 101–141",
+          "https://press.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html"
+        ],
+        [
+          "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+          "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
+        ]
+      ]
     }
+  },
+  "routes": {
+    "5": [
+      "Creación en Génesis 1 y 2",
+      "El antiguo Cercano Oriente y los relatos de origen",
+      "Adám, adamá, rúaj e imagen de Dios",
+      "Salmo 8 y el prólogo de Juan",
+      "Teología de creación y dignidad humana",
+      "Taller: ecología, trabajo y cuidado",
+      "Síntesis: el ser humano como criatura e imagen"
+    ],
+    "6": [
+      "Génesis 3–11: ruptura y desorden",
+      "Familia, violencia y ciudades antiguas",
+      "Pecado, tentación y misericordia en hebreo bíblico",
+      "Adán y Cristo en Romanos 5",
+      "Pecado original, libertad y gracia",
+      "Taller de lectura: Caín, diluvio y Babel",
+      "Síntesis: ruptura y promesa de un nuevo comienzo"
+    ],
+    "7": [
+      "Llamada de Abraham y Sara",
+      "Patriarcado, movilidad y promesas",
+      "Berit: alianza, promesa y señal",
+      "Génesis 15 y Gálatas 3",
+      "Fe, promesa y alianza en la Iglesia",
+      "Taller: Abraham, hospitalidad y prueba",
+      "Síntesis: confianza y bendición"
+    ],
+    "8": [
+      "Relatos de Isaac, Jacob y José",
+      "Parentesco, herencia y poder en las narraciones",
+      "Nombres de Israel, matriarcas y bendición",
+      "José en Egipto y Hebreos 11",
+      "Providencia, reconciliación y libertad",
+      "Taller: ciclos narrativos y protagonismo femenino",
+      "Síntesis: memoria de los patriarcas"
+    ],
+    "9": [
+      "El relato de Moisés y la liberación",
+      "Egipto, esclavitud y memoria del Éxodo",
+      "Nombre divino, clamor y Pascua",
+      "El Éxodo en 1 Corintios 10",
+      "Liberación, alianza y salvación",
+      "Taller: plagas, salida y mar como relato",
+      "Síntesis: Dios escucha al oprimido"
+    ],
+    "10": [
+      "Sinaí y Decálogo en Éxodo 19–24",
+      "Alianzas y jurisprudencia del mundo antiguo",
+      "Torá, mandamiento y alianza",
+      "Deuteronomio 5–6 y Mateo 5",
+      "Ley, libertad y nueva ley en Cristo",
+      "Taller: interpretar normas en su contexto",
+      "Síntesis: el don de la alianza"
+    ],
+    "11": [
+      "Santuario y sacerdocio en Éxodo y Levítico",
+      "Culto, sacrificios y espacios sagrados",
+      "Pureza, santidad y expiación",
+      "Levítico 16 y Hebreos 9",
+      "Santificación y sacerdocio en la recepción católica",
+      "Taller: diferenciar pureza ritual y moral",
+      "Síntesis: presencia y reconciliación"
+    ],
+    "12": [
+      "Calendario bíblico, fiestas y desierto",
+      "Peregrinaciones y memoria comunitaria",
+      "Pésaj, Shavuot, Sucot y jubileo",
+      "La serpiente del desierto y Juan 3; maná y Juan 6",
+      "Fiestas de Israel y liturgia cristiana",
+      "Taller: calendario y conexiones",
+      "Síntesis: celebrar, recordar y caminar"
+    ],
+    "13": [
+      "Josué, Jueces y la historia de Rut",
+      "Tierra, arqueología y asentamientos",
+      "Tierra, heredad y justicia en Israel",
+      "Rut y la genealogía de Jesús",
+      "Violencia narrada y discernimiento cristiano",
+      "Taller: distinguir relato, historia y recepción",
+      "Síntesis: tierra, fidelidad y hospitalidad"
+    ],
+    "14": [
+      "Samuel, Saúl y David: formación de la monarquía",
+      "Monarquía antigua y organización del reino",
+      "Mesías, unción y pacto davídico",
+      "2 Samuel 7 y Lucas 1",
+      "Promesa mesiánica y límites del poder",
+      "Taller: comparar Saúl y David",
+      "Síntesis: autoridad al servicio de Dios"
+    ],
+    "15": [
+      "Salomón, sabiduría y templo",
+      "Jerusalén, templo y división del reino",
+      "Sabiduría, casa de Dios y presencia",
+      "1 Reyes 8 y Juan 2",
+      "Cristo, templo y oración de la Iglesia",
+      "Taller: analizar la oración de Salomón",
+      "Síntesis: culto y responsabilidad del poder"
+    ],
+    "16": [
+      "Dos reinos, profetas y potencias",
+      "Asiria, Babilonia y el final de los reinos",
+      "Idolatría, alianza y reforma",
+      "Isaías 36–37 y la memoria bíblica",
+      "Crisis, juicio y esperanza en la fe",
+      "Taller: construir una cronología documentada",
+      "Síntesis: leer la historia desde la alianza"
+    ],
+    "17": [
+      "Amós, Oseas y Miqueas: la palabra profética",
+      "El siglo VIII a. C. y la desigualdad",
+      "Justicia, derecho y jésed",
+      "Oseas 6 en Mateo 9",
+      "Culto, justicia y misericordia",
+      "Taller: denuncia profética y su contexto",
+      "Síntesis: fe y responsabilidad social"
+    ],
+    "18": [
+      "Isaías: vocación, signo y promesa",
+      "Ajaz, Ezequías y el horizonte asirio",
+      "Emmanuel, santidad y resto de Israel",
+      "Isaías 7 y 35 en Mateo",
+      "Esperanza davídica y recepción mesiánica",
+      "Taller: distinguir oráculo y cumplimiento",
+      "Síntesis: promesa e historia"
+    ],
+    "19": [
+      "Jeremías y Ezequiel ante la crisis",
+      "Jerusalén, exilio y responsabilidad",
+      "Nueva alianza, corazón y espíritu",
+      "Jeremías 31 y Lucas 22; Ezequiel 36–37",
+      "Perdón, alianza y vida nueva",
+      "Taller: los huesos secos como visión",
+      "Síntesis: restauración y esperanza"
+    ],
+    "20": [
+      "El Siervo del Señor y los profetas de las naciones",
+      "Exilio, restauración y memoria profética",
+      "Siervo, justicia y misericordia",
+      "Isaías 53 y Hechos 8",
+      "Lectura cristológica del Siervo sufriente",
+      "Taller: comparar Isaías, Jonás y Habacuc",
+      "Síntesis: servicio, sufrimiento y esperanza"
+    ],
+    "21": [
+      "Lamentaciones, retorno y reconstrucción",
+      "Persia, Jerusalén y Segundo Templo",
+      "Sión, remanente y lectura pública",
+      "Zacarías 9 y Mateo 21",
+      "Restauración de Israel y recepción cristiana",
+      "Taller: Esdras, Nehemías y memoria",
+      "Síntesis: reconstruir una comunidad"
+    ],
+    "22": [
+      "Salmos y Job: formas de oración",
+      "El salterio y la sabiduría de Israel",
+      "Lamento, alabanza, confianza y temor de Dios",
+      "Salmo 22 en el relato de la pasión",
+      "La oración cristiana ante el sufrimiento",
+      "Taller: leer Job sin explicaciones simplistas",
+      "Síntesis: orar incluso en la prueba"
+    ],
+    "23": [
+      "Proverbios, Qohelet y Cantar",
+      "Tradiciones sapienciales y contextos de vida",
+      "Jokmá, vanidad, amor y deseo",
+      "Eclesiástico 24, Sabiduría y Juan 1",
+      "Sabiduría divina y vida humana",
+      "Taller: comparar máximas y poesía amorosa",
+      "Síntesis: discernimiento, amor y sentido"
+    ],
+    "24": [
+      "Los libros deuterocanónicos y Daniel",
+      "Helenismo, persecución y resistencia",
+      "Oración, martirio y visión apocalíptica",
+      "Daniel 7, 2 Macabeos y esperanza de resurrección",
+      "Recepción católica de los deuterocanónicos",
+      "Taller: Tobías, Judit, Ester y Baruc",
+      "Síntesis: fidelidad y esperanza en crisis"
+    ],
+    "25": [
+      "Helenismo y memoria macabea",
+      "De Alejandro a Roma: cronología política",
+      "Martirio, identidad y dedicación del templo",
+      "Janucá en Juan 10",
+      "Libertad religiosa y fidelidad de la alianza",
+      "Taller: 1 Macabeos y 2 Macabeos",
+      "Síntesis: el trasfondo político de los Evangelios"
+    ],
+    "26": [
+      "Instituciones del judaísmo del Segundo Templo",
+      "Sacerdocio, sinagoga y vida comunitaria",
+      "Fariseos, saduceos y otras corrientes",
+      "Lucas 2 y los debates de Hechos",
+      "Jesús y la diversidad religiosa judía",
+      "Taller: lectura crítica de Flavio Josefo",
+      "Síntesis: pluralidad sin estereotipos"
+    ],
+    "27": [
+      "Manuscritos del mar Muerto y traducciones",
+      "Qumrán, diáspora y mundo multilingüe",
+      "Hebreo, arameo y griego en los testigos",
+      "Isaías, Salmo 151 y Hechos 2",
+      "Las Escrituras griegas en la Iglesia",
+      "Taller: comparar testigos y traducciones",
+      "Síntesis: transmisión y diversidad textual"
+    ],
+    "28": [
+      "Torá oral, Mishná y Midrash",
+      "Destrucción del templo y formación rabínica",
+      "Halajá, agadá y comentario",
+      "Deuteronomio 6, Marcos 7 y Mateo 23",
+      "Diálogo católico con la tradición judía",
+      "Taller: Pirkei Avot y datación de fuentes",
+      "Síntesis: distinguir tradición y evidencia"
+    ],
+    "29": [
+      "Cuatro Evangelios, cuatro perspectivas",
+      "El mundo de las primeras comunidades",
+      "Tradiciones sinópticas y el relato de Juan",
+      "Comparación de los comienzos evangélicos",
+      "Evangelio, revelación y testimonio",
+      "Taller: observar paralelos sin armonización forzada",
+      "Síntesis: unidad y diversidad evangélica"
+    ],
+    "30": [
+      "Narraciones de infancia y genealogías",
+      "Herodes, Nazaret, Belén y memoria",
+      "Enmanuel, genealogía y promesa",
+      "Miqueas, Oseas y 2 Samuel en los Evangelios",
+      "Encarnación y pertenencia de Jesús a Israel",
+      "Taller: comparar Mateo y Lucas",
+      "Síntesis: infancia, identidad y cumplimiento"
+    ],
+    "31": [
+      "Juan el Bautista, bautismo y desierto",
+      "El Jordán y las expectativas de renovación",
+      "Teshuvá, arrepentimiento y vocación",
+      "Deuteronomio 6–8 e Isaías 40 en los Evangelios",
+      "Bautismo, filiación y misión de Jesús",
+      "Taller: comparar Marcos y Mateo",
+      "Síntesis: vocación y fidelidad"
+    ],
+    "32": [
+      "Oración, sábado y práctica de Jesús",
+      "Sinagoga, descanso y controversias",
+      "Shemá, shabat y el Padrenuestro",
+      "Deuteronomio 6 y la oración de Jesús",
+      "Vida religiosa, libertad y caridad",
+      "Taller: controversias sabáticas en Marcos",
+      "Síntesis: oración y vida cotidiana"
+    ],
+    "33": [
+      "Reino de Dios y bienaventuranzas",
+      "Pobreza, expectativas y sociedad del siglo I",
+      "Reino, justicia y dicha en el lenguaje bíblico",
+      "Isaías 61 y Salmo 37 en Mateo y Lucas",
+      "Reino presente, esperanza y ética cristiana",
+      "Taller: comparar Mateo 5 y Lucas 6",
+      "Síntesis: vivir las bienaventuranzas"
+    ],
+    "34": [
+      "Las parábolas como modo de enseñanza",
+      "Relaciones sociales y mundo rural",
+      "Mashal, comparación y giro narrativo",
+      "2 Samuel 12, Marcos 4 y Lucas 15",
+      "Misericordia, conversión y discernimiento",
+      "Taller: interpretar una parábola sin alegorizar cada detalle",
+      "Síntesis: la palabra que interpela"
+    ],
+    "35": [
+      "Sanaciones y signos en los Evangelios",
+      "Enfermedad, exclusión y comunidad en la antigüedad",
+      "Compasión, signo y salvación",
+      "Elías, Eliseo y los signos de Jesús",
+      "Cristo sanador, fe y acompañamiento",
+      "Taller: comparar Marcos 5, Juan 9 y Juan 11",
+      "Síntesis: compasión y dignidad"
+    ],
+    "36": [
+      "Confesión de Pedro y camino del discípulo",
+      "Expectativas mesiánicas y conflicto",
+      "Christós, Hijo del hombre y Señor",
+      "Daniel 7 y Salmo 110 en los Evangelios",
+      "Identidad de Jesús y seguimiento de la cruz",
+      "Taller: comparar confesiones y títulos",
+      "Síntesis: quién es Jesús y qué significa seguirlo"
+    ],
+    "37": [
+      "La Pascua de Israel y la Última Cena",
+      "Peregrinación, comidas y contexto pascual",
+      "Memorial, alianza, pan y copa",
+      "Éxodo 12 y 24 con Lucas 22 y 1 Corintios 11",
+      "Teología católica de la Eucaristía",
+      "Taller: analizar los relatos de institución",
+      "Síntesis: memoria, entrega y comunión"
+    ],
+    "38": [
+      "Los relatos de la Pasión",
+      "Roma, Judea y autoridades en la narración",
+      "Justo sufriente, Siervo y perdón",
+      "Salmo 22 e Isaías 53 en los Evangelios",
+      "Redención, cruz y rechazo de culpabilización colectiva",
+      "Taller: comparar perspectivas de la Pasión",
+      "Síntesis: pasión y amor que se entrega"
+    ],
+    "39": [
+      "Resurrección y camino de Emaús",
+      "Esperanzas judías y testimonio pascual",
+      "Resurrección, cuerpo y gloria",
+      "Daniel 12, 2 Macabeos, Lucas 24 y 1 Corintios 15",
+      "La Pascua en la fe de la Iglesia",
+      "Taller: comparar encuentros pascuales",
+      "Síntesis: testimonio y nueva comprensión"
+    ],
+    "40": [
+      "Ascensión y Pentecostés en Hechos",
+      "Shavuot y las peregrinaciones a Jerusalén",
+      "Rúaj, espíritu y lenguas",
+      "Sinaí, Levítico 23 y Joel en Hechos 2",
+      "Don del Espíritu y misión de la Iglesia",
+      "Taller: leer el discurso de Pedro",
+      "Síntesis: Espíritu y testimonio"
+    ],
+    "41": [
+      "Primera comunidad y expansión de la misión",
+      "Jerusalén, diáspora y redes urbanas",
+      "Koinonía, misión y acogida",
+      "Amós 9 y el encuentro de Jerusalén",
+      "Iglesia, diversidad y comunión",
+      "Taller: Cornelio y el discernimiento comunitario",
+      "Síntesis: compartir la fe con otros"
+    ],
+    "42": [
+      "Pablo y la justicia de Dios",
+      "Comunidades judías y gentiles del mundo romano",
+      "Pistis, dikaiosyne, gracia y alianza",
+      "Abraham en Romanos 4 y Gálatas 3",
+      "Justificación, fe y relación con Israel",
+      "Taller: Romanos 9–11 y la metáfora del olivo",
+      "Síntesis: promesa, gracia y fidelidad"
+    ],
+    "43": [
+      "Comunidades paulinas y vida en Cristo",
+      "Ciudades romanas, hogares y conflictos comunitarios",
+      "Carismas, cuerpo, koinonía y ágape",
+      "1 Corintios 12–13 y Filipenses 2",
+      "Dones, ética, Iglesia y esperanza",
+      "Taller: discernir carismas y servicio",
+      "Síntesis: unidad en la diversidad"
+    ],
+    "44": [
+      "Cartas pastorales y católicas",
+      "Comunidades, transmisión y organización",
+      "Servicio, obras, fe y amor fraterno",
+      "Santiago 2, 1 Pedro 2 y 1 Juan 4",
+      "Ministerio, vida comunitaria y testimonio",
+      "Taller: comparar enseñanzas de distintas cartas",
+      "Síntesis: una fe que se verifica en la vida"
+    ],
+    "45": [
+      "Hebreos: Cristo y el santuario",
+      "Sacerdocio de Israel y formas de culto",
+      "Melquisedec, expiación y alianza",
+      "Génesis 14, Salmo 110 y Levítico 16 en Hebreos",
+      "Sacrificio de Cristo y recepción eucarística",
+      "Taller: argumentación de Hebreos 8–10",
+      "Síntesis: mediación y acceso a Dios"
+    ],
+    "46": [
+      "Apocalipsis: visiones, imágenes y esperanza",
+      "Comunidades de Asia Menor y el imperio",
+      "Cordero, trono, bestias y nueva creación",
+      "Ezequiel, Daniel e Isaías en Apocalipsis",
+      "Perseverancia y esperanza escatológica",
+      "Taller: interpretar símbolos sin cálculos proféticos",
+      "Síntesis: la nueva Jerusalén"
+    ],
+    "47": [
+      "Una Escritura, múltiples voces",
+      "Historia de recepción y diálogo judeocristiano",
+      "Canon, tipología y memoria de Israel",
+      "Lucas 24, Romanos 11 y la unidad de la Biblia",
+      "Dei Verbum y la Pontificia Comisión Bíblica",
+      "Taller: construir una lectura canónica argumentada",
+      "Síntesis: unidad sin borrar las diferencias"
+    ],
+    "48": [
+      "Elección y delimitación del texto final",
+      "Contexto histórico y literario del pasaje elegido",
+      "Vocabulario, fuentes judías y comparación textual",
+      "Conexiones con ambos Testamentos",
+      "Interpretación católica y criterios de discernimiento",
+      "Redacción, bibliografía y revisión del trabajo",
+      "Presentación, reflexión y continuidad del estudio"
+    ]
   }
 };

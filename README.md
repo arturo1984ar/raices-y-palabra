@@ -1,12 +1,12 @@
 # Raíces y Palabra — Escuela bíblica
 
-Escuela web de 48 unidades, 336 sesiones orientativas, método judío-cristiano y ritmo libre. Las unidades 1 y 2 contienen sus siete clases desarrolladas; las unidades 3 y 4 cuentan con una primera clase desarrollada cada una. El resto conserva guías identificadas como tales. El contenido nuevo está separado de la interfaz en `academic-content.js`. Cada nueva clase incorpora introducción, objetivos, pasajes seleccionados, formación, actividades, fuentes y autoevaluación.
+Escuela web de 48 unidades, 336 sesiones orientativas, método judío-cristiano y ritmo libre. Las cuatro unidades del primer módulo contienen sus siete clases desarrolladas, 28 sesiones en total. El resto cuenta con 308 títulos específicos por sesión y guías identificadas como tales, que todavía no son clases desarrolladas. El contenido nuevo está separado de la interfaz en `academic-content.js`. Cada nueva clase incorpora introducción, objetivos, pasajes seleccionados, formación, actividades, fuentes y autoevaluación.
 
 ## Programa y aprendizaje
 
 Las fuentes de referencia incluyen El Libro del Pueblo de Dios, Biblia Latinoamericana, Biblia de los Jóvenes, Biblia de Jerusalén y Biblia de Navarra; textos originales, tradición rabínica y Magisterio. Las lecturas nuevas son redacciones didácticas de pasajes seleccionados, no transcripciones de las versiones comerciales ni traducciones oficiales. Las referencias permiten contrastar con las ediciones de la biblioteca. Las fuentes y enlaces se indican junto al contenido.
 
-El progreso se mide por sesiones realizadas, sin temporizador, objetivos de dedicación ni registro de minutos. Se mantienen los datos históricos de tiempo solo por compatibilidad con copias anteriores. Las dieciséis clases desarrolladas disponen de preguntas objetivas con corrección automática y explicaciones; las respuestas abiertas son reflexiones sin nota. Los intentos de cada sesión se guardan independientemente. Las copias anteriores conservan los campos históricos de evaluaciones, notas y tiempo. No se presenta la autoevaluación como acreditación ni se bloquea el avance.
+El progreso se mide por sesiones realizadas, sin temporizador, objetivos de dedicación ni registro de minutos. Se mantienen los datos históricos de tiempo solo por compatibilidad con copias anteriores. Las veintiocho clases desarrolladas disponen de preguntas objetivas con corrección automática y explicaciones; las respuestas abiertas son reflexiones sin nota. Los intentos de cada sesión se guardan independientemente. Las copias anteriores conservan los campos históricos de evaluaciones, notas y tiempo. No se presenta la autoevaluación como acreditación ni se bloquea el avance.
 
 ## Instalación en celulares (PWA)
 En Android, desde Chrome, elegí "Instalar app" o el menú de instalación. En iPhone, Safari > Compartir > Añadir a pantalla de inicio. Tras la primera visita en línea, el contenido estático queda disponible en caché; las fuentes externas requieren Internet. Los avances se sincronizan cuando hay conexión y la sesión está activa.
@@ -21,4 +21,4 @@ Despliegue: `npm ci && npm run build`; Netlify aplica las migraciones de `netlif
 
 ## Reconstrucción académica (rama de trabajo)
 
-Estado: 16 de 336 sesiones desarrolladas (7/7 en unidades 1 y 2; 1/7 en unidades 3 y 4). 320 guías pendientes de desarrollo. No publicar ni fusionar en `main` hasta terminar el contenido, revisar las referencias y probar registro, sincronización, caché, navegación y construcción completa. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.
+Estado: 28 de 336 sesiones desarrolladas (7/7 en cada una de las unidades 1–4, módulo 1). 308 guías pendientes de desarrollo. No publicar ni fusionar en `main` hasta terminar el contenido, revisar las referencias y probar registro, sincronización, caché, navegación y construcción completa. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.

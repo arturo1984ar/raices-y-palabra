@@ -67,7 +67,10 @@ listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDe
 assert.equal(run('quizScore()'),null);
 assert.equal(run('state.checks["1-1"].answers.filter(x=>x!==null).length'),0);
 run('study(1,2)');
-assert.equal(run('publishedLessons()'),16);
+assert.equal(run('publishedLessons()'),28);
+assert.equal(run('Object.keys(window.RaicesAcademic.routes).length'),44);
+assert.equal(run('Object.values(window.RaicesAcademic.routes).flat().length'),308);
+assert.equal(run('course.every(u=>Array.from({length:7},(_,i)=>lessonTitle(u.id,i+1)).every(t=>t && t.length>5))'),true);
 for(const ref of Object.keys(context.window.RaicesAcademic.lessons)){
  const [u,s]=ref.split('-').map(Number);
  run('study('+u+','+s+')');
@@ -80,13 +83,14 @@ for(const ref of Object.keys(context.window.RaicesAcademic.lessons)){
  assert.equal(run('quizScore()'),3);
  assert.ok(doc.getElementById("view").innerHTML.includes("3 de 3 respuestas correctas"));
 }
-assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),16);
+assert.equal(run('Object.keys(norm(JSON.parse(localStorage.getItem(STORAGE))).checks).length'),28);
 run('study(1,2)');
 listeners.click({target:{closest:()=>({dataset:{action:"retryQuiz"}})},preventDefault(){}});
 assert.equal(run('quizScore()'),null);
 assert.equal(run('quizScore(1,3)'),3);
 run('study(5,1)');
 assert.ok(doc.getElementById("view").innerHTML.includes("Guía de estudio"));
+assert.ok(doc.getElementById("view").innerHTML.includes("Creación en Génesis 1 y 2"));
 assert.ok(!doc.getElementById("view").innerHTML.includes("Comprobá lo que aprendiste"));
 run('study(1,2)');
 assert.equal(run('sessionCount()'),1);
