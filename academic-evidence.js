@@ -1,5 +1,28 @@
 // Profundizaciones documentadas originales, revisión de diciembre de 2026.
 window.RaicesAcademic.evidence = {
+  "1-2": {
+    "title": "Jerusalén entre dos templos: una historia de continuidad y cambio",
+    "body": "La destrucción de Jerusalén se sitúa habitualmente en 587/586 a. C. El templo reconstruido hacia 515 a. C. pertenece a otro marco político: la provincia bajo poder persa. La reconstrucción y ampliación impulsada siglos después por Herodes no constituye un tercer templo independiente. Las diferencias entre las cronologías de Josefo aconsejan situar su comienzo aproximadamente en 20/19 a. C. Así se entiende que Jesús participara de una práctica de peregrinación anterior a Herodes, en un santuario transformado arquitectónicamente bajo una monarquía vinculada a Roma. Lucas distingue la práctica familiar de la peregrinación y la lectura local en la sinagoga; no las presenta como dos religiones rivales. El cristianismo surge en este universo judío plural.",
+    "sources": [
+      [
+        262,
+        "Introducción, cronología de Jerusalén"
+      ],
+      [
+        263,
+        "Resumen público, cronología de la reconstrucción"
+      ],
+      [
+        65,
+        "Nostra aetate, n. 4"
+      ]
+    ],
+    "passages": [
+      "Lc 2,41–42",
+      "Lc 4,16–17"
+    ],
+    "task": "Construí una línea de tiempo con destrucción, reconstrucción, intervención romana y ampliación herodiana. Explicá por qué no son cuatro acontecimientos equivalentes."
+  },
   "1-3": {
     "title": "Lenguas: testigos escritos y conversación cotidiana",
     "body": "La coexistencia de tres lenguas no significa que fueran intercambiables. Los manuscritos del desierto de Judea documentan una actividad literaria hebrea importante y textos en arameo y griego. Esos restos muestran prácticas escritas, no una encuesta sobre la lengua que cada persona hablaba en su casa. La Septuaginta nació de un proceso de traducción y transmisión de libros, no de una única traducción simultánea de todo el Tanaj. Por eso, cuando se compara Lc 4 con Isaías, importa distinguir la lengua de las Escrituras citadas por el evangelista, la del Evangelio compuesto en griego y la de la conversación histórica que el relato representa.",
@@ -202,6 +225,26 @@ window.RaicesAcademic.evidence = {
       "Heb 9,11–14"
     ],
     "task": "Marcá en Lv 16,5–10.15–22 qué elementos corresponden a la expiación en el santuario y cuáles al envío al desierto. Contrastalos con Heb 9,11–14."
+  },
+  "11-5": {
+    "title": "El sacerdocio de Cristo y las dos participaciones eclesiales",
+    "body": "Ex 19,6 habla de la vocación sacerdotal del pueblo entero; sin embargo, los textos del santuario distinguen también responsabilidades de sacerdotes y levitas. En Hebreos la mediación de Jesús no se explica por genealogía levítica, sino por su relación filial y entrega definitiva. La doctrina católica establece dos formas de participación en ese único sacerdocio: común por el bautismo y ministerial por el sacramento del Orden. No se trata de afirmar que los bautizados no ofrecen culto o que todos ejercen idénticas funciones sacramentales. El servicio litúrgico y la vida entregada de los fieles se orientan mutuamente hacia Cristo.",
+    "sources": [
+      [
+        23,
+        "Catecismo, nn. 1539–1553"
+      ],
+      [
+        148,
+        "Lumen gentium, n. 10"
+      ]
+    ],
+    "passages": [
+      "Ex 19,5–6",
+      "Heb 7,23–28",
+      "1 Pe 2,5.9"
+    ],
+    "task": "Explicá qué diferencia existe entre sacerdote de Israel, sacerdocio de Cristo, sacerdocio bautismal y ministerio ordenado. Fundamentá cada elemento con los textos."
   },
   "12-3": {
     "title": "El jubileo y las fiestas no comparten el mismo calendario",
@@ -419,6 +462,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Leé Job 1,8; 3,1–3; 38,1–4 y 42,7. Identificá quién habla y cómo cambia la perspectiva. ¿Qué explicación del sufrimiento queda cuestionada por el libro?"
   },
+  "23-2": {
+    "title": "Ben Sirá y el paso entre hebreo y griego",
+    "body": "El libro de Ben Sirá combina instrucciones, reflexión y memoria de Israel en un mundo helenístico. Su autor ejerció la enseñanza en Jerusalén; el prólogo griego, atribuido a su nieto, permite observar una etapa posterior de transmisión fuera de Judea. Traducir una tradición sapiencial implica elegir términos y explicar nociones, no reproducir sonidos de una lengua en otra. La tradición católica recibe el Eclesiástico como parte del canon, mientras que no pertenece al Tanaj. Esa diferencia de colección no convierte al libro en una obra sin raíces judías. La relación entre la sabiduría y la alianza es central para estudiar el argumento del autor sin proyectarle debates cristianos que surgieron después.",
+    "sources": [
+      [
+        266,
+        "Introducción de Sirácida"
+      ],
+      [
+        21,
+        "Dei Verbum, nn. 11–12"
+      ]
+    ],
+    "passages": [
+      "Eclo 1,1–10",
+      "Eclo 15,1–6"
+    ],
+    "task": "Distinguí autor, traductor y comunidad receptora. Relacioná dos rasgos de la sabiduría del libro con su contexto judío."
+  },
   "23-3": {
     "title": "Hébel: un término sapiencial que no se agota en vanidad",
     "body": "Qohelet emplea la imagen hebrea hébel, asociada a un soplo o vapor, para examinar la fragilidad y el carácter inasible de ciertas aspiraciones humanas. Traducirla solo como vanidad moral puede ocultar ese matiz: no todo lo que el autor examina es necesariamente un vicio. En Qoh 2 la experiencia del trabajo, los bienes y el disfrute queda bajo la pregunta por lo que permanece ante el paso del tiempo y la muerte. La tradición sapiencial de Israel incluye voces y perspectivas diferentes; el libro de Sabiduría desarrolla de otra manera el destino del justo. El estudiante debe conservar esa pluralidad sin convertir Qohelet en un texto desesperanzado uniforme.",
@@ -442,6 +504,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Compará Qoh 2,18–26 y Sab 3,1–9. Identificá la pregunta humana y la respuesta que cada escrito permite interpretar."
   },
+  "24-2": {
+    "title": "Antíoco IV: leer las fuentes en su propia perspectiva",
+    "body": "Daniel 11 describe la crisis bajo Antíoco IV con imágenes y expresiones que interpretan el conflicto político y religioso. El estudio de Kratz considera qué puede inferirse del pasaje sobre el cese de la ofrenda regular y la profanación del santuario, y distingue su testimonio de la descripción posterior de 1 Mac 1. No es seguro reconstruir cada detalle del altar o identificar con absoluta precisión todas las medidas a partir de una sola expresión. La fidelidad de quienes resisten en el relato bíblico puede estudiarse sin presentar a toda la cultura helenística como contraria al judaísmo: los propios textos judíos conservan testimonios en griego.",
+    "sources": [
+      [
+        37,
+        "Estudio de Kratz sobre Daniel 11,31 y 1 Macabeos"
+      ],
+      [
+        116,
+        "Daniel, introducción sobre la persecución"
+      ]
+    ],
+    "passages": [
+      "Dn 11,28–35",
+      "1 Mac 1,41–50"
+    ],
+    "task": "Compará Dn 11,28–35 y 1 Mac 1,41–50. Diferenciá un acontecimiento mencionado por ambos y una forma literaria particular de cada fuente."
+  },
   "24-5": {
     "title": "Purgatorio: texto bíblico y formulación doctrinal",
     "body": "2 Mac 12,43–45 narra una iniciativa de oración y ofrenda por los muertos, vinculada a la esperanza de su resurrección. No describe un espacio, un lapso medible ni todos los aspectos de la doctrina católica del purgatorio. Esta doctrina, según el Catecismo 1030–1032, se refiere a la purificación final de quienes mueren en la gracia de Dios, cuya salvación está asegurada. Es distinta del destino de condenación. La Iglesia vincula la oración por los difuntos con su comunión en Cristo, no con una compra de salvación. La relación entre el texto y la doctrina requiere distinguir el testimonio judío antiguo y su recepción católica posterior.",
@@ -455,6 +536,29 @@ window.RaicesAcademic.evidence = {
       "2 Mac 12,43–45"
     ],
     "task": "Compará 2 Mac 12 y los nn. 1030–1032. Indicá qué esperanza expresa el narrador y qué formula la doctrina de la Iglesia sin atribuírselo directamente al autor antiguo."
+  },
+  "25-2": {
+    "title": "De los sucesores de Alejandro a la autonomía de Judea",
+    "body": "Tras la muerte de Alejandro en 323 a. C. surgieron monarquías rivales; sus fronteras no quedaron fijadas de inmediato. Palestina pasó de la esfera ptolemaica a la seléucida alrededor de 200 a. C. La crisis de Antíoco IV y el levantamiento macabeo pertenecen a los decenios posteriores, alrededor de 167 a. C. El relato de 1 Mac 13 vincula el gobierno de Simón con una nueva etapa de autonomía, pero la configuración del poder asmoneo fue gradual. La intervención de Pompeyo en 63 a. C. y el reinado de Herodes pertenecen ya a otro período. El texto bíblico interpreta estos hechos con su propio propósito religioso y político; una cronología contextual no convierte todos los juicios del narrador en hechos independientes comprobados.",
+    "sources": [
+      [
+        264,
+        "Ensayo, conflicto con los ptolomeos"
+      ],
+      [
+        262,
+        "Introducción, períodos helenístico y romano"
+      ],
+      [
+        117,
+        "Introducción, período narrado y perspectiva"
+      ]
+    ],
+    "passages": [
+      "1 Mac 13,41–42",
+      "Dn 11,31–35"
+    ],
+    "task": "Ordená cinco etapas sin confundir la rebelión macabea con el gobierno asmoneo. Separá en cada pasaje hechos narrados e interpretación del narrador."
   },
   "25-4": {
     "title": "Janucá: memoria de una rededicación, no una Pascua distinta",
@@ -474,6 +578,26 @@ window.RaicesAcademic.evidence = {
       "Jn 10,22–30"
     ],
     "task": "Leé 1 Mac 4,36–59 y Jn 10,22–30. Identificá el acontecimiento conmemorado, el marco temporal y el propósito teológico de la escena evangélica."
+  },
+  "25-6": {
+    "title": "Historia y celebración: dos maneras de narrar la rededicación",
+    "body": "Primero de Macabeos, compuesto probablemente en hebreo y conservado íntegramente en griego, relata acontecimientos de la crisis helenística y de varias generaciones del movimiento macabeo. Segundo de Macabeos presenta otra selección narrativa y se identifica como compendio de una obra de Jasón de Cirene. Por ello, segundo no significa continuación cronológica del primero. Los pasajes sobre restauración del santuario transmiten una memoria compartida, pero seleccionan distintos aspectos de la celebración. El primero desarrolla las decisiones y la consagración del altar; el segundo insiste también en la celebración y el auxilio divino. El contraste enseña a reconocer géneros e intereses narrativos antes de intentar reconstruir el hecho histórico. La liturgia recuerda e interpreta, no reproduce neutralmente cada circunstancia cotidiana.",
+    "sources": [
+      [
+        117,
+        "Introducción: composición, lengua y alcance histórico"
+      ],
+      [
+        21,
+        "Dei Verbum, n. 12: géneros literarios"
+      ]
+    ],
+    "passages": [
+      "1 Mac 4,56–59",
+      "2 Mac 2,19–32",
+      "2 Mac 10,6–8"
+    ],
+    "task": "Compará las dos descripciones de la celebración y la declaración de propósito del compendio. Justificá por qué una obra no es la continuación lineal de la otra."
   },
   "26-6": {
     "title": "Josefo: una clasificación escrita después de los acontecimientos",
@@ -516,6 +640,29 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Usá la ficha de los manuscritos del desierto y el resumen del estudio. Elaborá una ficha de 1QIsaᵃ y diferenciá un problema de escritura, otro de traducción y otro de transmisión."
   },
+  "28-1": {
+    "title": "Mishná y Talmud: estratos de una tradición viva",
+    "body": "La colección que conocemos como Mishná suele situarse en la transición entre los siglos II y III d. C., asociada a Judá ha-Nasí. Sus seis órdenes reúnen materiales de distinto origen sobre agricultura, fiestas, familia, daños, culto y pureza. Esa organización editorial es posterior a Jesús y a la destrucción del templo en el año 70; algunas enseñanzas pueden ser anteriores, pero cada atribución concreta requiere argumentos. Los Talmudes se desarrollaron después mediante discusiones e interpretaciones alrededor de la Mishná, en ámbitos palestino y babilónico. Pirkei Avot, en el orden Neziquín, presenta la transmisión de la enseñanza como continuidad normativa. Es una fuente valiosa para conocer la autocomprensión rabínica y no debe utilizarse como una transcripción directa de la práctica sinagogal del siglo I.",
+    "sources": [
+      [
+        265,
+        "Resumen, redacción, seis órdenes y relación con los Talmudes"
+      ],
+      [
+        44,
+        "Pirkei Avot 1,1"
+      ],
+      [
+        65,
+        "Nostra aetate, n. 4"
+      ]
+    ],
+    "passages": [
+      "Dt 6,4–9",
+      "Ex 24,3–4"
+    ],
+    "task": "Diferenciá la datación aproximada de una colección, la posible antigüedad de una tradición y la fecha del pasaje bíblico que se interpreta."
+  },
   "28-6": {
     "title": "La cadena de maestros de Avot y su valor histórico",
     "body": "Avot 1,1 construye una cadena de transmisión de la Torá que legitima la autoridad de los maestros; 1,2 resume valores que sostienen el mundo según una tradición rabínica. La atribución de una máxima a una figura antigua no permite fechar automáticamente su formulación escrita en la vida de esa persona. La Mishná se recopiló aproximadamente hacia el año 200 d. C., aunque incluye materiales con historias previas diversas. En Marcos 7 se narra una controversia del siglo I dentro de la transmisión evangélica. La comparación es útil para estudiar autoridad y tradición, pero no permite atribuir al interlocutor de Jesús la redacción conocida de Avot.",
@@ -553,6 +700,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Compará Lc 1,1–4 y Jn 20,30–31. Escribí qué afirma cada prólogo o conclusión sobre su modo de componer y transmitir."
   },
+  "29-5": {
+    "title": "Revelación plena y mediación testimonial",
+    "body": "La teología católica distingue a Jesucristo como plenitud de la revelación divina de los textos que comunican el testimonio apostólico. No se trata de identificar la revelación exclusivamente con frases aisladas: Dios se comunica mediante hechos y palabras vinculados entre sí. Dei Verbum reconoce el paso desde la predicación de los apóstoles a la composición de los Evangelios, incluyendo selección y síntesis según las necesidades de las comunidades. Esta mediación no equivale a inventar arbitrariamente el contenido ni exige que los cuatro evangelistas narren de modo idéntico. El Catecismo distingue además la revelación definitiva en Cristo de las revelaciones privadas posteriores, que no completan ni corrigen aquella. La confesión de fe debe leerse junto con la intención literaria de cada testimonio.",
+    "sources": [
+      [
+        21,
+        "Dei Verbum, nn. 2, 4 y 19"
+      ],
+      [
+        61,
+        "Catecismo, nn. 65–67"
+      ]
+    ],
+    "passages": [
+      "Jn 20,30–31",
+      "Lc 1,1–4"
+    ],
+    "task": "Compará el propósito explícito de Lucas y Juan. Explicá cómo pueden existir selección narrativa y fidelidad testimonial sin que ambos criterios sean opuestos."
+  },
   "30-2": {
     "title": "El problema cronológico del empadronamiento en Lucas",
     "body": "Mateo sitúa el nacimiento en tiempos de Herodes el Grande, cuya muerte se fecha habitualmente en 4 a. C. El censo vinculado a Quirinio que se conoce por Josefo corresponde al posterior establecimiento de Judea como provincia romana, hacia 6 d. C. La nota de la USCCB a Lc 2,1–2 recoge la dificultad y no presenta como demostrada una solución que sincronice ambas fechas. Reconocer ese problema no equivale a negar la encarnación: distingue una cronología reconstruida con testimonios externos de la confesión sobre quién es Jesús. Tampoco permite fijar con certeza el día o año de su nacimiento. La lectura de Lucas examina el significado de la inscripción y de Belén dentro del relato.",
@@ -571,6 +737,44 @@ window.RaicesAcademic.evidence = {
       "Lc 2,1–7"
     ],
     "task": "Anotá en paralelo los datos de Mateo y Lucas y la referencia externa al censo; señalá qué conclusiones son firmes, probables o todavía discutidas."
+  },
+  "30-5": {
+    "title": "María, Madre de Dios: un título cristológico",
+    "body": "El nombre Theotókos, recibido por la Iglesia en el concilio de Éfeso (431), protege una afirmación acerca de Cristo: quien nació de María según la carne es el mismo Hijo eterno de Dios. No significa que María sea origen de la divinidad o anterior al Padre y al Espíritu. Lc 1,43 expresa la alegría de Isabel al reconocer a la madre de su Señor; la tradición doctrinal desarrolla la identidad de la persona nacida de María con un vocabulario posterior. La maternidad pertenece a la economía de la Encarnación, y se distingue de la filiación eterna del Verbo. Esta precisión permite leer el relato sin confundir devoción mariana con la confesión trinitaria.",
+    "sources": [
+      [
+        163,
+        "Catecismo, nn. 484–495 y 509"
+      ],
+      [
+        46,
+        "Catecismo, nn. 466–469"
+      ]
+    ],
+    "passages": [
+      "Lc 1,35.43",
+      "Jn 1,14"
+    ],
+    "task": "Compará Lc 1,35.43 y los nn. 495 y 466. ¿Por qué el título mariano tiene como centro la identidad de Jesús?"
+  },
+  "31-1": {
+    "title": "El Jordán y el bautismo cristiano: distinción y relación",
+    "body": "El bautismo que Juan practica está vinculado a la conversión y a la preparación del pueblo. Los evangelistas presentan a Jesús entrando en el agua junto al pueblo y siendo manifestado como Hijo. La tradición católica no deduce de ello un pecado personal de Jesús; interpreta su gesto en relación con la solidaridad y la aceptación de la misión que culminará en la Pascua. El bautismo cristiano, celebrado en el nombre trinitario, se comprende a partir de la muerte y resurrección de Cristo y la incorporación a su comunidad. No debe confundirse sin más con el rito de Juan, aunque este forme parte de su trasfondo bíblico. El Catecismo vincula la escena del Jordán con la vida sacramental sin identificar ambos acontecimientos.",
+    "sources": [
+      [
+        16,
+        "Catecismo, nn. 1223–1228 y 1267–1270, mismo artículo"
+      ],
+      [
+        46,
+        "Catecismo, nn. 464–469: verdadero Dios y verdadero hombre"
+      ]
+    ],
+    "passages": [
+      "Mc 1,9–15",
+      "Mt 3,13–17"
+    ],
+    "task": "Identificá en los relatos las acciones de Juan, el Espíritu y la voz del Padre. Diferenciá el hecho narrado de su recepción sacramental cristiana."
   },
   "31-5": {
     "title": "El bautismo de Jesús y el sacramento cristiano no son idénticos",
@@ -691,6 +895,21 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Compará Mc 14,12–16 y Jn 18,28; 19,14. Escribí qué marca temporal da cada narración y qué permanece común en su interpretación pascual."
   },
+  "37-5": {
+    "title": "Transubstanciación y memorial: qué afirma cada concepto",
+    "body": "El memorial eucarístico concierne a la presencia sacramental de la entrega pascual única de Cristo: no significa volver a ejecutar históricamente la muerte. La presencia real expresa, por su parte, el modo singular de presencia de Cristo entero bajo las especies consagradas. El término transubstanciación distingue la conversión de la sustancia del pan y el vino de sus propiedades sensibles, que permanecen; no es una teoría de reacción química ni exige un cambio físico observable. Pablo relaciona la comunión con Cristo y la unidad del pueblo; la recepción católica integra esa relación con acción de gracias, sacrificio y presencia sacramental.",
+    "sources": [
+      [
+        20,
+        "Catecismo, nn. 1362–1377 y 1391–1396"
+      ]
+    ],
+    "passages": [
+      "1 Cor 10,16–17",
+      "1 Cor 11,23–29"
+    ],
+    "task": "Leé 1 Cor 10,16–17 y 11,23–29. Escribí una frase que distinga sacrificio único, memorial, presencia real y comunión eclesial."
+  },
   "38-5": {
     "title": "Responsabilidad histórica y significado redentor",
     "body": "Los relatos de la pasión atribuyen acciones a personas y autoridades situadas en un contexto de dominación romana, y manifiestan la entrega de Jesús. La enseñanza católica de Nostra aetate 4 y del Catecismo 597 rechaza cargar indistintamente la responsabilidad de la muerte de Cristo a todos los judíos, contemporáneos o posteriores. El n. 598 sitúa la responsabilidad del pecado en el horizonte universal de la redención y llama al examen de los propios cristianos. Esto distingue una cuestión de historia, que estudia actores y decisiones concretas, de una afirmación teológica sobre la muerte salvadora de Cristo. Ninguna lectura cristiana coherente puede legitimar hostilidad contra el pueblo judío.",
@@ -727,6 +946,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Leé 1 Cor 15,3–8. Distinguí lo que Pablo recibió, lo que dice haber vivido y lo que el pasaje confiesa acerca de Cristo."
   },
+  "39-3": {
+    "title": "Transformación corporal: qué afirma la fe y qué no describe",
+    "body": "En 1 Cor 15, Pablo contrasta la existencia sometida a corrupción con la existencia transformada por Dios; no niega la identidad de la persona ni la bondad del cuerpo. La tradición católica diferencia la resurrección de Jesús de los retornos a la vida terrena narrados en otros pasajes: estos no implican todavía la condición glorificada. Los relatos de los encuentros pascuales reúnen signos de continuidad con el Crucificado y una novedad que no se deja reducir a una explicación física ordinaria. El Catecismo afirma el carácter real y trascendente del acontecimiento. Pedir a estos relatos una descripción de mecanismos biológicos excede tanto su propósito testimonial como la afirmación doctrinal. La esperanza cristiana es corporal y personal, no una promesa de inmunidad frente a la muerte presente.",
+    "sources": [
+      [
+        49,
+        "Catecismo, nn. 645–647"
+      ],
+      [
+        38,
+        "Catecismo, nn. 988–1004"
+      ]
+    ],
+    "passages": [
+      "1 Cor 15,35–44",
+      "Jn 20,26–29"
+    ],
+    "task": "Explicá con la imagen de la semilla la continuidad personal y la transformación. Señalá qué afirmaciones pertenecen a la fe y cuáles no describe el texto."
+  },
   "40-2": {
     "title": "Pentecostés: cosecha, memoria y recepción cristiana",
     "body": "La fiesta bíblica de las Semanas está vinculada a la cosecha y la peregrinación. En la tradición judía desarrollada también recuerda el don de la Torá en el Sinaí. Hechos 2 utiliza el escenario festivo para narrar el don del Espíritu y la difusión de la palabra. El viento, el fuego y las voces pueden ponerse en relación con imágenes de manifestación divina en otros textos, pero Hechos no cita explícitamente Ex 19 para explicar cada signo. El paralelo Sinaí-Pentecostés es una lectura tipológica que debe presentarse como tal. La celebración cristiana posee significado propio y no sustituye ni invalida la conmemoración judía.",
@@ -747,6 +985,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Compará Ex 19, Lv 23,15–21 y Hch 2,1–11. Distinguí la relación histórica de calendario, las imágenes literarias y la recepción teológica."
   },
+  "40-5": {
+    "title": "El Espíritu Santo: persona divina y don, no fuerza impersonal",
+    "body": "En Hch 2 se describen signos y efectos de la venida del Espíritu. La acción visible no debe confundirse con la totalidad de quién actúa. El Credo de la Iglesia confiesa al Espíritu Santo como Persona divina, con el Padre y el Hijo, y el Catecismo explica su misión inseparable de la del Hijo. La experiencia de lenguas o dones no demuestra por sí sola una mayor santidad ni da derecho a imponerse sobre otros. En 1 Cor 12 el mismo Espíritu distribuye dones diferenciados para la edificación de todos. La teología trinitaria aporta un criterio para interpretar los relatos sin convertir al Espíritu en energía manipulable.",
+    "sources": [
+      [
+        52,
+        "Catecismo, nn. 687–690 y 731–747"
+      ],
+      [
+        133,
+        "Catecismo, nn. 683–686"
+      ]
+    ],
+    "passages": [
+      "Hch 2,1–11",
+      "1 Cor 12,4–11"
+    ],
+    "task": "Contrastá Hch 2,1–11 y 1 Cor 12,4–11. Identificá los signos narrados y la confesión acerca del sujeto divino que comunica los dones."
+  },
   "41-4": {
     "title": "Amós 9: diferencias entre testigos y uso de la Escritura",
     "body": "El texto hebreo de Am 9,12 habla del resto de Edom y las naciones en el contexto de restauración davídica. La antigua versión griega presenta una formulación que se relaciona con el resto de los seres humanos y su búsqueda de Dios. Hch 15,16–18 se acerca a esa tradición griega y aplica la promesa a la incorporación de gentiles. El sentido de esa recepción se comprende dentro de una deliberación concreta sobre circuncisión y convivencia. No significa que el texto hebreo sea un error, ni que la Iglesia deba imponer idénticas prácticas culturales a todos. Este caso muestra por qué se estudian lenguas y transmisión para comprender el argumento apostólico.",
@@ -766,6 +1023,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Poné en paralelo Am 9,11–12 y Hch 15,16–18. Indicá las diferencias de vocabulario y la decisión comunitaria que la cita ayuda a fundamentar."
   },
+  "42-2": {
+    "title": "Gálatas: una carta situada y una cuestión de pertenencia",
+    "body": "La identificación de los destinatarios de Gálatas continúa debatida: es posible referirse a Galacia en sentido étnico septentrional o a la provincia romana que incluía regiones más meridionales. Las propuestas de datación de la carta varían según esa identificación y su relación con Hechos. No es correcto construir una cronología exacta del viaje de Pablo a partir de una sola hipótesis. El conflicto de Antioquía, narrado por Pablo en primera persona, muestra la repercusión comunitaria de las comidas compartidas y de la inclusión de creyentes gentiles. Se debe leer su argumentación como una intervención en una disputa concreta, no como una caracterización global del judaísmo. Romanos ofrece otro contexto y otro desarrollo argumental.",
+    "sources": [
+      [
+        120,
+        "Introducción: hipótesis de destinatarios, fechas y relación con Hechos"
+      ],
+      [
+        65,
+        "Nostra aetate, n. 4"
+      ]
+    ],
+    "passages": [
+      "Gal 2,11–16",
+      "Rom 14,1–6"
+    ],
+    "task": "Compará los problemas concretos de los dos textos. Distinguí lo que Pablo afirma sobre la convivencia de lo que no puede generalizarse a todos los judíos."
+  },
   "42-5": {
     "title": "El acuerdo católico-luterano sobre la justificación",
     "body": "La declaración conjunta de 1999 reconoce un consenso sobre verdades fundamentales: la salvación procede de la gracia de Dios recibida por la fe en Cristo, no de un mérito humano previo. Los nn. 22–25 relacionan perdón y renovación por el Espíritu; los nn. 37–39 explican las buenas obras resultantes de esa nueva vida. El acuerdo no declara que todas las diferencias terminológicas y doctrinales hayan desaparecido. Para la doctrina católica, incluso la posibilidad de cooperar con la gracia y hablar de mérito presupone la iniciativa de Dios. Comparar estos textos previene la caricatura según la cual una tradición confiaría solo en obras y otra consideraría irrelevante toda caridad.",
@@ -784,6 +1060,24 @@ window.RaicesAcademic.evidence = {
       "Gal 5,6"
     ],
     "task": "Leé Ef 2,8–10, Gal 5,6 y la síntesis de la declaración. Explicá con precisión qué se afirma acerca de la primacía de la gracia y el lugar de las obras."
+  },
+  "42-6": {
+    "title": "El injerto y la advertencia contra la arrogancia",
+    "body": "La metáfora paulina del olivo no representa dos árboles en competencia, sino una relación entre la raíz y las ramas naturales e injertadas. Pablo advierte específicamente a quien ha recibido el injerto que no se gloríe sobre las otras ramas. Rom 11,25 presenta un misterio y el versículo 29 afirma la irrevocabilidad de los dones y la llamada de Dios. No podemos convertir esa reflexión en un pronóstico cronológico de conversiones individuales ni en una descalificación de la fe judía. La reflexión católica de 2015 reconoce la dificultad de articular el misterio de salvación de Israel con la confesión cristiana, no una solución de todos sus detalles.",
+    "sources": [
+      [
+        172,
+        "Romanos 11,17–29 y notas"
+      ],
+      [
+        142,
+        "Reflexión de 2015, nn. 34–36"
+      ]
+    ],
+    "passages": [
+      "Rom 11,17–29"
+    ],
+    "task": "Subrayá los verbos de Rom 11,17–24 y la advertencia dirigida a las ramas. Separá metáfora, afirmación teológica y preguntas que Pablo deja abiertas."
   },
   "43-5": {
     "title": "Dones para edificar y no para dominar",
@@ -838,6 +1132,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Leé Heb 1,1–4 y 13,22–25. ¿Qué rasgos del comienzo y del cierre permiten pensar en una exhortación escrita que circula entre comunidades?"
   },
+  "45-5": {
+    "title": "La singularidad de la entrega de Cristo en Hebreos",
+    "body": "Heb 10,11–14 contrapone actos sacerdotales repetidos con el sacrificio único de Cristo y su sesión a la derecha de Dios. La palabra repetición tiene allí un significado en el argumento sobre la eficacia de la mediación, no una descripción de toda celebración religiosa como inútil. El Catecismo 1545 y 1366–1367 afirman que el sacrificio de Cristo permanece único, mientras la Eucaristía lo hace presente sacramentalmente. No hay una entrega históricamente adicional. La lectura católica no necesita degradar el significado histórico del culto de Israel: estudia cómo el autor de Hebreos lo utiliza para expresar la eficacia de la obra de Jesús.",
+    "sources": [
+      [
+        20,
+        "Catecismo, nn. 1365–1372"
+      ],
+      [
+        23,
+        "Catecismo, n. 1545"
+      ]
+    ],
+    "passages": [
+      "Heb 10,11–18",
+      "1 Cor 11,23–26"
+    ],
+    "task": "Compará Heb 10,11–18 con 1 Cor 11,23–26. ¿Por qué la celebración de un memorial no equivale a repetir el acontecimiento único que se celebra?"
+  },
   "46-3": {
     "title": "El número de la bestia en su horizonte histórico",
     "body": "Ap 13,18 invita a calcular un número mediante un procedimiento conocido en ambientes donde las letras podían representar valores numéricos. La nota de la USCCB considera probable la referencia a Nerón César mediante la transcripción hebrea de su nombre, aunque reconoce la posibilidad de distintas combinaciones. El símbolo se vincula con la crítica al poder imperial en el horizonte del libro; no constituye un método para detectar enemigos actuales según nombres o cifras. Su sentido literario incluye la presión del culto al poder y el desafío de permanecer fieles. La esperanza final del Apocalipsis orienta la lectura por encima de la curiosidad acerca de códigos.",
@@ -855,6 +1168,26 @@ window.RaicesAcademic.evidence = {
       "Ap 13"
     ],
     "task": "Leé Ap 13 y la nota a 13,18. Identificá la función del símbolo en relación con el poder, y explicá por qué una coincidencia numérica actual no constituye evidencia."
+  },
+  "46-5": {
+    "title": "Resurrección y cielo nuevo: una esperanza para la creación",
+    "body": "Ap 21 presenta la creación renovada y a Dios habitando con la humanidad. La esperanza cristiana no se reduce a la supervivencia de un alma aislada de su cuerpo: incluye resurrección y consumación de la creación. El Catecismo distingue la anticipación del Reino en la historia de su plenitud futura y reconoce que ignoramos el momento y la forma de esa transformación. La imagen del agua y el árbol de vida en Ap 22 evoca el jardín inicial de Génesis, ahora dentro de una ciudad de comunión. Cuidar la vida presente no produce por sí mismo la plenitud final, pero la espera cristiana no invalida tal responsabilidad.",
+    "sources": [
+      [
+        60,
+        "Catecismo, nn. 1042–1050"
+      ],
+      [
+        38,
+        "Catecismo, nn. 988–1004"
+      ]
+    ],
+    "passages": [
+      "Gn 2,8–10",
+      "Ap 21,1–5",
+      "Ap 22,1–5"
+    ],
+    "task": "Compará Gn 2,8–10 con Ap 21,1–5 y 22,1–5. Identificá continuidad de imágenes, diferencia de escenario y contenido de la esperanza cristiana."
   },
   "47-5": {
     "title": "Autoridad de los documentos y diálogo con el judaísmo",
@@ -899,154 +1232,5 @@ window.RaicesAcademic.evidence = {
       "Lc 24,25–27.44–49"
     ],
     "task": "Antes de cerrar tu trabajo, marcá una frase como observación, otra como hipótesis y otra como recepción doctrinal. Añadí a cada una su referencia exacta y explicá cómo puede verificarse."
-  },
-  "11-5": {
-    "title": "El sacerdocio de Cristo y las dos participaciones eclesiales",
-    "body": "Ex 19,6 habla de la vocación sacerdotal del pueblo entero; sin embargo, los textos del santuario distinguen también responsabilidades de sacerdotes y levitas. En Hebreos la mediación de Jesús no se explica por genealogía levítica, sino por su relación filial y entrega definitiva. La doctrina católica establece dos formas de participación en ese único sacerdocio: común por el bautismo y ministerial por el sacramento del Orden. No se trata de afirmar que los bautizados no ofrecen culto o que todos ejercen idénticas funciones sacramentales. El servicio litúrgico y la vida entregada de los fieles se orientan mutuamente hacia Cristo.",
-    "sources": [
-      [
-        23,
-        "Catecismo, nn. 1539–1553"
-      ],
-      [
-        148,
-        "Lumen gentium, n. 10"
-      ]
-    ],
-    "passages": [
-      "Ex 19,5–6",
-      "Heb 7,23–28",
-      "1 Pe 2,5.9"
-    ],
-    "task": "Explicá qué diferencia existe entre sacerdote de Israel, sacerdocio de Cristo, sacerdocio bautismal y ministerio ordenado. Fundamentá cada elemento con los textos."
-  },
-  "24-2": {
-    "title": "Antíoco IV: leer las fuentes en su propia perspectiva",
-    "body": "Daniel 11 describe la crisis bajo Antíoco IV con imágenes y expresiones que interpretan el conflicto político y religioso. El estudio de Kratz considera qué puede inferirse del pasaje sobre el cese de la ofrenda regular y la profanación del santuario, y distingue su testimonio de la descripción posterior de 1 Mac 1. No es seguro reconstruir cada detalle del altar o identificar con absoluta precisión todas las medidas a partir de una sola expresión. La fidelidad de quienes resisten en el relato bíblico puede estudiarse sin presentar a toda la cultura helenística como contraria al judaísmo: los propios textos judíos conservan testimonios en griego.",
-    "sources": [
-      [
-        37,
-        "Estudio de Kratz sobre Daniel 11,31 y 1 Macabeos"
-      ],
-      [
-        116,
-        "Daniel, introducción sobre la persecución"
-      ]
-    ],
-    "passages": [
-      "Dn 11,28–35",
-      "1 Mac 1,41–50"
-    ],
-    "task": "Compará Dn 11,28–35 y 1 Mac 1,41–50. Diferenciá un acontecimiento mencionado por ambos y una forma literaria particular de cada fuente."
-  },
-  "30-5": {
-    "title": "María, Madre de Dios: un título cristológico",
-    "body": "El nombre Theotókos, recibido por la Iglesia en el concilio de Éfeso (431), protege una afirmación acerca de Cristo: quien nació de María según la carne es el mismo Hijo eterno de Dios. No significa que María sea origen de la divinidad o anterior al Padre y al Espíritu. Lc 1,43 expresa la alegría de Isabel al reconocer a la madre de su Señor; la tradición doctrinal desarrolla la identidad de la persona nacida de María con un vocabulario posterior. La maternidad pertenece a la economía de la Encarnación, y se distingue de la filiación eterna del Verbo. Esta precisión permite leer el relato sin confundir devoción mariana con la confesión trinitaria.",
-    "sources": [
-      [
-        163,
-        "Catecismo, nn. 484–495 y 509"
-      ],
-      [
-        46,
-        "Catecismo, nn. 466–469"
-      ]
-    ],
-    "passages": [
-      "Lc 1,35.43",
-      "Jn 1,14"
-    ],
-    "task": "Compará Lc 1,35.43 y los nn. 495 y 466. ¿Por qué el título mariano tiene como centro la identidad de Jesús?"
-  },
-  "37-5": {
-    "title": "Transubstanciación y memorial: qué afirma cada concepto",
-    "body": "El memorial eucarístico concierne a la presencia sacramental de la entrega pascual única de Cristo: no significa volver a ejecutar históricamente la muerte. La presencia real expresa, por su parte, el modo singular de presencia de Cristo entero bajo las especies consagradas. El término transubstanciación distingue la conversión de la sustancia del pan y el vino de sus propiedades sensibles, que permanecen; no es una teoría de reacción química ni exige un cambio físico observable. Pablo relaciona la comunión con Cristo y la unidad del pueblo; la recepción católica integra esa relación con acción de gracias, sacrificio y presencia sacramental.",
-    "sources": [
-      [
-        20,
-        "Catecismo, nn. 1362–1377 y 1391–1396"
-      ]
-    ],
-    "passages": [
-      "1 Cor 10,16–17",
-      "1 Cor 11,23–29"
-    ],
-    "task": "Leé 1 Cor 10,16–17 y 11,23–29. Escribí una frase que distinga sacrificio único, memorial, presencia real y comunión eclesial."
-  },
-  "40-5": {
-    "title": "El Espíritu Santo: persona divina y don, no fuerza impersonal",
-    "body": "En Hch 2 se describen signos y efectos de la venida del Espíritu. La acción visible no debe confundirse con la totalidad de quién actúa. El Credo de la Iglesia confiesa al Espíritu Santo como Persona divina, con el Padre y el Hijo, y el Catecismo explica su misión inseparable de la del Hijo. La experiencia de lenguas o dones no demuestra por sí sola una mayor santidad ni da derecho a imponerse sobre otros. En 1 Cor 12 el mismo Espíritu distribuye dones diferenciados para la edificación de todos. La teología trinitaria aporta un criterio para interpretar los relatos sin convertir al Espíritu en energía manipulable.",
-    "sources": [
-      [
-        52,
-        "Catecismo, nn. 687–690 y 731–747"
-      ],
-      [
-        133,
-        "Catecismo, nn. 683–686"
-      ]
-    ],
-    "passages": [
-      "Hch 2,1–11",
-      "1 Cor 12,4–11"
-    ],
-    "task": "Contrastá Hch 2,1–11 y 1 Cor 12,4–11. Identificá los signos narrados y la confesión acerca del sujeto divino que comunica los dones."
-  },
-  "42-6": {
-    "title": "El injerto y la advertencia contra la arrogancia",
-    "body": "La metáfora paulina del olivo no representa dos árboles en competencia, sino una relación entre la raíz y las ramas naturales e injertadas. Pablo advierte específicamente a quien ha recibido el injerto que no se gloríe sobre las otras ramas. Rom 11,25 presenta un misterio y el versículo 29 afirma la irrevocabilidad de los dones y la llamada de Dios. No podemos convertir esa reflexión en un pronóstico cronológico de conversiones individuales ni en una descalificación de la fe judía. La reflexión católica de 2015 reconoce la dificultad de articular el misterio de salvación de Israel con la confesión cristiana, no una solución de todos sus detalles.",
-    "sources": [
-      [
-        172,
-        "Romanos 11,17–29 y notas"
-      ],
-      [
-        142,
-        "Reflexión de 2015, nn. 34–36"
-      ]
-    ],
-    "passages": [
-      "Rom 11,17–29"
-    ],
-    "task": "Subrayá los verbos de Rom 11,17–24 y la advertencia dirigida a las ramas. Separá metáfora, afirmación teológica y preguntas que Pablo deja abiertas."
-  },
-  "45-5": {
-    "title": "La singularidad de la entrega de Cristo en Hebreos",
-    "body": "Heb 10,11–14 contrapone actos sacerdotales repetidos con el sacrificio único de Cristo y su sesión a la derecha de Dios. La palabra repetición tiene allí un significado en el argumento sobre la eficacia de la mediación, no una descripción de toda celebración religiosa como inútil. El Catecismo 1545 y 1366–1367 afirman que el sacrificio de Cristo permanece único, mientras la Eucaristía lo hace presente sacramentalmente. No hay una entrega históricamente adicional. La lectura católica no necesita degradar el significado histórico del culto de Israel: estudia cómo el autor de Hebreos lo utiliza para expresar la eficacia de la obra de Jesús.",
-    "sources": [
-      [
-        20,
-        "Catecismo, nn. 1365–1372"
-      ],
-      [
-        23,
-        "Catecismo, n. 1545"
-      ]
-    ],
-    "passages": [
-      "Heb 10,11–18",
-      "1 Cor 11,23–26"
-    ],
-    "task": "Compará Heb 10,11–18 con 1 Cor 11,23–26. ¿Por qué la celebración de un memorial no equivale a repetir el acontecimiento único que se celebra?"
-  },
-  "46-5": {
-    "title": "Resurrección y cielo nuevo: una esperanza para la creación",
-    "body": "Ap 21 presenta la creación renovada y a Dios habitando con la humanidad. La esperanza cristiana no se reduce a la supervivencia de un alma aislada de su cuerpo: incluye resurrección y consumación de la creación. El Catecismo distingue la anticipación del Reino en la historia de su plenitud futura y reconoce que ignoramos el momento y la forma de esa transformación. La imagen del agua y el árbol de vida en Ap 22 evoca el jardín inicial de Génesis, ahora dentro de una ciudad de comunión. Cuidar la vida presente no produce por sí mismo la plenitud final, pero la espera cristiana no invalida tal responsabilidad.",
-    "sources": [
-      [
-        60,
-        "Catecismo, nn. 1042–1050"
-      ],
-      [
-        38,
-        "Catecismo, nn. 988–1004"
-      ]
-    ],
-    "passages": [
-      "Gn 2,8–10",
-      "Ap 21,1–5",
-      "Ap 22,1–5"
-    ],
-    "task": "Compará Gn 2,8–10 con Ap 21,1–5 y 22,1–5. Identificá continuidad de imágenes, diferencia de escenario y contenido de la esperanza cristiana."
   }
 };

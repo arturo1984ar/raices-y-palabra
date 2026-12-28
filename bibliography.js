@@ -751,11 +751,7 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Contexto del anuncio a los pobres y la restauración de Sion.",
       "url": "https://bible.usccb.org/bible/isaiah/61",
-      "verification": "índice",
-      "alternativeIds": [
-        77,
-        78
-      ]
+      "verification": "directa"
     },
     "91": {
       "id": 91,
@@ -845,10 +841,7 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Discurso, alianza, ley y relación con la historia de Israel.",
       "url": "https://bible.usccb.org/bible/deuteronomy/0",
-      "verification": "índice",
-      "alternativeIds": [
-        36
-      ]
+      "verification": "directa"
     },
     "110": {
       "id": 110,
@@ -877,15 +870,9 @@ window.RaicesBibliography = {
       "title": "USCCB, Introducción a Isaías",
       "category": "Introducción bíblica",
       "language": "Inglés",
-      "note": "Horizontes históricos y literarios de las diversas secciones del libro.",
+      "note": "Horizontes históricos y literarios de las diversas secciones del libro. Se consultó directamente el comienzo de la introducción histórica; las fuentes textuales comparadas permiten ampliar los cantos del Siervo.",
       "url": "https://bible.usccb.org/bible/isaiah/0",
-      "verification": "índice",
-      "alternativeIds": [
-        193,
-        184,
-        152,
-        77
-      ]
+      "verification": "directa"
     },
     "113": {
       "id": 113,
@@ -936,11 +923,7 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Marco helenístico y perspectiva histórica de la revuelta macabea.",
       "url": "https://bible.usccb.org/bible/1maccabees/0",
-      "verification": "índice",
-      "alternativeIds": [
-        37,
-        116
-      ]
+      "verification": "directa"
     },
     "118": {
       "id": 118,
@@ -967,10 +950,7 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Contexto de la carta, libertad, circuncisión y fe.",
       "url": "https://bible.usccb.org/bible/galatians/0",
-      "verification": "índice",
-      "alternativeIds": [
-        143
-      ]
+      "verification": "directa"
     },
     "121": {
       "id": 121,
@@ -1273,7 +1253,7 @@ window.RaicesBibliography = {
       "id": 155,
       "title": "Joan Aruz y Michael Seymour (eds.), Assyria to Iberia: Art and Culture in the Iron Age, The Metropolitan Museum of Art (2016)",
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_Art_and_Culture_in_the_Iron_Age.pdf#page=108",
-      "category": "Historia y arqueología",
+      "category": "Historia y patrimonio",
       "language": "Inglés",
       "note": "En la p. 108 del archivo PDF se analiza la referencia extrabíblica a Israel en la estela de Merneptah.",
       "verification": "directa"
@@ -1510,6 +1490,609 @@ window.RaicesBibliography = {
       "language": "Español",
       "note": "Respuesta de Job y corrección dirigida a Elifaz y sus compañeros, especialmente el v. 7.",
       "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/giobbe/capitolo-42.index.html",
+      "verification": "directa"
+    },
+    "200": {
+      "id": 200,
+      "title": "2 Reyes 25 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-25.index.html",
+      "verification": "directa"
+    },
+    "201": {
+      "id": 201,
+      "title": "Salmos 22 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-22.index.html",
+      "verification": "directa"
+    },
+    "202": {
+      "id": 202,
+      "title": "2 Reyes 18 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-18.index.html",
+      "verification": "directa"
+    },
+    "203": {
+      "id": 203,
+      "title": "1 Reyes 12 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-1/capitolo-12.index.html",
+      "verification": "directa"
+    },
+    "204": {
+      "id": 204,
+      "title": "Ezequiel 37 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/ezechiele/capitolo-37.index.html",
+      "verification": "directa"
+    },
+    "205": {
+      "id": 205,
+      "title": "Jeremías 7 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/geremia/capitolo-7.index.html",
+      "verification": "directa"
+    },
+    "206": {
+      "id": 206,
+      "title": "Éxodo 24 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-24.index.html",
+      "verification": "directa"
+    },
+    "207": {
+      "id": 207,
+      "title": "Deuteronomio 16 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-16.index.html",
+      "verification": "directa"
+    },
+    "208": {
+      "id": 208,
+      "title": "2 Samuel 12 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/samuele-2/capitolo-12.index.html",
+      "verification": "directa"
+    },
+    "209": {
+      "id": 209,
+      "title": "Lamentaciones 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/lamentazioni/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "210": {
+      "id": 210,
+      "title": "Miqueas 6 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/michea/capitolo-6.index.html",
+      "verification": "directa"
+    },
+    "211": {
+      "id": 211,
+      "title": "Éxodo 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "212": {
+      "id": 212,
+      "title": "Deuteronomio 5 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-5.index.html",
+      "verification": "directa"
+    },
+    "213": {
+      "id": 213,
+      "title": "2 Reyes 17 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-17.index.html",
+      "verification": "directa"
+    },
+    "214": {
+      "id": 214,
+      "title": "Ezequiel 36 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/ezechiele/capitolo-36.index.html",
+      "verification": "directa"
+    },
+    "215": {
+      "id": 215,
+      "title": "Isaías 42 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-42.index.html",
+      "verification": "directa"
+    },
+    "216": {
+      "id": 216,
+      "title": "Zacarías 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/zaccaria/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "217": {
+      "id": 217,
+      "title": "Eclesiastés 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/qoelet-ecclesiaste/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "218": {
+      "id": 218,
+      "title": "Salmos 104 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-104.index.html",
+      "verification": "directa"
+    },
+    "219": {
+      "id": 219,
+      "title": "Salmos 23 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-23.index.html",
+      "verification": "directa"
+    },
+    "220": {
+      "id": 220,
+      "title": "Proverbios 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "221": {
+      "id": 221,
+      "title": "Éxodo 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "222": {
+      "id": 222,
+      "title": "Deuteronomio 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "223": {
+      "id": 223,
+      "title": "1 Samuel 16 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/samuele-1/capitolo-16.index.html",
+      "verification": "directa"
+    },
+    "224": {
+      "id": 224,
+      "title": "Salmos 72 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-72.index.html",
+      "verification": "directa"
+    },
+    "225": {
+      "id": 225,
+      "title": "1 Reyes 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-1/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "226": {
+      "id": 226,
+      "title": "Isaías 6 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-6.index.html",
+      "verification": "directa"
+    },
+    "227": {
+      "id": 227,
+      "title": "Cantar de los Cantares 2 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/cantico-dei-cantici/capitolo-2.index.html",
+      "verification": "directa"
+    },
+    "228": {
+      "id": 228,
+      "title": "Tobías 4 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/tobi/capitolo-4.index.html",
+      "verification": "directa"
+    },
+    "229": {
+      "id": 229,
+      "title": "Daniel 11 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/daniele/capitolo-11.index.html",
+      "verification": "directa"
+    },
+    "230": {
+      "id": 230,
+      "title": "Oseas 11 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/osea/capitolo-11.index.html",
+      "verification": "directa"
+    },
+    "231": {
+      "id": 231,
+      "title": "Salmos 110 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-110.index.html",
+      "verification": "directa"
+    },
+    "232": {
+      "id": 232,
+      "title": "Salmos 13 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-13.index.html",
+      "verification": "directa"
+    },
+    "233": {
+      "id": 233,
+      "title": "1 Samuel 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/samuele-1/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "234": {
+      "id": 234,
+      "title": "Salmos 51 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-51.index.html",
+      "verification": "directa"
+    },
+    "235": {
+      "id": 235,
+      "title": "2 Reyes 24 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-24.index.html",
+      "verification": "directa"
+    },
+    "236": {
+      "id": 236,
+      "title": "Isaías 37 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-37.index.html",
+      "verification": "directa"
+    },
+    "237": {
+      "id": 237,
+      "title": "2 Reyes 19 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-19.index.html",
+      "verification": "directa"
+    },
+    "238": {
+      "id": 238,
+      "title": "Isaías 9 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-9.index.html",
+      "verification": "directa"
+    },
+    "239": {
+      "id": 239,
+      "title": "Isaías 11 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-11.index.html",
+      "verification": "directa"
+    },
+    "240": {
+      "id": 240,
+      "title": "Ezequiel 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/ezechiele/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "241": {
+      "id": 241,
+      "title": "Isaías 55 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-55.index.html",
+      "verification": "directa"
+    },
+    "242": {
+      "id": 242,
+      "title": "Job 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/giobbe/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "243": {
+      "id": 243,
+      "title": "Cantar de los Cantares 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/cantico-dei-cantici/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "244": {
+      "id": 244,
+      "title": "Judit 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/giuditta/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "245": {
+      "id": 245,
+      "title": "Jeremías 36 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/geremia/capitolo-36.index.html",
+      "verification": "directa"
+    },
+    "246": {
+      "id": 246,
+      "title": "Proverbios 26 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-26.index.html",
+      "verification": "directa"
+    },
+    "247": {
+      "id": 247,
+      "title": "Salmos 136 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-136.index.html",
+      "verification": "directa"
+    },
+    "248": {
+      "id": 248,
+      "title": "Éxodo 17 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-17.index.html",
+      "verification": "directa"
+    },
+    "249": {
+      "id": 249,
+      "title": "Salmos 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "250": {
+      "id": 250,
+      "title": "Éxodo 5 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-5.index.html",
+      "verification": "directa"
+    },
+    "251": {
+      "id": 251,
+      "title": "Éxodo 6 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-6.index.html",
+      "verification": "directa"
+    },
+    "252": {
+      "id": 252,
+      "title": "Éxodo 14 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-14.index.html",
+      "verification": "directa"
+    },
+    "253": {
+      "id": 253,
+      "title": "Éxodo 15 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-15.index.html",
+      "verification": "directa"
+    },
+    "254": {
+      "id": 254,
+      "title": "Deuteronomio 26 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-26.index.html",
+      "verification": "directa"
+    },
+    "255": {
+      "id": 255,
+      "title": "Éxodo 21 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-21.index.html",
+      "verification": "directa"
+    },
+    "256": {
+      "id": 256,
+      "title": "Éxodo 22 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-22.index.html",
+      "verification": "directa"
+    },
+    "257": {
+      "id": 257,
+      "title": "Éxodo 25 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-25.index.html",
+      "verification": "directa"
+    },
+    "258": {
+      "id": 258,
+      "title": "Levítico 12 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/levitico/capitolo-12.index.html",
+      "verification": "directa"
+    },
+    "259": {
+      "id": 259,
+      "title": "Éxodo 16 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-16.index.html",
+      "verification": "directa"
+    },
+    "260": {
+      "id": 260,
+      "title": "Salmos 78 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-78.index.html",
+      "verification": "directa"
+    },
+    "261": {
+      "id": 261,
+      "title": "Salmos 89 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Edición moderna de contraste para los intervalos bíblicos cotejados. Las diferencias relevantes de numeración, tradición o traducción se advierten dentro del lector.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-89.index.html",
+      "verification": "directa"
+    },
+    "262": {
+      "id": 262,
+      "title": "Dan Pioske, Jerusalem (Oxford Bibliographies in Biblical Studies, 2019)",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Introducción pública consultada: cronología del primer y segundo templo, dominio helenístico y romano; no se presenta la bibliografía de acceso restringido como leída.",
+      "url": "https://academic.oup.com/reference/62341/reference-article-abstract/554095705?login=false",
+      "verification": "directa"
+    },
+    "263": {
+      "id": 263,
+      "title": "Dan Bahat, The Herodian Temple (The Cambridge History of Judaism, 1999, pp. 38–58)",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Resumen público consultado: diferencias cronológicas entre los relatos de Josefo sobre el comienzo de la obra herodiana; capítulo completo no abierto.",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/herodian-temple/B9397E1BC3AB3CD01FB4B78B666B5EC0",
+      "verification": "directa"
+    },
+    "264": {
+      "id": 264,
+      "title": "Metropolitan Museum of Art, The Seleucid Empire (323–64 B.C.), 2004",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Ensayo institucional consultado: sucesores de Alejandro y cambio de hegemonía en Palestina hacia 200 a. C.",
+      "url": "https://www.metmuseum.org/essays/the-seleucid-empire-323-64-b-c",
+      "verification": "directa"
+    },
+    "265": {
+      "id": 265,
+      "title": "David Kraemer, The Mishnah (The Cambridge History of Judaism, 2006, pp. 299–315)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Resumen público consultado: composición de la Mishná, seis órdenes, consolidación hacia el tránsito del siglo II al III y relación con los Talmudes. No equivale a lectura del capítulo completo.",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-judaism/mishnah/82329DB516085375FA61D3C7F42CA902",
+      "verification": "directa"
+    },
+    "266": {
+      "id": 266,
+      "title": "USCCB, Introducción a Sirácida (Eclesiástico)",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Introducción directamente consultada: Ben Sirá, contexto de Jerusalén y transmisión de su enseñanza.",
+      "url": "https://bible.usccb.org/bible/sirach/0?bk=Sirach&ch=",
       "verification": "directa"
     }
   },

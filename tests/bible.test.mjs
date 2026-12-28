@@ -123,5 +123,28 @@ test('lecturas de profundización, cobertura y fuentes de concordancia',()=>{
    }
   }
  }
- assert.equal(groups,109);assert.equal(blocks,110);
+ assert.equal(groups,128);assert.equal(blocks,129);
+});
+
+test('concordancias adicionales de capítulos, numeración y tradiciones',()=>{
+ const cases=[
+  ['Is 9,5–6',[[9,6,7]]],['Ex 22,20–26',[[22,21,27]]],
+  ['Sal 22,23–32',[[21,23,32]]],['Sal 13,2–6',[[12,1,6]]],
+  ['Tob 4,15',[[4,16,16]]],['Jdt 8,11–17',[[8,10,17]]],
+  ['Ez 1,26–28',[[1,26,28],[2,1,1]]]
+ ];
+ const sources=Object.values(ctx.window.RaicesBibliography.sources);
+ for(const [ref,expected] of cases){
+  const rows=reader.resolve(reader.parse(ref).passages[0],corpus);
+  assert.deepEqual(Array.from(rows,r=>[r.ch,r.selected[0][0],r.selected.at(-1)[0]]),expected,ref);
+  for(const r of rows){
+   assert.ok(r.checked&&!r.context,ref);
+   assert.ok(sources.some(s=>s.url===r.checked.url&&s.verification==='directa'),ref);
+  }
+ }
+ assert.match(reader.passageHTML('Tob 4,15',corpus),/regla de oro/);
+ assert.match(reader.passageHTML('Jdt 8,11–17',corpus),/tradiciones textuales/);
+ assert.match(reader.passageHTML('Ez 1,26–28',corpus),/comienzo de Ez 2,1/);
+ const [uncertain]=reader.resolve(reader.parse('Is 9,7').passages[0],corpus);
+ assert.ok(uncertain.context&&!uncertain.checked);
 });

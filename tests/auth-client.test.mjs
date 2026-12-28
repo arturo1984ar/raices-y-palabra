@@ -2,18 +2,19 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import {createHandler} from '../netlify/functions/progress.mjs';
 
 const source=fs.readFileSync(new URL('../auth-client.mjs',import.meta.url),'utf8')
   .replace(/^import [^\n]+\n/,'')
   .replace(/\nstartup\(\);\s*$/,'\nwindow.startupPromise=startup();');
 const clone=x=>JSON.parse(JSON.stringify(x));
 const student=id=>({id,email:id+'@example.test',name:id});
-const snapshot=note=>({version:1,sessions:{'1-1':{notes:note}}});
+const snapshot=note=>({version:1,last:{unit:1,session:1},sessions:{'1-1':{notes:note,done:false,minutes:0}},evaluations:{},answers:{},journal:[],vocabulary:[],connections:[],timer:null});
 
-async function harness({initialUser=null,local={},meta={},remote={},online=true}={}){
+async function harness({initialUser=null,local={},meta={},remote={},online=true,identity=null,callback=null,server=null}={}){
   const elements=new Map(),store=new Map(),accounts=new Map(Object.entries(local)),cloud=new Map(Object.entries(remote));
   const events={}, confirms=[], requests=[];
-  let user=initialUser, saveHandler=null, current=null, value=snapshot(''), localOK=true, writable=true, fail=null, loginCount=0;
+  let user=initialUser, saveHandler=null, current=null, value=snapshot(''), localOK=true, writable=true, fail=null, loginCount=0, signupCount=0, recoveryRequests=[];
   for(const [id,v] of Object.entries(meta))store.set('raices-palabra.sync.v1.'+encodeURIComponent(id),JSON.stringify(v));
   function el(id){
     if(!elements.has(id)){
@@ -37,16 +38,17 @@ async function harness({initialUser=null,local={},meta={},remote={},online=true}
   const ctx=vm.createContext({window,document:{getElementById:el,addEventListener(){}},navigator,
     localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},
     getUser:async()=>user,getSettings:async()=>({disableSignup:false,providers:{}}),
-    handleAuthCallback:async()=>null,
-    signup:async()=>{},login:async(mail)=>{loginCount++;return user=student(mail.split('@')[0])},
+    handleAuthCallback:async()=>callback,
+    signup:async(mail,pass,data)=>{signupCount++;if(identity){if(identity.has(mail))throw Error('already registered');identity.set(mail,{id:mail.split('@')[0],email:mail,name:data.full_name,password:pass,confirmed:false});}},login:async(mail,pass)=>{loginCount++;if(identity){const record=identity.get(mail);if(!record||record.password!==pass)throw Error('Invalid credentials');if(!record.confirmed)throw Error('Email not confirmed');const {password,...safe}=record;return user=safe;}return user=student(mail.split('@')[0])},
     logout:async()=>{user=null},refreshSession:async()=>{},onAuthChange(){},
-    updateUser:async()=>user,acceptInvite:async()=>user,requestPasswordRecovery:async()=>{},oauthLogin(){},
+    updateUser:async({password})=>{if(identity&&callback?.user){identity.get(callback.user.email).password=password;user=callback.user}return user},acceptInvite:async()=>user,requestPasswordRecovery:async(mail)=>{recoveryRequests.push(mail)},oauthLogin(){},
     fetch:async(url,options)=>{
       assert.equal(url,'/api/progress');
       const id=user?.id;
       requests.push({id,method:options.method});
       if(fail){return new Response(JSON.stringify({error:'Test failure'}),{status:fail})}
       if(!navigator.onLine)throw Error('Offline');
+      if(server){const req=new Request('https://school.example/api/progress',{method:options.method,headers:{...options.headers,Origin:'https://school.example'},body:options.body});return server(user,req);}
       const row=cloud.get(id)||{revision:0,snapshot:null,updatedAt:null};
       let status=200, data={userId:id,...row};
       if(options.method==='PUT'){
@@ -67,7 +69,7 @@ async function harness({initialUser=null,local={},meta={},remote={},online=true}
     sync:()=>vm.runInContext('syncNow()',ctx),
     async signIn(id){el('authEmail').value=id+'@example.test';el('authPassword').value='password123';await el('authForm').dispatch('submit')},
     signOut:()=>el('accountLogout').dispatch('click'),
-    get loginCount(){return loginCount}
+    get loginCount(){return loginCount},get signupCount(){return signupCount},recoveryRequests
   };
 }
 test('registro abierto, inicio, escritura, cierre y aislamiento entre estudiantes',async()=>{
@@ -132,4 +134,51 @@ test('fallo de disco y de nube no afirma que se guardó ni descarta cambios en m
   assert.equal(h.app.snapshot().sessions['1-1'].notes,'todavía en memoria');
   h.failWith(null);await h.sync();assert.equal(h.cloud.get('a').snapshot.sessions['1-1'].notes,'todavía en memoria');
   blocked=false;h.events.beforeunload({preventDefault(){blocked=true}});assert.equal(blocked,false);
+});
+
+test('registro: validación, correo sin confirmar, confirmación y recuperación simuladas',async()=>{
+ const identity=new Map(),h=await harness({identity});
+ await h.el('authSwitch').dispatch('click');
+ h.el('authEmail').value='student@example.test';h.el('authName').value='Alumno';h.el('authPassword').value='password123';h.el('authConfirm').value='different';
+ await h.el('authForm').dispatch('submit');assert.equal(h.signupCount,0);assert.match(h.el('authMessage').textContent,/coincidir/);
+ h.el('authPassword').value=h.el('authConfirm').value='password123';await h.el('authForm').dispatch('submit');assert.equal(h.signupCount,1);
+ assert.equal(identity.get('student@example.test').confirmed,false);
+ await h.signIn('student');assert.equal(h.el('schoolApp').hidden,true);assert.match(h.el('authMessage').textContent,/Confirmá tu correo/);
+ identity.get('student@example.test').confirmed=true;
+ await h.signIn('student');assert.equal(h.el('schoolApp').hidden,false);
+ await h.signOut();await h.el('forgotPassword').dispatch('click');h.el('authEmail').value='student@example.test';
+ await h.el('authForm').dispatch('submit');assert.deepEqual(h.recoveryRequests,['student@example.test']);assert.match(h.el('authMessage').textContent,/enlace de recuperación/);
+ const reset=await harness({identity,callback:{type:'recovery',user:student('student')}});
+ reset.el('authPassword').value=reset.el('authConfirm').value='newpassword123';await reset.el('authForm').dispatch('submit');
+ assert.equal(reset.el('schoolApp').hidden,false);assert.equal(identity.get('student@example.test').password,'newpassword123');
+});
+
+test('dos clientes aislados, mismo endpoint real de aplicación, conflicto, resolución y tercera cuenta',async()=>{
+ const rows=new Map();
+ const database=()=>({sql:async(parts,...args)=>{
+   const q=parts.join('?');
+   if(q.includes('SELECT'))return rows.has(args[0])?[rows.get(args[0])]:[];
+   if(q.includes('INSERT')){
+    const [id,payload]=args;if(rows.has(id))return [];
+    const row={revision:1,payload:JSON.parse(payload),updated_at:'2026-12-28T01:00:00Z'};rows.set(id,row);return [row];
+   }
+   if(q.includes('UPDATE')){
+    const [payload,id,revision]=args,old=rows.get(id);if(!old||old.revision!==revision)return [];
+    const row={revision:revision+1,payload:JSON.parse(payload),updated_at:'2026-12-28T01:01:00Z'};rows.set(id,row);return [row];
+   }
+   throw Error('Unexpected query');
+ }});
+ const server=(user,req)=>createHandler({authenticate:async()=>user,database})(req);
+ const a=await harness({initialUser:student('a'),server});
+ a.edit('Escritorio');await a.sync();assert.equal(rows.get('a').revision,1);
+ const b=await harness({initialUser:student('a'),server});
+ assert.equal(b.app.snapshot().sessions['1-1'].notes,'Escritorio');
+ b.navigator.onLine=false;b.edit('Celular sin conexión');await b.sync();
+ a.edit('Cambio en escritorio');await a.sync();assert.equal(rows.get('a').revision,2);
+ b.navigator.onLine=true;await b.sync();assert.equal(b.el('conflictDialog').open,true);
+ assert.equal(rows.get('a').payload.sessions['1-1'].notes,'Cambio en escritorio');
+ await b.el('conflictLocal').dispatch('click');await b.sync();assert.equal(rows.get('a').revision,3);
+ const c=await harness({initialUser:student('a'),server});assert.equal(c.app.snapshot().sessions['1-1'].notes,'Celular sin conexión');
+ const other=await harness({initialUser:student('b'),server});assert.equal(other.app.snapshot().sessions['1-1'].notes,'');
+ other.edit('Otro estudiante');await other.sync();assert.equal(rows.get('a').payload.sessions['1-1'].notes,'Celular sin conexión');assert.equal(rows.get('b').payload.sessions['1-1'].notes,'Otro estudiante');
 });

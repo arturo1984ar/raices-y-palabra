@@ -23,7 +23,7 @@ window.RaicesAcademic = {
       "theory": [
         [
           "Historia: del retorno a la época romana",
-          "El primer templo fue destruido por Babilonia en 586 a. C. Tras el dominio persa y el retorno de parte de los desterrados, el segundo templo se terminó hacia 515 a. C. Después llegaron los poderes helenísticos, la rebelión macabea y la dinastía asmonea. Roma intervino en Judea en 63 a. C. La reconstrucción herodiana del templo comenzó a fines del siglo I a. C. Este conjunto de procesos explica que en tiempos de Jesús coexistieran memoria de la alianza, aspiraciones políticas y experiencias diferentes del poder extranjero."
+          "El primer templo fue destruido por Babilonia hacia 587/586 a. C. Tras el dominio persa y el retorno de parte de los desterrados, el segundo templo se terminó hacia 515 a. C. Después llegaron los poderes helenísticos, la rebelión macabea y la dinastía asmonea. Roma intervino en Judea en 63 a. C. La reconstrucción y ampliación herodiana del templo comenzó aproximadamente en 20/19 a. C., según la cronología más probable de Josefo. Este conjunto de procesos explica que en tiempos de Jesús coexistieran memoria de la alianza, aspiraciones políticas y experiencias diferentes del poder extranjero."
         ],
         [
           "Templo y sinagoga",

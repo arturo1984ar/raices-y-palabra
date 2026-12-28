@@ -115,7 +115,7 @@ Object.assign(window.RaicesAcademic.lessons, {
     "theory": [
       [
         "Del imperio a los reinos sucesores",
-        "Alejandro conquistó territorios del imperio persa; después de su muerte en 323 a. C., las regiones quedaron distribuidas entre poderes helenísticos. Judea estuvo bajo hegemonía ptolemaica y más tarde seléucida, a comienzos del siglo II a. C. Dn 11 interpreta las rivalidades de esos reinos desde el horizonte de una comunidad vulnerable."
+        "Alejandro conquistó territorios del imperio persa; después de su muerte en 323 a. C., las regiones quedaron distribuidas entre poderes helenísticos. Judea estuvo bajo hegemonía ptolemaica y pasó a la seléucida alrededor de 200 a. C.; la crisis posterior de Antíoco IV se sitúa décadas después. Dn 11 interpreta las rivalidades de esos reinos desde el horizonte de una comunidad vulnerable."
       ],
       [
         "Autonomía asmonea",
@@ -2047,7 +2047,7 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "La Mishná como colección",
-        "La Mishná, organizada hacia comienzos del siglo III d. C., reúne tradiciones legales y enseñanzas acerca de la vida religiosa, comunitaria y doméstica. Su redacción no significa que todas sus tradiciones nacieran entonces. Tampoco permite atribuir automáticamente cada decisión a un grupo del siglo I."
+        "La Mishná, organizada hacia finales del siglo II o comienzos del III d. C., reúne tradiciones legales y enseñanzas acerca de la vida religiosa, comunitaria y doméstica. Su redacción no significa que todas sus tradiciones nacieran entonces. Tampoco permite atribuir automáticamente cada decisión a un grupo del siglo I."
       ],
       [
         "Pirkei Avot y midrash",
