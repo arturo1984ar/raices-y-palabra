@@ -5,7 +5,7 @@ import {unpackBible} from '../bible-corpus.mjs';
 import vm from 'node:vm';
 const ctx=vm.createContext({window:{}});
 const read=async name=>fs.readFile(new URL('../'+name,import.meta.url),'utf8');
-for(const file of ['bible-reader.js','academic-content.js',...Array.from({length:11},(_,i)=>'academic-module-'+String(i+2).padStart(2,'0')+'.js'),'academic-evidence.js','bibliography.js'])vm.runInContext(await read(file),ctx);
+for(const file of ['bible-reader.js','academic-content.js',...Array.from({length:11},(_,i)=>'academic-module-'+String(i+2).padStart(2,'0')+'.js'),'academic-evidence.js','academic-history.js','bibliography.js'])vm.runInContext(await read(file),ctx);
 const reader=ctx.window.RaicesBible,course=ctx.window.RaicesAcademic;
 const corpus=await unpackBible();
 test('edición católica íntegra, origen y licencia',()=>{
@@ -175,4 +175,19 @@ test('cierre del cotejo de las lecturas asignadas',()=>{
   }
  }
  assert.equal(groups,653);assert.equal(blocks,1589);assert.equal(checked,556);
+});
+
+test('lecturas de los expedientes históricos: referencias y concordancias intactas',()=>{
+ const sources=Object.values(ctx.window.RaicesBibliography.sources);
+ let groups=0,blocks=0;
+ for(const d of course.history)for(const ref of d.readings){
+  groups++;
+  const parsed=reader.parse(ref);assert.ok(parsed.passages.length&&!parsed.other.length,d.id+': '+ref);
+  for(const p of parsed.passages)for(const r of reader.resolve(p,corpus)){
+   blocks++;
+   assert.ok(!r.context&&!r.missing&&r.selected.length,d.id+': '+ref);
+   if(r.checked)assert.ok(sources.some(s=>s.url===r.checked.url&&s.verification==='directa'),ref);
+  }
+ }
+ assert.equal(groups,47);assert.equal(blocks,83);
 });

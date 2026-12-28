@@ -69,12 +69,22 @@ function schedule(){
   if(navigator.onLine)timer=setTimeout(()=>syncNow(),1800);
 }
 function receive(snapshot){app.replace(snapshot);loadedLocal=true;}
+function checkRemote(data,id,{snapshot=false,expected=null}={}){
+  if(data?.userId!==id||!Number.isInteger(data.revision)||data.revision<0||data.revision>2147483646)throw new Error('Respuesta inválida o cuenta no coincidente');
+  if(snapshot&&((data.revision===0&&data.snapshot!==null)||(data.revision>0&&(!data.snapshot||typeof data.snapshot!=='object'||Array.isArray(data.snapshot)))))throw new Error('Respaldo remoto inválido');
+  if(expected!==null&&data.revision!==expected+1)throw new Error('Confirmación de revisión inválida');
+}
 async function initializeCloud(epoch){
   try{
     const {data}=await api('GET');
     if(epoch!==generation||!session)return;
-    if(data.userId!==session.id)throw new Error('Cuenta no coincidente');
+    checkRemote(data,session.id,{snapshot:true});
     const remoteRevision=data.revision;
+    // If a previously synchronized row disappears, never silently recreate it.
+    // This also applies to a clean copy from an earlier successful sync.
+    if(loadedLocal&&revision>0&&remoteRevision===0){
+      dirty=true;persistMeta();showConflict(data);ready=true;return;
+    }
     if(dirty&&revision!==remoteRevision){
       if(remoteRevision===0&&revision===0){/* first write */}
       else {showConflict(data);ready=true;return;}
@@ -110,7 +120,7 @@ async function syncNow(){
     try{
       const result=await api('PUT',{userId:id,revision:expected,snapshot});
       if(epoch!==generation||session?.id!==id)return;
-      if(result.data.userId!==id)throw new Error('Cuenta no coincidente');
+      checkRemote(result.data,id,result.conflict?{snapshot:true}:{expected});
       if(result.conflict){showConflict(result.data);return;}
       revision=result.data.revision;lastSynced=result.data.updatedAt;dirty=edited!==changed;persistMeta();
       if(dirty)schedule();else status(syncedText());

@@ -18,6 +18,7 @@ vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-content.js"),"u
 for(const [,file] of html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g))vm.runInContext(fs.readFileSync(path.join(__dirname,"../",file),"utf8"),context,{filename:file});
 vm.runInContext(fs.readFileSync(path.join(__dirname,"../bibliography.js"),"utf8"),context,{filename:"bibliography.js"});
 vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-evidence.js"),"utf8"),context,{filename:"academic-evidence.js"});
+vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-history.js"),"utf8"),context,{filename:"academic-history.js"});
 vm.runInContext(source,context,{filename:"app-script.js"});
 const run=x=>vm.runInContext(x,context);
 context.URL=URL;
@@ -189,7 +190,7 @@ console.log("PASS: control de redundancia de preguntas y formato de referencias 
 const bib=context.window.RaicesBibliography;
 const sources=Object.values(bib.sources);
 assert.equal(Object.keys(bib.guides).length,48);
-assert.equal(sources.length,306);
+assert.equal(sources.length,309);
 assert.equal(new Set(sources.map(s=>s.url)).size,sources.length);
 for(const s of sources){
  assert.equal(new URL(s.url).protocol,'https:');
@@ -223,13 +224,13 @@ assert.match(doc.getElementById('view').innerHTML,/Bibliografía académica/);
 assert.match(run('catalogResults()'),/Septuagint/);
 assert.match(run('catalogResults()'),/Félix Torres Amat/);
 run('bibSearch="noexisteseguro"');assert.match(run('catalogResults()'),/No hay fuentes/);
-console.log('PASS: catálogo de 306 fuentes, 48 orientaciones, 336 bibliografías y referencias complementarias completas.');
+console.log('PASS: catálogo de 309 fuentes, 48 orientaciones, 336 bibliografías y referencias complementarias completas.');
 
 // Profundizaciones documentadas: datos, cobertura y acceso desde la sesión.
 const notes=context.window.RaicesAcademic.evidence;
 assert.equal(Object.keys(notes).length,85);
 assert.equal(new Set(Object.keys(notes).map(k=>k.split('-')[0])).size,48);
-assert.equal(sources.filter(s=>s.verification==='directa').length,306);
+assert.equal(sources.filter(s=>s.verification==='directa').length,309);
 assert.equal(sources.filter(s=>s.verification==='índice').length,0);
 for(const source of sources.filter(s=>s.verification==='índice')){
  assert.ok(source.alternativeIds?.length,source.id);
@@ -262,3 +263,41 @@ assert.match(html,/\.study-layout > \*, \.scripture-head > \*[^}]+min-width:0/);
 assert.match(html,/\.scripture, \.biblio-entry, \.editorial-evidence[^}]+overflow-wrap:anywhere/);
 assert.match(html,/\.mobile-unit-route\{display:block/);
 console.log('PASS: controles estructurales de adaptación móvil y agrupación de lecturas extensas.');
+
+// Expedientes históricos: 48 unidades, fuentes directas y navegación.
+const history=context.window.RaicesAcademic.history;
+assert.equal(history.length,18);
+assert.equal(new Set(history.map(d=>d.id)).size,18);
+assert.equal(new Set(history.flatMap(d=>d.units)).size,48);
+assert.equal(context.window.RaicesAcademic.historyPeriods.length,5);
+for(const dossier of history){
+ assert.ok(dossier.body.length>450&&dossier.limit.length>50&&dossier.task.length>40);
+ for(const [id,locator] of dossier.sources){
+  assert.ok(locator&&bib.sources[id]?.verification==='directa',dossier.id+': '+id);
+  for(const u of dossier.units)assert.ok(run('bibliographyForUnit('+u+').has('+id+')'),dossier.id+': '+u+': '+id);
+ }
+}
+run('setPage("biblioteca")');
+const historyHtml=doc.getElementById('view').innerHTML;
+assert.match(historyHtml,/Historia bíblica · cronología documentada/);
+assert.equal((historyHtml.match(/data-history-id=/g)||[]).length,18);
+for(let u=1;u<=48;u++){
+ run('study('+u+',1)');
+ const detail=doc.getElementById('view').innerHTML;
+ assert.match(detail,/Historia bíblica documentada: contexto de esta unidad/,'unidad '+u);
+ for(const d of history.filter(d=>d.units.includes(u)))assert.ok(detail.includes('data-history-id="'+d.id+'"'),d.id);
+}
+console.log('PASS: 18 expedientes históricos, 5 períodos, 48 unidades enlazadas y bibliografía comprobada.');
+// Collapsed history passages are loaded only on first expansion.
+const dossier=history[0];
+const lazyMarkup=run('historyCard(window.RaicesAcademic.history[0])');
+assert.ok(lazyMarkup.includes('data-history-readings="'+dossier.id+'"'));
+assert.ok(!lazyMarkup.includes('data-bible-ref='));
+const lazyBody={dataset:{},innerHTML:''};
+const lazyDetails={open:false,matches:()=>false,dataset:{historyReadings:dossier.id},querySelector(sel){return sel==='[data-history-body]'?lazyBody:null;}};
+listeners.toggle({target:lazyDetails});assert.equal(lazyBody.innerHTML,'');
+lazyDetails.open=true;listeners.toggle({target:lazyDetails});
+assert.equal(lazyBody.dataset.loaded,'1');
+for(const ref of dossier.readings)assert.ok(lazyBody.innerHTML.includes('data-bible-ref="'+ref+'"'));
+lazyBody.innerHTML='already hydrated';listeners.toggle({target:lazyDetails});assert.equal(lazyBody.innerHTML,'already hydrated');
+console.log('PASS: carga de lecturas históricas bajo demanda.');

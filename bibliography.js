@@ -2778,6 +2778,33 @@ window.RaicesBibliography = {
       "note": "Declaración sobre libertad religiosa; distinguir el deber de buscar la verdad de la inmunidad frente a la coacción (nn. 1–3, 10–11). Texto directamente consultado.",
       "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_sp.html",
       "verification": "directa"
+    },
+    "343": {
+      "id": 343,
+      "title": "Israel Antiquities Authority, The Dead Sea Scrolls: Historical Timeline",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Cronología institucional con hitos de Persia, helenismo, Roma y destrucción del Segundo Templo. Se han seleccionado los hitos pertinentes y contrastado los detalles discutidos con otras fuentes; no se adopta la datación de la vida de Jesús de esta tabla.",
+      "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/historical-timeline",
+      "verification": "directa"
+    },
+    "344": {
+      "id": 344,
+      "title": "GIS as a heuristic tool to interpret ancient historiography, Transactions in GIS 25 (2021), pp. 1193–1212, nota 36",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Artículo académico de acceso abierto, DOI 10.1111/tgis.v25.3; nota 36 consultada sobre la inscripción de Galión y los rangos propuestos para la estancia de Pablo en Corinto. Diferencia lo históricamente plausible de lo demostrado.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8361720/",
+      "verification": "directa"
+    },
+    "345": {
+      "id": 345,
+      "title": "USCCB, Introducción a la Primera Carta a los Corintios",
+      "category": "Introducción bíblica",
+      "language": "Español",
+      "note": "Introducción consultada directamente: establecimiento de la comunidad hacia el año 51, circunstancias de la carta, datación propuesta de 54–55 y conflictos pastorales.",
+      "url": "https://bible.usccb.org/es/bible/1corinthians/0",
+      "verification": "directa"
     }
   },
   "guides": {

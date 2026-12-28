@@ -11,7 +11,10 @@ export function createHandler({authenticate=getUser, origin=verifyRequestOrigin,
   return async (req) => {
     if (!['GET','PUT'].includes(req.method)) return json({error:'Método no permitido'},405);
     if (req.method==='PUT') { try { origin(req); } catch { return json({error:'Origen no autorizado'},403); } }
-    const user=await authenticate();
+    let user;try{user=await authenticate();}catch(error){
+      console.error('Identity unavailable',error?.code||error?.name||'unknown');
+      return json({error:'El servicio de cuentas no está disponible. Tu copia local se conserva.'},503);
+    }
     if (!user?.id || typeof user.id!=='string' || user.id.length>200) return json({error:'Iniciá sesión'},401);
     try {
       const db=database();

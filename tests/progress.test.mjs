@@ -34,3 +34,10 @@ test('per-user data separation and optimistic revision checks',async()=>{
 test('reject invalid backups',()=>{assert.equal(validSnapshot({version:1}),false);assert.equal(validSnapshot(snapshot()),true);assert.equal(validSnapshot({...snapshot(),last:{unit:49,session:1}}),false)});
 
 test("supports separate checks for every session and rejects invalid check keys",()=>{const checks={"1-1":{answers:[0,1],checked:true},"1-2":{answers:[null,2],checked:false},"48-7":{answers:[1],checked:true}};assert.equal(validSnapshot({...snapshot(),checks}),true);assert.equal(validSnapshot({...snapshot(),checks:{"49-1":{answers:[0],checked:true}}}),false);assert.equal(validSnapshot({...snapshot(),checks:{"2-3":{answers:[99],checked:true}}}),false);});
+
+test('fallo temporal de identidad devuelve servicio no disponible sin exponer datos ni acceder a la base',async()=>{
+  const handler=createHandler({authenticate:async()=>{throw Error('internal auth failure')},database:()=>assert.fail('no debe consultar datos sin identidad')});
+  const result=await handler(req());
+  assert.equal(result.status,503);assert.equal(result.headers.get('Cache-Control'),'private, no-store');
+  assert.match((await result.json()).error,/servicio de cuentas no está disponible/);
+});

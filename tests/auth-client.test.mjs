@@ -182,3 +182,30 @@ test('dos clientes aislados, mismo endpoint real de aplicación, conflicto, reso
  const other=await harness({initialUser:student('b'),server});assert.equal(other.app.snapshot().sessions['1-1'].notes,'');
  other.edit('Otro estudiante');await other.sync();assert.equal(rows.get('a').payload.sessions['1-1'].notes,'Celular sin conexión');assert.equal(rows.get('b').payload.sessions['1-1'].notes,'Otro estudiante');
 });
+
+test('una copia limpia previamente sincronizada no reconstruye la nube sin consentimiento',async()=>{
+  const h=await harness({initialUser:student('a'),local:{a:snapshot('respaldo confirmado')},meta:{a:{revision:3,dirty:false}}});
+  assert.equal(h.el('conflictDialog').open,true);
+  assert.equal(h.el('conflictCloud').hidden,true);
+  assert.equal(h.app.snapshot().sessions['1-1'].notes,'respaldo confirmado');
+  assert.ok(h.requests.every(r=>r.method==='GET'));
+  await h.el('conflictLater').dispatch('click');
+  await h.sync();assert.equal(h.el('conflictDialog').open,true);
+  assert.equal(h.cloud.has('a'),false);
+  await h.el('conflictLocal').dispatch('click');
+  await h.sync();assert.equal(h.cloud.get('a').snapshot.sessions['1-1'].notes,'respaldo confirmado');
+});
+
+test('una confirmación de guardado incompleta no se anuncia como éxito',async()=>{
+  let writes=0;
+  const server=async(user,req)=>{
+    if(req.method==='GET')return new Response(JSON.stringify({userId:user.id,revision:0,snapshot:null,updatedAt:null}));
+    writes++;const body=await req.json();
+    return new Response(JSON.stringify(writes===1?{userId:user.id,revision:0}:{userId:user.id,revision:body.revision+1,updatedAt:'2026-12-28T12:00:00Z'}));
+  };
+  const h=await harness({initialUser:student('a'),server});
+  h.edit('no perder');await h.sync();
+  assert.match(h.el('syncStatus').textContent,/No se pudo sincronizar/);
+  assert.equal(h.accounts.get('a').sessions['1-1'].notes,'no perder');
+  await h.sync();assert.equal(writes,2);assert.match(h.el('syncStatus').textContent,/Progreso sincronizado/);
+});
