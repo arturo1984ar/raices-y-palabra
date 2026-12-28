@@ -5,7 +5,7 @@ import {unpackBible} from '../bible-corpus.mjs';
 import vm from 'node:vm';
 const ctx=vm.createContext({window:{}});
 const read=async name=>fs.readFile(new URL('../'+name,import.meta.url),'utf8');
-for(const file of ['bible-reader.js','academic-content.js',...Array.from({length:11},(_,i)=>'academic-module-'+String(i+2).padStart(2,'0')+'.js')])vm.runInContext(await read(file),ctx);
+for(const file of ['bible-reader.js','academic-content.js',...Array.from({length:11},(_,i)=>'academic-module-'+String(i+2).padStart(2,'0')+'.js'),'academic-evidence.js','bibliography.js'])vm.runInContext(await read(file),ctx);
 const reader=ctx.window.RaicesBible,course=ctx.window.RaicesAcademic;
 const corpus=await unpackBible();
 test('edición católica íntegra, origen y licencia',()=>{
@@ -77,4 +77,51 @@ test('concordancias verificadas de versificación y variantes textuales',()=>{
       assert.ok(p.ranges.every(([a,z])=>row.verses.some(v=>v[0]===a)&&(!Number.isFinite(z)||row.verses.some(v=>v[0]===z))),key+': rango fuera de la edición '+ref);
     }
   }
+});
+
+test('concordancias adicionales por contenido y límites de la comprobación',()=>{
+ const cases=[
+  ['Dt 6,4–9',4,9],['Dt 6,13–16',13,16],['Dt 6,20–25',20,25],
+  ['Lv 19,2–34',2,34],['Dn 7,2–27',2,27],['Ex 12,1–32',1,32],
+  ['Is 53,1–12',1,12],['Is 7,1–9',1,9],['Is 7,10–17',10,17],
+  ['1 Re 8,22–53',22,53],['Lv 23,1–44',1,44],['Jr 31,31–34',31,34],
+  ['2 Sam 7,8–22',8,22],['Is 40,1–11',1,11],['Lv 25,8–17',8,17],
+  ['Ex 19,3–19',3,19],['Lv 16,2–34',2,34],['Is 49,1–16',1,16],
+  ['Dn 12,1–3',1,3],['Os 6,1–6',1,6],['Os 6,4–6',4,6],['Ex 20,1–17',1,17]
+ ];
+ const sources=Object.values(ctx.window.RaicesBibliography.sources);
+ for(const [ref,a,z] of cases){
+  const [p]=reader.parse(ref).passages;
+  const [r]=reader.resolve(p,corpus);
+  assert.ok(r.checked&&!r.context,ref);
+  assert.equal(r.selected[0][0],a,ref);
+  assert.equal(r.selected.at(-1)[0],z,ref);
+  assert.equal(r.selected.length,z-a+1,ref);
+  assert.ok(sources.some(s=>s.url===r.checked.url&&s.verification==='directa'),ref);
+  assert.ok(reader.comparisonSources(ref).includes(r.checked.url),ref);
+ }
+ for(const ref of ['Dt 6,10','Lv 25,14–15','Is 7,8–9','Os 6,2–3','Is 40,12–15']){
+  const [r]=reader.resolve(reader.parse(ref).passages[0],corpus);
+  assert.ok(!r.checked&&r.context,ref);
+ }
+ assert.match(reader.passageHTML('Is 7,14',corpus),/traduc.*joven/);
+ assert.match(reader.passageHTML('Os 6,1–6',corpus),/distribuyen de modo diferente/);
+ assert.match(reader.passageHTML('Lv 25,8–17',corpus),/compraventa/);
+});
+test('lecturas de profundización, cobertura y fuentes de concordancia',()=>{
+ const sources=Object.values(ctx.window.RaicesBibliography.sources);
+ let groups=0,blocks=0;
+ for(const [key,n] of Object.entries(course.evidence)){
+  for(const ref of n.passages){
+   groups++;
+   const p=reader.parse(ref);assert.equal(p.other.length,0,key+': '+ref);
+   assert.ok(p.passages.length,key+': '+ref);
+   for(const passage of p.passages)for(const row of reader.resolve(passage,corpus)){
+    blocks++;assert.ok(!row.missing&&row.selected.length,key+': '+ref);
+    if(row.checked)assert.ok(sources.some(s=>s.url===row.checked.url&&s.verification==='directa'),ref);
+    if(passage.ranges&&!row.checked&&!['PSA','JOL'].includes(passage.book))assert.ok(passage.ranges.every(([a,z])=>row.verses.some(v=>v[0]===a)&&(!Number.isFinite(z)||row.verses.some(v=>v[0]===z))),key+': '+ref);
+   }
+  }
+ }
+ assert.equal(groups,109);assert.equal(blocks,110);
 });

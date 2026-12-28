@@ -18,7 +18,11 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Proyecto de digitalización de manuscritos, incluido el Gran Rollo de Isaías y la Regla de la Comunidad.",
       "url": "https://dss.collections.imj.org.il/",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        41,
+        42
+      ]
     },
     "5": {
       "id": 5,
@@ -441,7 +445,10 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Presentación de la fiesta de las semanas, su dimensión agrícola y su asociación posterior con la entrega de la Torá.",
       "url": "https://www.myjewishlearning.com/article/shavuot-101/",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        149
+      ]
     },
     "55": {
       "id": 55,
@@ -481,10 +488,10 @@ window.RaicesBibliography = {
     },
     "60": {
       "id": 60,
-      "title": "Catecismo de la Iglesia Católica, nn. 1042–1050: esperanza de cielos nuevos y tierra nueva",
+      "title": "Catecismo de la Iglesia Católica, nn. 1019–1065: vida eterna, purificación y nueva creación",
       "category": "Magisterio",
       "language": "Español",
-      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "note": "Consultá los nn. 1030–1032 sobre la purificación final y 1042–1050 sobre la consumación de la esperanza cristiana.",
       "url": "https://press.vatican.va/archive/catechism_sp/p123a12_sp.html",
       "verification": "directa"
     },
@@ -684,7 +691,10 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Presentación introductoria de las divisiones del Tanaj y sus 24 libros.",
       "url": "https://www.myjewishlearning.com/article/bible-101/",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        102
+      ]
     },
     "85": {
       "id": 85,
@@ -693,7 +703,10 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Introducción histórica a la selección de libros en el judaísmo.",
       "url": "https://www.myjewishlearning.com/article/creating-the-jewish-canon/",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        103
+      ]
     },
     "86": {
       "id": 86,
@@ -738,7 +751,11 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Contexto del anuncio a los pobres y la restauración de Sion.",
       "url": "https://bible.usccb.org/bible/isaiah/61",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        77,
+        78
+      ]
     },
     "91": {
       "id": 91,
@@ -783,7 +800,7 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Texto inglés en el archivo académico Dialogika (no es una publicación directa de la Santa Sede). Presenta métodos y lectura en la Iglesia.",
       "url": "https://www.ccjr.us/dialogika-resources/documents-and-statements/roman-catholic/vatican-curia/pbc-1993",
-      "verification": "índice"
+      "verification": "directa"
     },
     "105": {
       "id": 105,
@@ -828,7 +845,10 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Discurso, alianza, ley y relación con la historia de Israel.",
       "url": "https://bible.usccb.org/bible/deuteronomy/0",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        36
+      ]
     },
     "110": {
       "id": 110,
@@ -837,7 +857,11 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Ciclos de liberación, conflictos y evaluación de la conducta de Israel.",
       "url": "https://bible.usccb.org/bible/judges/0",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        24,
+        137
+      ]
     },
     "111": {
       "id": 111,
@@ -845,8 +869,8 @@ window.RaicesBibliography = {
       "category": "Introducción bíblica",
       "language": "Inglés",
       "note": "Situación del profeta y alcance de la denuncia en el reino del norte.",
-      "url": "https://bible.usccb.org/bible/amos/0",
-      "verification": "índice"
+      "url": "https://bible.usccb.org/bible/amos/0?bk=Amos&ch=",
+      "verification": "directa"
     },
     "112": {
       "id": 112,
@@ -855,7 +879,13 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Horizontes históricos y literarios de las diversas secciones del libro.",
       "url": "https://bible.usccb.org/bible/isaiah/0",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        193,
+        184,
+        152,
+        77
+      ]
     },
     "113": {
       "id": 113,
@@ -863,8 +893,8 @@ window.RaicesBibliography = {
       "category": "Introducción bíblica",
       "language": "Inglés",
       "note": "Vocación del profeta, caída de Judá y desarrollo del libro.",
-      "url": "https://bible.usccb.org/bible/jeremiah/0",
-      "verification": "índice"
+      "url": "https://bible.usccb.org/bible/jeremiah/0?bk=Jeremiah&ch=",
+      "verification": "directa"
     },
     "114": {
       "id": 114,
@@ -873,7 +903,13 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Estructura del relato y los diálogos sobre el sufrimiento.",
       "url": "https://bible.usccb.org/bible/job/0",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        197,
+        198,
+        199,
+        34
+      ]
     },
     "115": {
       "id": 115,
@@ -890,8 +926,8 @@ window.RaicesBibliography = {
       "category": "Introducción bíblica",
       "language": "Inglés",
       "note": "Relatos de corte, visiones y apocalíptica; contexto de composición y marco narrado.",
-      "url": "https://bible.usccb.org/bible/daniel/0",
-      "verification": "índice"
+      "url": "https://bible.usccb.org/bible/daniel/0?bk=Daniel&ch=",
+      "verification": "directa"
     },
     "117": {
       "id": 117,
@@ -900,7 +936,11 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Marco helenístico y perspectiva histórica de la revuelta macabea.",
       "url": "https://bible.usccb.org/bible/1maccabees/0",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        37,
+        116
+      ]
     },
     "118": {
       "id": 118,
@@ -917,8 +957,8 @@ window.RaicesBibliography = {
       "category": "Introducción bíblica",
       "language": "Inglés",
       "note": "Narración lucana, salvación, misión y relación con Hechos.",
-      "url": "https://bible.usccb.org/bible/luke/0",
-      "verification": "índice"
+      "url": "https://bible.usccb.org/bible/luke/0?bk=Luke&ch=",
+      "verification": "directa"
     },
     "120": {
       "id": 120,
@@ -927,16 +967,19 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Contexto de la carta, libertad, circuncisión y fe.",
       "url": "https://bible.usccb.org/bible/galatians/0",
-      "verification": "índice"
+      "verification": "índice",
+      "alternativeIds": [
+        143
+      ]
     },
     "121": {
       "id": 121,
       "title": "USCCB, Introducción a Hebreos",
       "category": "Introducción bíblica",
-      "language": "Inglés",
+      "language": "Español",
       "note": "Género exhortativo, sacerdocio y mediación de Cristo.",
-      "url": "https://bible.usccb.org/bible/hebrews/0",
-      "verification": "índice"
+      "url": "https://bible.usccb.org/es/bible/hebrews/0",
+      "verification": "directa"
     },
     "122": {
       "id": 122,
@@ -945,7 +988,7 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Género apocalíptico, simbolismo y destinatarios históricos.",
       "url": "https://bible.usccb.org/bible/revelation/0",
-      "verification": "índice"
+      "verification": "directa"
     },
     "123": {
       "id": 123,
@@ -958,12 +1001,12 @@ window.RaicesBibliography = {
     },
     "124": {
       "id": 124,
-      "title": "Flavio Josefo, Antigüedades judías, XVIII, 1, traducción inglesa de William Whiston (LacusCurtius, University of Chicago)",
+      "title": "Flavio Josefo, Antigüedades judías, XVIII, 1, traducción inglesa de William Whiston (1737)",
       "category": "Fuente histórica primaria",
       "language": "Inglés",
-      "note": "Fuente antigua: describe corrientes judías y el contexto del censo. Se analiza su voz narrativa y no se toma como censo de todas las creencias.",
-      "url": "https://penelope.uchicago.edu/Josephus/ant-18.html",
-      "verification": "índice"
+      "note": "Edición en línea de la traducción histórica, con el texto accesible del libro XVIII. Comparar los apartados 2–6 del capítulo 1 con Hechos y distinguir el enfoque de Josefo.",
+      "url": "https://moderntranslationproject.com/josephus/antiquities/whiston/book-18/",
+      "verification": "directa"
     },
     "125": {
       "id": 125,
@@ -972,16 +1015,16 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Descripción institucional de la Regla de la Comunidad y sus manuscritos. No es una transcripción de 1QS VIII.",
       "url": "https://www.loc.gov/exhibits/scrolls/late.html",
-      "verification": "índice"
+      "verification": "directa"
     },
     "126": {
       "id": 126,
       "title": "Jesper Høgenhaven, The Book of Isaiah at Qumran, en The Cambridge Companion to the Book of Isaiah (2024), cap. 5",
       "category": "Investigación académica",
       "language": "Inglés",
-      "note": "Resumen del estudio sobre Isaías y su recepción, incluida la Regla de la Comunidad; el capítulo íntegro puede requerir acceso.",
+      "note": "Resumen del estudio sobre Isaías y su recepción, incluida la Regla de la Comunidad; el capítulo íntegro puede requerir acceso. Solo resumen público y ficha editorial; no se verificó el capítulo completo.",
       "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-the-book-of-isaiah/book-of-isaiah-at-qumran/093B8E8A1EE04CEC1F0E44EBCB79BC92",
-      "verification": "índice"
+      "verification": "directa"
     },
     "127": {
       "id": 127,
@@ -990,7 +1033,7 @@ window.RaicesBibliography = {
       "language": "Inglés",
       "note": "Salmo adicional griego en una edición histórica de dominio público; se consulta como elemento comparativo, no como texto del canon católico.",
       "url": "https://openscrollproject.org/app/lxx/PSA-151",
-      "verification": "índice"
+      "verification": "directa"
     },
     "128": {
       "id": 128,
@@ -1033,9 +1076,9 @@ window.RaicesBibliography = {
       "title": "Michael A. Knibb, The Community Rule, en The Qumran Community (Cambridge University Press)",
       "category": "Investigación académica",
       "language": "Inglés",
-      "note": "Resumen del estudio de 1QS sobre las normas y la teología de la comunidad; el capítulo completo puede requerir acceso.",
+      "note": "Resumen del estudio de 1QS sobre las normas y la teología de la comunidad; el capítulo completo puede requerir acceso. Solo ficha/resumen de acceso público; no el capítulo completo.",
       "url": "https://www.cambridge.org/core/books/abs/qumran-community/community-rule/812EAE4C6CCE79501F0914FA6210AED7",
-      "verification": "índice"
+      "verification": "directa"
     },
     "133": {
       "id": 133,
@@ -1107,7 +1150,7 @@ window.RaicesBibliography = {
       "category": "Fuente textual comparada",
       "language": "Latín",
       "note": "Cotejo de la mención a la retribución con el texto griego crítico y las traducciones modernas.",
-      "verification": "índice"
+      "verification": "directa"
     },
     "141": {
       "id": 141,
@@ -1116,6 +1159,357 @@ window.RaicesBibliography = {
       "category": "Fuente textual comparada",
       "language": "Inglés",
       "note": "Distingue los finales manuscritos, la historia literaria y la recepción canónica católica de Mc 16,9–20.",
+      "verification": "directa"
+    },
+    "142": {
+      "id": 142,
+      "title": "Comisión para las Relaciones Religiosas con el Judaísmo, Los dones y la llamada de Dios son irrevocables (2015)",
+      "url": "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/commissione-per-i-rapporti-religiosi-con-l-ebraismo-crre/documenti-della-commissione/en/es.html",
+      "category": "Reflexión eclesial y diálogo",
+      "language": "Español",
+      "note": "Reflexión teológica de la Comisión, no un documento magisterial. Distingue la confesión de Cristo, la alianza con Israel y la misión.",
+      "verification": "directa"
+    },
+    "143": {
+      "id": 143,
+      "title": "Federación Luterana Mundial e Iglesia católica, Declaración conjunta sobre la doctrina de la justificación (1999)",
+      "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en/es.html",
+      "category": "Diálogo ecuménico",
+      "language": "Español",
+      "note": "Texto oficial del consenso sobre verdades básicas de justificación; nn. 15, 19–25 y 37–39 sobre gracia, fe y obras.",
+      "verification": "directa"
+    },
+    "144": {
+      "id": 144,
+      "title": "USCCB, Lucas 2, nota a 2,1–2",
+      "url": "https://bible.usccb.org/bible/luke/2",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Expone las dificultades cronológicas del censo de Quirinio y el marco del nacimiento.",
+      "verification": "directa"
+    },
+    "145": {
+      "id": 145,
+      "title": "Santa Sede, Biblia en castellano, Juan 18",
+      "url": "https://www.vatican.va/content/bibbia/es/nuovo-testamento/vangeli/giovanni/capitolo-18.index.html",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Jn 18,28 permite comparar el marco narrativo de la cena pascual con los sinópticos.",
+      "verification": "directa"
+    },
+    "146": {
+      "id": 146,
+      "title": "USCCB, Apocalipsis 13, notas a 13,1–10 y 13,18",
+      "url": "https://bible.usccb.org/bible/revelation/13",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Interpreta las imágenes en su horizonte imperial y explica la identificación probable del número mediante el nombre de Nerón.",
+      "verification": "directa"
+    },
+    "147": {
+      "id": 147,
+      "title": "Catecismo de la Iglesia Católica, nn. 2052–2082: el Decálogo",
+      "url": "https://www.vatican.va/archive/catechism_sp/p3s2_sp.html",
+      "category": "Magisterio y doctrina eclesial",
+      "language": "Español",
+      "note": "Contextualiza los mandamientos en el marco de la alianza y la liberación.",
+      "verification": "directa"
+    },
+    "148": {
+      "id": 148,
+      "title": "Concilio Vaticano II, Lumen gentium (1964)",
+      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_sp.html",
+      "category": "Magisterio y doctrina eclesial",
+      "language": "Español",
+      "note": "Constitución dogmática sobre la Iglesia: nn. 10–12, sacerdocio común y ministerial, carismas y discernimiento.",
+      "verification": "directa"
+    },
+    "149": {
+      "id": 149,
+      "title": "Chabad.org, What Is the Meaning of Shavuot?",
+      "url": "https://www.chabad.org/library/article_cdo/aid/2040/jewish/What-Is-the-Meaning-of-Shavuot.htm",
+      "category": "Tradición judía",
+      "language": "Inglés",
+      "note": "Presentación contemporánea del calendario y observancia de Shavuot. No sustituye a una fuente sobre el siglo I.",
+      "verification": "directa"
+    },
+    "151": {
+      "id": 151,
+      "title": "USCCB, Amós 2, texto y notas",
+      "url": "https://bible.usccb.org/bible/amos/2",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Ayuda a estudiar la estructura de la denuncia profética y conflictos de justicia social.",
+      "verification": "directa"
+    },
+    "152": {
+      "id": 152,
+      "title": "USCCB, Isaías 7, nota a 7,14",
+      "url": "https://bible.usccb.org/bible/isaiah/7",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Contexto de Ajaz y significado del signo de Emmanuel; comparación con Mateo.",
+      "verification": "directa"
+    },
+    "153": {
+      "id": 153,
+      "title": "USCCB, Hechos 15, texto y notas",
+      "url": "https://bible.usccb.org/bible/acts/15",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Deliberación comunitaria, cita de Amós y referencias de la decisión de Jerusalén.",
+      "verification": "directa"
+    },
+    "154": {
+      "id": 154,
+      "title": "USCCB, Mateo 1, texto y notas",
+      "url": "https://bible.usccb.org/bible/matthew/1",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Analiza genealogía, nacimiento y recepción de Isaías 7,14.",
+      "verification": "directa"
+    },
+    "155": {
+      "id": 155,
+      "title": "Joan Aruz y Michael Seymour (eds.), Assyria to Iberia: Art and Culture in the Iron Age, The Metropolitan Museum of Art (2016)",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Assyria_to_Iberia_Art_and_Culture_in_the_Iron_Age.pdf#page=108",
+      "category": "Historia y arqueología",
+      "language": "Inglés",
+      "note": "En la p. 108 del archivo PDF se analiza la referencia extrabíblica a Israel en la estela de Merneptah.",
+      "verification": "directa"
+    },
+    "161": {
+      "id": 161,
+      "title": "Catecismo de la Iglesia Católica, nn. 2168–2195: el sábado y domingo",
+      "url": "https://www.vatican.va/archive/catechism_sp/p3s2c1a3_sp.html",
+      "category": "Magisterio y doctrina eclesial",
+      "language": "Español",
+      "note": "Distingue el sábado bíblico, la celebración dominical de la Iglesia, el descanso y la justicia.",
+      "verification": "directa"
+    },
+    "163": {
+      "id": 163,
+      "title": "Catecismo de la Iglesia Católica, nn. 484–511: la concepción de Jesús y María",
+      "url": "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p1s2a3p2_sp.html",
+      "category": "Magisterio y doctrina eclesial",
+      "language": "Español",
+      "note": "En particular n. 495, maternidad divina en relación con la identidad de Cristo.",
+      "verification": "directa"
+    },
+    "172": {
+      "id": 172,
+      "title": "USCCB, Romanos 11, texto y notas",
+      "url": "https://bible.usccb.org/bible/romans/11",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Metáfora del olivo y afirmación de la fidelidad de Dios a Israel.",
+      "verification": "directa"
+    },
+    "173": {
+      "id": 173,
+      "title": "USCCB, 1 Corintios 15, texto y notas",
+      "url": "https://bible.usccb.org/bible/1corinthians/15",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Testimonio recibido, proclamación de la resurrección y esperanza de los cuerpos.",
+      "verification": "directa"
+    },
+    "175": {
+      "id": 175,
+      "title": "USCCB, Amós 9, texto y notas",
+      "url": "https://bible.usccb.org/bible/amos/9",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Restauración davídica en el último oráculo; cotejar con Hechos 15,16–18.",
+      "verification": "directa"
+    },
+    "176": {
+      "id": 176,
+      "title": "USCCB, Introducción al Eclesiastés (Qohelet)",
+      "url": "https://bible.usccb.org/bible/ecclesiastes/0",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Composición sapiencial, sentido de hébel, límite del esfuerzo humano y diversidad de perspectivas.",
+      "verification": "directa"
+    },
+    "180": {
+      "id": 180,
+      "title": "Deuteronomio 6 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Deuteronomio 6. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-6.index.html",
+      "verification": "directa"
+    },
+    "181": {
+      "id": 181,
+      "title": "Levítico 19 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Levítico 19. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/archive/ESL0506/_P34.HTM",
+      "verification": "directa"
+    },
+    "182": {
+      "id": 182,
+      "title": "Daniel 7 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Daniel 7. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://press.vatican.va/archive/ESL0506/_PNN.HTM",
+      "verification": "directa"
+    },
+    "183": {
+      "id": 183,
+      "title": "Éxodo 12 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Éxodo 12. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-12.index.html",
+      "verification": "directa"
+    },
+    "184": {
+      "id": 184,
+      "title": "Isaías 53 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Isaías 53. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-53.index.html",
+      "verification": "directa"
+    },
+    "185": {
+      "id": 185,
+      "title": "Isaías 7 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Isaías 7. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/archive/ESL0506/_P9R.HTM",
+      "verification": "directa"
+    },
+    "186": {
+      "id": 186,
+      "title": "1 Reyes 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de 1 Reyes 8. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/archive/ESL0506/_P8G.HTM",
+      "verification": "directa"
+    },
+    "187": {
+      "id": 187,
+      "title": "Levítico 23 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Levítico 23. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/archive/ESL0506/_P38.HTM",
+      "verification": "directa"
+    },
+    "188": {
+      "id": 188,
+      "title": "Jeremías 31 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Jeremías 31. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/geremia/capitolo-31.index.html",
+      "verification": "directa"
+    },
+    "189": {
+      "id": 189,
+      "title": "2 Samuel 7 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de 2 Samuel 7. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://press.vatican.va/archive/ESL0506/_P7Q.HTM",
+      "verification": "directa"
+    },
+    "190": {
+      "id": 190,
+      "title": "Isaías 40 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Isaías 40. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/archive/ESL0506/_PAO.HTM",
+      "verification": "directa"
+    },
+    "191": {
+      "id": 191,
+      "title": "Éxodo 19 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Éxodo 19. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://press.vatican.va/archive/ESL0506/_P1Z.HTM",
+      "verification": "directa"
+    },
+    "192": {
+      "id": 192,
+      "title": "Levítico 16 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Levítico 16. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://press.vatican.va/archive/ESL0506/_P31.HTM",
+      "verification": "directa"
+    },
+    "193": {
+      "id": 193,
+      "title": "Isaías 49 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Isaías 49. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://press.vatican.va/archive/ESL0506/_PAZ.HTM",
+      "verification": "directa"
+    },
+    "194": {
+      "id": 194,
+      "title": "Daniel 12 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Daniel 12. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/daniele/capitolo-12.index.html",
+      "verification": "directa"
+    },
+    "195": {
+      "id": 195,
+      "title": "Oseas 6 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Oseas 6. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/osea/capitolo-6.index.html",
+      "verification": "directa"
+    },
+    "196": {
+      "id": 196,
+      "title": "Éxodo 20 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Texto de referencia para cotejar la numeración y el contenido de los intervalos revisados de Éxodo 20. No presupone equivalencia de las traducciones fuera de los pasajes indicados.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-20.index.html",
+      "verification": "directa"
+    },
+    "197": {
+      "id": 197,
+      "title": "Job 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Prólogo narrativo, integridad de Job y sentido del sufrimiento en el relato.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/giobbe/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "198": {
+      "id": 198,
+      "title": "Job 38 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Primer discurso divino, preguntas acerca de la creación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/giobbe/capitolo-38.index.html",
+      "verification": "directa"
+    },
+    "199": {
+      "id": 199,
+      "title": "Job 42 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Respuesta de Job y corrección dirigida a Elifaz y sus compañeros, especialmente el v. 7.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/giobbe/capitolo-42.index.html",
       "verification": "directa"
     }
   },

@@ -1,5 +1,7 @@
 # Revisión editorial y bibliografía integral
 
+**Actualización posterior:** las cifras de este informe corresponden a la primera etapa. Para el catálogo actualizado, las profundizaciones y las concordancias adicionales, véase [ACADEMIC-REVIEW.md](ACADEMIC-REVIEW.md).
+
 Fecha de revisión: 28 de diciembre de 2026. Rama de trabajo: `reconstruccion-academica`. No constituye aprobación doctrinal ni publicación.
 
 ## Alcance y resultados

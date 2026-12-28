@@ -45,14 +45,39 @@ const verifiedPassages={
  "JDG:21:25-25":{segments:[[21,24,24]],url:"https://www.vatican.va/archive/ESL0506/_P6N.HTM",note:"El último versículo de la edición histórica reúne el retorno de las tribus y la conclusión que las ediciones modernas numeran como 24–25."},
  "1KI:5:15-32":{segments:[[5,1,18]],url:"https://bible.usccb.org/bible/1kings/5"},
  "1KI:5:all":{segments:[[4,21,34],[5,1,18]],url:"https://bible.usccb.org/bible/1kings/5",note:"El capítulo 5 en la numeración moderna utilizada en esta clase corresponde al final de 1 Reyes 4 y al capítulo 5 de la edición histórica."},
+ "ISA:7:1-9":{segments:[[7,1,9]],url:"https://www.vatican.va/archive/ESL0506/_P9R.HTM",note:"El orden de algunas frases de los vv. 8–9 difiere entre estas ediciones; el conjunto conserva los mismos motivos."},
+ "LEV:25:8-17":{segments:[[25,8,17]],url:"https://www.vatican.va/archive/ESL0506/_P3A.HTM",note:"Los vv. 14–15 distribuyen de modo diferente las instrucciones sobre la compraventa; el intervalo completo contiene la enseñanza."},
+ "HOS:6:1-6":{segments:[[6,1,6]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/osea/capitolo-6.index.html",note:"Los tres primeros versículos se distribuyen de modo diferente: Torres Amat incorpora una frase del contexto anterior en el v. 1 y reúne los vv. 2–3 modernos en el v. 3 histórico."},
  "1TH:4:13-18":{segments:[[4,12,17]],url:"https://www.vatican.va/content/bibbia/es/nuovo-testamento/lettere-paoline/tessalonicesi-1/capitolo-4.index.html"}
+};
+const checkedIntervals={
+ "ISA:61":{ranges:[[1,4]],url:"https://www.vatican.va/archive/ESL0506/_PBB.HTM"},
+ "ISA:58":{ranges:[[5,8]],url:"https://www.vatican.va/archive/ESL0506/_PB8.HTM"},
+ "DEU:6":{ranges:[[4,9],[13,16],[20,25]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-6.index.html",note:"Al cotejar el v. 13, la edición histórica conserva también una frase que la moderna sitúa al final del v. 12."},
+ "LEV:19":{ranges:[[2,34]],url:"https://www.vatican.va/archive/ESL0506/_P34.HTM"},
+ "DAG:7":{ranges:[[2,27]],url:"https://press.vatican.va/archive/ESL0506/_PNN.HTM"},
+ "EXO:12":{ranges:[[1,32]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-12.index.html"},
+ "ISA:53":{ranges:[[1,12]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-53.index.html",note:"La numeración coincide; la edición histórica sigue la tradición latina y presenta diferencias interpretativas en vv. 7–9. Para el sentido del texto hebreo, cotejá la traducción moderna."},
+ "ISA:7":{ranges:[[1,7],[10,17]],url:"https://www.vatican.va/archive/ESL0506/_P9R.HTM",note:"En el v. 14, la traducción histórica dice virgen, mientras que la moderna citada traduce el término hebreo como joven. Distinguir el contexto de Isaías de la recepción cristiana."},
+ "1KI:8":{ranges:[[22,53]],url:"https://www.vatican.va/archive/ESL0506/_P8G.HTM"},
+ "LEV:23":{ranges:[[1,44]],url:"https://www.vatican.va/archive/ESL0506/_P38.HTM"},
+ "JER:31":{ranges:[[31,34]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/geremia/capitolo-31.index.html"},
+ "2SA:7":{ranges:[[8,22]],url:"https://press.vatican.va/archive/ESL0506/_P7Q.HTM"},
+ "ISA:40":{ranges:[[1,11]],url:"https://www.vatican.va/archive/ESL0506/_PAO.HTM",note:"En el v. 3, la puntuación y el lugar al que se vincula la expresión en el desierto difieren entre traducciones."},
+ "LEV:25":{ranges:[[1,13],[16,28]],url:"https://www.vatican.va/archive/ESL0506/_P3A.HTM"},
+ "EXO:19":{ranges:[[3,19]],url:"https://press.vatican.va/archive/ESL0506/_P1Z.HTM"},
+ "LEV:16":{ranges:[[2,34]],url:"https://press.vatican.va/archive/ESL0506/_P31.HTM"},
+ "ISA:49":{ranges:[[1,16]],url:"https://press.vatican.va/archive/ESL0506/_PAZ.HTM"},
+ "DAG:12":{ranges:[[1,3]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/daniele/capitolo-12.index.html"},
+ "HOS:6":{ranges:[[4,6]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/osea/capitolo-6.index.html"},
+ "EXO:20":{ranges:[[1,17]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-20.index.html",note:"La fórmula histórica del v. 14 no fornicarás corresponde al mandamiento sobre el adulterio en la traducción moderna citada."}
 };
 function checkedPassage(p){
  const rangeKey=p.ranges?p.ranges.map(([a,z])=>a+"-"+z).join("."):"all";
  const exact=verifiedPassages[p.book+":"+p.ch+":"+rangeKey];
  if(exact)return exact;
- const checkedSubset={"ISA:61":[1,4,"https://www.vatican.va/archive/ESL0506/_PBB.HTM"],"ISA:58":[5,8,"https://www.vatican.va/archive/ESL0506/_PB8.HTM"],"LEV:25":[8,12,"https://www.vatican.va/archive/ESL0506/_P3A.HTM"]}[p.book+":"+p.ch];
- if(checkedSubset&&p.ranges?.every(([a,z])=>a>=checkedSubset[0]&&z<=checkedSubset[1]))return {segments:p.ranges.map(([a,z])=>[p.ch,a,z]),url:checkedSubset[2]};
+ const checkedSubset=checkedIntervals[p.book+":"+p.ch];
+ if(checkedSubset&&p.ranges?.every(([a,z])=>checkedSubset.ranges.some(([lo,hi])=>a>=lo&&z<=hi)))return {segments:p.ranges.map(([a,z])=>[p.ch,a,z]),url:checkedSubset.url,note:checkedSubset.note};
  return null;
 }
 function checkedPassageRows(p,corpus,check){
@@ -124,5 +149,6 @@ function hydrate(root){
   }
  });
 }
-window.RaicesBible={parse,resolve,passageHTML,placeholder,hydrate,libraryHTML,attribution,note,source,bookRows};
+function comparisonSources(ref){return [...new Set(parse(ref).passages.map(p=>checkedPassage(p)?.url).filter(Boolean))];}
+window.RaicesBible={parse,resolve,comparisonSources,passageHTML,placeholder,hydrate,libraryHTML,attribution,note,source,bookRows};
 })();

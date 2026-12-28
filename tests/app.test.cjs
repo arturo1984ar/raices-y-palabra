@@ -17,6 +17,7 @@ vm.runInContext(fs.readFileSync(path.join(__dirname,"../bible-reader.js"),"utf8"
 vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-content.js"),"utf8"),context,{filename:"academic-content.js"});
 for(const [,file] of html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g))vm.runInContext(fs.readFileSync(path.join(__dirname,"../",file),"utf8"),context,{filename:file});
 vm.runInContext(fs.readFileSync(path.join(__dirname,"../bibliography.js"),"utf8"),context,{filename:"bibliography.js"});
+vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-evidence.js"),"utf8"),context,{filename:"academic-evidence.js"});
 vm.runInContext(source,context,{filename:"app-script.js"});
 const run=x=>vm.runInContext(x,context);
 context.URL=URL;
@@ -188,7 +189,7 @@ console.log("PASS: control de redundancia de preguntas y formato de referencias 
 const bib=context.window.RaicesBibliography;
 const sources=Object.values(bib.sources);
 assert.equal(Object.keys(bib.guides).length,48);
-assert.equal(sources.length,124);
+assert.equal(sources.length,163);
 assert.equal(new Set(sources.map(s=>s.url)).size,sources.length);
 for(const s of sources){
  assert.equal(new URL(s.url).protocol,'https:');
@@ -222,4 +223,34 @@ assert.match(doc.getElementById('view').innerHTML,/Bibliografía académica/);
 assert.match(run('catalogResults()'),/Septuagint/);
 assert.match(run('catalogResults()'),/Félix Torres Amat/);
 run('bibSearch="noexisteseguro"');assert.match(run('catalogResults()'),/No hay fuentes/);
-console.log('PASS: catálogo de 124 fuentes, 48 orientaciones, 336 bibliografías y referencias complementarias completas.');
+console.log('PASS: catálogo de 163 fuentes, 48 orientaciones, 336 bibliografías y referencias complementarias completas.');
+
+// Profundizaciones documentadas: datos, cobertura y acceso desde la sesión.
+const notes=context.window.RaicesAcademic.evidence;
+assert.equal(Object.keys(notes).length,56);
+assert.equal(new Set(Object.keys(notes).map(k=>k.split('-')[0])).size,48);
+assert.equal(sources.filter(s=>s.verification==='directa').length,152);
+assert.equal(sources.filter(s=>s.verification==='índice').length,11);
+for(const source of sources.filter(s=>s.verification==='índice')){
+ assert.ok(source.alternativeIds?.length,source.id);
+ assert.ok(source.alternativeIds.every(id=>bib.sources[id]?.verification==='directa'),source.id);
+ assert.match(run('catalogEntry(bibliography.sources['+source.id+'])'),/Lectura alternativa consultada/);
+}
+for(const [key,note] of Object.entries(notes)){
+ const [u,s]=key.split('-').map(Number);
+ assert.ok(context.window.RaicesAcademic.lessons[key],key);
+ assert.ok(note.body.length>300&&note.task.length>50&&note.sources.length>=1&&note.passages.length>0,key);
+ for(const [id,locator] of note.sources){
+  assert.ok(locator&&bib.sources[id]?.verification==='directa',key+': '+id);
+  assert.ok(run('bibliographyForUnit('+u+').has('+id+')'),key+': fuente ausente de biblioteca');
+ }
+ run('study('+u+','+s+')');
+ const view=doc.getElementById('view').innerHTML;
+ assert.ok(view.includes(run('escape(window.RaicesAcademic.evidence["'+key+'"].title)')),key);
+ assert.match(view,/Profundización documentada/,key);
+ assert.match(view,/Lecturas bíblicas para comprobar el argumento/,key);
+ assert.match(view,/Ejercicio de contraste/,key);
+ for(const ref of note.passages)assert.ok(view.includes(run('escape('+JSON.stringify(ref)+')')),key+': '+ref);
+}
+assert.ok(run('bibliographyForUnit(6).has(183)')||run('course.some(u=>bibliographyForUnit(u.id).has(183))'));
+console.log('PASS: 56 profundizaciones en 48 unidades, fuentes consultadas, bibliografía automática y alternativas verificadas.');
