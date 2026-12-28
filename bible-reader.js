@@ -292,14 +292,32 @@ function resolve(p,corpus){
  });
 }
 function verseText(verses){return verses.map(([n,t])=>'<p class="bible-verse"><sup>'+n+'</sup> '+html(t)+'</p>').join('');}
+// Traducción de estudio propia, cotejada con el texto griego de dominio público
+// de Westcott y Hort (1881), no una edición bíblica aprobada ni una cita moderna.
+const lukeNazarethStudy=[
+  [16,'Jesús llegó a Nazaret, donde había crecido. Como solía hacerlo, entró en la sinagoga un sábado y se puso de pie para leer.'],
+  [17,'Le dieron el rollo del profeta Isaías. Al abrirlo, encontró el pasaje que decía:'],
+  [18,'«El Espíritu del Señor está sobre mí, porque me ha ungido para llevar una buena noticia a los pobres. Me ha enviado a anunciar la libertad a los cautivos, la recuperación de la vista a los ciegos y a poner en libertad a los oprimidos,'],
+  [19,'a proclamar un año de favor del Señor».'],
+  [20,'Enrolló el rollo, se lo devolvió al ayudante y se sentó. En la sinagoga, todos tenían la mirada fija en él.'],
+  [21,'Entonces comenzó a decirles: «Hoy se ha cumplido esta Escritura mientras ustedes la escuchaban».']
+];
+const lukeNazarethNote='<p>La Biblia de Torres Amat, basada en una antigua edición latina, incluye en estos versículos dos expresiones adicionales: una sobre sanar a quienes tienen el corazón contrito y otra sobre el día de la retribución. No aparecen en el texto griego de Westcott y Hort utilizado para esta lectura. Es una diferencia entre las versiones transmitidas a lo largo de los siglos; no es necesario estudiarla para comprender la misión que Jesús anuncia aquí.</p><p><a href="https://www.vatican.va/archive/ESL0506/_PVM.HTM" target="_blank" rel="noopener noreferrer">Consultar El Libro del Pueblo de Dios</a>.</p>';
+function isNazarethStudy(p,r){return p.book==='LUK'&&p.ch===4&&r.selected.length===6&&r.selected.every(([n],i)=>n===16+i);}
+function nazarethStudyHTML(r){
+ return '<div class="bible-passage"><h4>Lectura en español actual</h4><p class="muted">Traducción de estudio propia a partir del texto griego de Westcott y Hort (1881). No es una edición bíblica oficial.</p>'+verseText(lukeNazarethStudy)+
+ '<details class="bible-context"><summary>Comparar con la Biblia histórica de Torres Amat (1883–1884)</summary>'+verseText(r.selected)+lukeNazarethNote+'<p><a href="https://ntarchive.org/bible/wh/luke/4/" target="_blank" rel="noopener noreferrer">Consultar el texto griego de referencia</a>.</p></details>'+
+ '<details class="bible-context"><summary>Leer capítulo completo (Torres Amat)</summary>'+verseText(r.verses)+'</details></div>';
+}
 function passageHTML(ref,corpus){
  const {passages,other}=parse(ref);let body='';
  for(const p of passages)for(const r of resolve(p,corpus)){
    const title=names[p.book]+' '+r.ch;
    if(r.missing){body+='<p class="edition-note">No se encuentra '+html(title)+' en el canon de la edición. Consultá las referencias complementarias de la clase.</p>';continue;}
+   if(isNazarethStudy(p,r)){body+=nazarethStudyHTML(r);continue;}
    body+='<div class="bible-passage"><h4>'+html(title)+(p.book==='PSA'?' (Vulgata; Sal '+p.ch+' en la referencia moderna)':p.book==='JOL'&&r.ch!==p.ch?' (Vulgata; Jl '+p.ch+' en la referencia moderna)':'')+'</h4>'+
      (r.checked?'<p class="edition-note">Concordancia cotejada con una edición moderna: versículos '+html(r.selected.map(v=>v[0]).join(", "))+' de Torres Amat. '+html(r.checked.note||"")+' <a href="'+html(r.checked.url)+'" target="_blank" rel="noopener noreferrer">Comparar referencia moderna</a>.</p>':r.context&&p.ranges?'<p class="edition-note">Capítulo íntegro para contrastar la numeración; localizá el pasaje mediante el contexto.</p>':'')+
-     (p.book==="LUK"&&p.ch===4&&r.selected.some(v=>v[0]===19)?'<p class="edition-note"><strong>Variante de tradición textual:</strong> Torres Amat, siguiendo la Vulgata histórica, incluye al final del v. 19 una mención a la retribución. El texto griego crítico y las traducciones modernas de referencia no la incluyen en Lucas 4,19. <a href="https://www.vatican.va/archive/ESL0506/_PVM.HTM" target="_blank" rel="noopener noreferrer">Comparar una traducción moderna</a>.</p>':'')+
+     (p.book==="LUK"&&p.ch===4&&r.selected.some(v=>v[0]===19)?'<details class="bible-context"><summary>Comparar las ediciones de este pasaje</summary>'+lukeNazarethNote+'</details>':'')+
      (p.book==="MRK"&&p.ch===16&&r.selected.some(v=>v[0]>=9)?'<p class="edition-note"><strong>Final largo de Marcos:</strong> los testimonios manuscritos no presentan una única conclusión; Mc 16,9–20 pertenece al canon católico, aunque su historia textual es distinta. <a href="https://bible.usccb.org/bible/mark/16" target="_blank" rel="noopener noreferrer">Consultar la nota textual</a>.</p>':'')+
      verseText(r.selected)+
      (r.selected.length!==r.verses.length?'<details class="bible-context"><summary>Leer capítulo completo</summary>'+verseText(r.verses)+'</details>':'')+'</div>';

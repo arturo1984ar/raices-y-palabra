@@ -70,7 +70,16 @@ test('concordancias verificadas de versificación y variantes textuales',()=>{
   const rows=reader.resolve(reader.parse('1 Re 5').passages[0],corpus);
   assert.equal(rows.length,2);
   assert.deepEqual(Array.from(rows.map(r=>[r.ch,r.selected[0][0],r.selected.at(-1)[0]]),r=>Array.from(r)),[[4,21,34],[5,1,18]]);
-  assert.match(reader.passageHTML('Lc 4,16–21',corpus),/Variante de tradición textual/);
+  const nazareth=reader.passageHTML('Lc 4,16–21',corpus);
+  assert.match(nazareth,/Lectura en español actual/);
+  assert.match(nazareth,/Traducción de estudio propia/);
+  assert.match(nazareth,/No es una edición bíblica oficial/);
+  assert.doesNotMatch(nazareth,/Variante de tradición textual/);
+  assert.ok(nazareth.indexOf('Jesús llegó a Nazaret')<nazareth.indexOf('<details'));
+  assert.ok(nazareth.indexOf('Habiendo ido á Nazareth')>nazareth.indexOf('<details'));
+  assert.ok(nazareth.indexOf('el dia de la retribucion')>nazareth.indexOf('<details'));
+  assert.equal((nazareth.split('<details')[0].match(/class="bible-verse"/g)||[]).length,6);
+  assert.match(reader.passageHTML('Lc 4,19',corpus),/<details[^>]*><summary>Comparar las ediciones de este pasaje/);
   assert.match(reader.passageHTML('Mc 16,9–11',corpus),/Final largo de Marcos/);
   for(const [key,l] of Object.entries(course.lessons))for(const [ref] of l.readings)for(const p of reader.parse(ref).passages)for(const row of reader.resolve(p,corpus)){
     if(p.ranges&&!row.checked&&p.book!=='PSA'&&p.book!=='JOL'){
