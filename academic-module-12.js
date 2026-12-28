@@ -2824,8 +2824,8 @@ Object.assign(window.RaicesAcademic.referenceSources ||= {}, {
       "https://www.metmuseum.org/perspectives/cyrus-and-the-judean-diaspora"
     ],
     [
-      "Israel Museum, Digital Dead Sea Scrolls (manuscritos)",
-      "https://dss.collections.imj.org.il/"
+      "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library (manuscritos)",
+      "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US"
     ]
   ],
   "21": [
@@ -2840,20 +2840,20 @@ Object.assign(window.RaicesAcademic.referenceSources ||= {}, {
   ],
   "24": [
     [
-      "Israel Museum, Digital Dead Sea Scrolls (manuscritos)",
-      "https://dss.collections.imj.org.il/"
+      "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library (manuscritos)",
+      "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US"
     ]
   ],
   "25": [
     [
-      "Israel Museum, Digital Dead Sea Scrolls (manuscritos)",
-      "https://dss.collections.imj.org.il/"
+      "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library (manuscritos)",
+      "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US"
     ]
   ],
   "26": [
     [
-      "Israel Museum, Digital Dead Sea Scrolls (manuscritos)",
-      "https://dss.collections.imj.org.il/"
+      "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library (manuscritos)",
+      "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US"
     ],
     [
       "Concilio Vaticano II, Nostra aetate, n. 4",
@@ -2862,14 +2862,14 @@ Object.assign(window.RaicesAcademic.referenceSources ||= {}, {
   ],
   "27": [
     [
-      "Israel Museum, Digital Dead Sea Scrolls (manuscritos)",
-      "https://dss.collections.imj.org.il/"
+      "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library (manuscritos)",
+      "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US"
     ]
   ],
   "28": [
     [
-      "Israel Museum, Digital Dead Sea Scrolls (manuscritos)",
-      "https://dss.collections.imj.org.il/"
+      "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library (manuscritos)",
+      "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US"
     ],
     [
       "Concilio Vaticano II, Nostra aetate, n. 4",

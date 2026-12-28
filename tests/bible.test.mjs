@@ -28,7 +28,7 @@ test('lecturas de 336 clases tienen capítulos accesibles y referencias compleme
     }
     const parsed=all.flatMap(r=>r.passages);
     assert.ok(parsed.length,key+' no tiene referencia bíblica');
-    for(const p of parsed)for(const r of reader.resolve(p,corpus))assert.ok(!r.missing,key+': '+p.book+' '+p.ch);
+    for(const p of parsed)for(const r of reader.resolve(p,corpus))assert.ok(!r.missing&&!r.context&&r.selected.length,key+': '+p.book+' '+p.ch);
   }
   const html=awaitSourcePlaceholder();
   assert.ok(html.includes('data-bible-ref="Lucas 4,16–21"'));
@@ -117,13 +117,13 @@ test('lecturas de profundización, cobertura y fuentes de concordancia',()=>{
    const p=reader.parse(ref);assert.equal(p.other.length,0,key+': '+ref);
    assert.ok(p.passages.length,key+': '+ref);
    for(const passage of p.passages)for(const row of reader.resolve(passage,corpus)){
-    blocks++;assert.ok(!row.missing&&row.selected.length,key+': '+ref);
+    blocks++;assert.ok(!row.missing&&!row.context&&row.selected.length,key+': '+ref);
     if(row.checked)assert.ok(sources.some(s=>s.url===row.checked.url&&s.verification==='directa'),ref);
     if(passage.ranges&&!row.checked&&!['PSA','JOL'].includes(passage.book))assert.ok(passage.ranges.every(([a,z])=>row.verses.some(v=>v[0]===a)&&(!Number.isFinite(z)||row.verses.some(v=>v[0]===z))),key+': '+ref);
    }
   }
  }
- assert.equal(groups,128);assert.equal(blocks,129);
+ assert.equal(groups,180);assert.equal(blocks,181);
 });
 
 test('concordancias adicionales de capítulos, numeración y tradiciones',()=>{
@@ -147,4 +147,32 @@ test('concordancias adicionales de capítulos, numeración y tradiciones',()=>{
  assert.match(reader.passageHTML('Ez 1,26–28',corpus),/comienzo de Ez 2,1/);
  const [uncertain]=reader.resolve(reader.parse('Is 9,7').passages[0],corpus);
  assert.ok(uncertain.context&&!uncertain.checked);
+});
+
+test('cierre del cotejo de las lecturas asignadas',()=>{
+ const cases=[
+  ['Jl 3,1–5',[[2,28,32]]],['Miq 5,1–4',[[5,2,5]]],
+  ['Ecl 7,14',[[7,15,15]]],['Ecl 7,23–25',[[7,24,26]]],
+  ['Eclo 24,1–12',[[24,1,16]]],['Eclo 24,23–29',[[24,32,39]]],
+  ['Is 52,13–53,12',[[52,13,15],[53,1,12]]],['Ex 19',[[19,1,25]]]
+ ];
+ const sources=Object.values(ctx.window.RaicesBibliography.sources);
+ for(const [ref,expected] of cases){
+  const rows=reader.parse(ref).passages.flatMap(p=>reader.resolve(p,corpus));
+  assert.deepEqual(Array.from(rows,r=>[r.ch,r.selected[0][0],r.selected.at(-1)[0]]),expected,ref);
+  for(const r of rows){
+   assert.ok(r.checked&&!r.context,ref);
+   assert.ok(sources.some(s=>s.url===r.checked.url&&s.verification==='directa'),ref);
+  }
+ }
+ let groups=0,blocks=0,checked=0;
+ for(const l of Object.values(course.lessons))for(const [ref] of l.readings){
+  groups++;
+  for(const p of reader.parse(ref).passages)for(const row of reader.resolve(p,corpus)){
+   blocks++;
+   assert.ok(!row.missing&&!row.context&&row.selected.length,ref);
+   if(row.checked){checked++;assert.ok(sources.some(s=>s.url===row.checked.url&&s.verification==='directa'),ref);}
+  }
+ }
+ assert.equal(groups,653);assert.equal(blocks,1589);assert.equal(checked,556);
 });

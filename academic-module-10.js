@@ -2178,8 +2178,8 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "My Jewish Learning, Shavuot 101: historia y tradiciones de la fiesta",
-        "https://www.myjewishlearning.com/article/shavuot-101/"
+        "Boruch Altein, The Shtei Halechem (Two Breads): ofrendas y tradiciones de Shavuot",
+        "https://www.chabad.org/library/article_cdo/aid/2599670/jewish/The-Shtei-Halechem-Two-Breads.htm"
       ],
       [
         "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",

@@ -13,12 +13,12 @@ window.RaicesBibliography = {
     },
     "4": {
       "id": 4,
-      "title": "The Israel Museum, Digital Dead Sea Scrolls",
+      "title": "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library",
       "category": "Historia y patrimonio",
       "language": "Inglés",
-      "note": "Proyecto de digitalización de manuscritos, incluido el Gran Rollo de Isaías y la Regla de la Comunidad.",
-      "url": "https://dss.collections.imj.org.il/",
-      "verification": "índice",
+      "note": "Página institucional consultada sobre la digitalización de manuscritos, sus imágenes y metadatos. Para el Gran Rollo de Isaías y la Regla de la Comunidad, usá además las fichas específicas indicadas. Sustituye el portal del Israel Museum que no pudo abrirse.",
+      "url": "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US",
+      "verification": "directa",
       "alternativeIds": [
         41,
         42
@@ -440,12 +440,12 @@ window.RaicesBibliography = {
     },
     "54": {
       "id": 54,
-      "title": "My Jewish Learning, Shavuot 101",
+      "title": "Boruch Altein, The Shtei Halechem (Two Breads), Chabad.org",
       "category": "Tradición judía",
       "language": "Inglés",
-      "note": "Presentación de la fiesta de las semanas, su dimensión agrícola y su asociación posterior con la entrega de la Torá.",
-      "url": "https://www.myjewishlearning.com/article/shavuot-101/",
-      "verification": "índice",
+      "note": "Introducción a las ofrendas agrícolas de Shavuot y a la recepción tradicional de la fiesta como entrega de la Torá. Complementar con la ficha de prácticas actuales; sustituye la ficha de My Jewish Learning que no pudo abrirse.",
+      "url": "https://www.chabad.org/library/article_cdo/aid/2599670/jewish/The-Shtei-Halechem-Two-Breads.htm",
+      "verification": "directa",
       "alternativeIds": [
         149
       ]
@@ -686,24 +686,24 @@ window.RaicesBibliography = {
     },
     "84": {
       "id": 84,
-      "title": "My Jewish Learning, Bible 101",
+      "title": "Jewish Encyclopedia, Bible Canon, § 3 (1901–1906)",
       "category": "Tradición judía",
       "language": "Inglés",
-      "note": "Presentación introductoria de las divisiones del Tanaj y sus 24 libros.",
-      "url": "https://www.myjewishlearning.com/article/bible-101/",
-      "verification": "índice",
+      "note": "Consultar específicamente § 3: contenidos, divisiones y cómputo tradicional de 24 libros. Es una enciclopedia histórica; no se toma su reconstrucción de la formación del canon como estado actual de la investigación. Sustituye Bible 101.",
+      "url": "https://www.jewishencyclopedia.com/articles/3259-bible-canon",
+      "verification": "directa",
       "alternativeIds": [
         102
       ]
     },
     "85": {
       "id": 85,
-      "title": "A. J. Berkovitz, Creating the Jewish Canon, My Jewish Learning",
-      "category": "Tradición judía",
+      "title": "Timothy H. Lim, How was the Canon Formed? (The Expository Times, 2022)",
+      "category": "Investigación académica",
       "language": "Inglés",
-      "note": "Introducción histórica a la selección de libros en el judaísmo.",
-      "url": "https://www.myjewishlearning.com/article/creating-the-jewish-canon/",
-      "verification": "índice",
+      "note": "Artículo de acceso abierto consultado directamente. Expone las convenciones de cómputo del canon judío y cristiano y debates sobre su formación. Sustituye la ficha de A. J. Berkovitz que no pudo abrirse.",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/00145246221088365",
+      "verification": "directa",
       "alternativeIds": [
         103
       ]
@@ -848,9 +848,9 @@ window.RaicesBibliography = {
       "title": "USCCB, Introducción a Jueces",
       "category": "Introducción bíblica",
       "language": "Inglés",
-      "note": "Ciclos de liberación, conflictos y evaluación de la conducta de Israel.",
-      "url": "https://bible.usccb.org/bible/judges/0",
-      "verification": "índice",
+      "note": "Introducción completa consultada; ciclos de opresión y liberación, sentido de los jueces como dirigentes y evaluación teológica del período.",
+      "url": "https://bible.usccb.org/bible/judges/0?bk=Judges&ch=",
+      "verification": "directa",
       "alternativeIds": [
         24,
         137
@@ -888,9 +888,9 @@ window.RaicesBibliography = {
       "title": "USCCB, Introducción a Job",
       "category": "Introducción bíblica",
       "language": "Inglés",
-      "note": "Estructura del relato y los diálogos sobre el sufrimiento.",
-      "url": "https://bible.usccb.org/bible/job/0",
-      "verification": "índice",
+      "note": "Introducción completa consultada; prosa y diálogos, estructura literaria, sufrimiento del inocente e interpretaciones de los discursos divinos.",
+      "url": "https://bible.usccb.org/bible/job/0?bk=Job&ch=",
+      "verification": "directa",
       "alternativeIds": [
         197,
         198,
@@ -2094,6 +2094,690 @@ window.RaicesBibliography = {
       "note": "Introducción directamente consultada: Ben Sirá, contexto de Jerusalén y transmisión de su enseñanza.",
       "url": "https://bible.usccb.org/bible/sirach/0?bk=Sirach&ch=",
       "verification": "directa"
+    },
+    "267": {
+      "id": 267,
+      "title": "Deuteronomio 31 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-31.index.html",
+      "verification": "directa"
+    },
+    "268": {
+      "id": 268,
+      "title": "Salmos 119 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-119.index.html",
+      "verification": "directa"
+    },
+    "269": {
+      "id": 269,
+      "title": "Salmos 19 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-19.index.html",
+      "verification": "directa"
+    },
+    "270": {
+      "id": 270,
+      "title": "Éxodo 7 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-7.index.html",
+      "verification": "directa"
+    },
+    "271": {
+      "id": 271,
+      "title": "Éxodo 10 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-10.index.html",
+      "verification": "directa"
+    },
+    "272": {
+      "id": 272,
+      "title": "Éxodo 23 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-23.index.html",
+      "verification": "directa"
+    },
+    "273": {
+      "id": 273,
+      "title": "Levítico 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/levitico/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "274": {
+      "id": 274,
+      "title": "Levítico 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/levitico/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "275": {
+      "id": 275,
+      "title": "Levítico 7 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/levitico/capitolo-7.index.html",
+      "verification": "directa"
+    },
+    "276": {
+      "id": 276,
+      "title": "Levítico 11 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/levitico/capitolo-11.index.html",
+      "verification": "directa"
+    },
+    "277": {
+      "id": 277,
+      "title": "Números 21 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/numeri/capitolo-21.index.html",
+      "verification": "directa"
+    },
+    "278": {
+      "id": 278,
+      "title": "1 Samuel 10 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/samuele-1/capitolo-10.index.html",
+      "verification": "directa"
+    },
+    "279": {
+      "id": 279,
+      "title": "1 Reyes 4 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-1/capitolo-4.index.html",
+      "verification": "directa"
+    },
+    "280": {
+      "id": 280,
+      "title": "2 Samuel 11 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/samuele-2/capitolo-11.index.html",
+      "verification": "directa"
+    },
+    "281": {
+      "id": 281,
+      "title": "1 Samuel 15 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/samuele-1/capitolo-15.index.html",
+      "verification": "directa"
+    },
+    "282": {
+      "id": 282,
+      "title": "1 Samuel 24 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/samuele-1/capitolo-24.index.html",
+      "verification": "directa"
+    },
+    "283": {
+      "id": 283,
+      "title": "Salmos 113 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-113.index.html",
+      "verification": "directa"
+    },
+    "284": {
+      "id": 284,
+      "title": "2 Reyes 22 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-22.index.html",
+      "verification": "directa"
+    },
+    "285": {
+      "id": 285,
+      "title": "2 Reyes 23 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-23.index.html",
+      "verification": "directa"
+    },
+    "286": {
+      "id": 286,
+      "title": "Isaías 36 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-36.index.html",
+      "verification": "directa"
+    },
+    "287": {
+      "id": 287,
+      "title": "Lamentaciones 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/lamentazioni/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "288": {
+      "id": 288,
+      "title": "Oseas 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/osea/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "289": {
+      "id": 289,
+      "title": "Miqueas 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/michea/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "290": {
+      "id": 290,
+      "title": "Miqueas 2 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/michea/capitolo-2.index.html",
+      "verification": "directa"
+    },
+    "291": {
+      "id": 291,
+      "title": "Oseas 4 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/osea/capitolo-4.index.html",
+      "verification": "directa"
+    },
+    "292": {
+      "id": 292,
+      "title": "Isaías 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "293": {
+      "id": 293,
+      "title": "Miqueas 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/michea/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "294": {
+      "id": 294,
+      "title": "Oseas 14 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/osea/capitolo-14.index.html",
+      "verification": "directa"
+    },
+    "295": {
+      "id": 295,
+      "title": "2 Reyes 16 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-16.index.html",
+      "verification": "directa"
+    },
+    "296": {
+      "id": 296,
+      "title": "Isaías 10 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-10.index.html",
+      "verification": "directa"
+    },
+    "297": {
+      "id": 297,
+      "title": "Isaías 35 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-35.index.html",
+      "verification": "directa"
+    },
+    "298": {
+      "id": 298,
+      "title": "Isaías 12 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-12.index.html",
+      "verification": "directa"
+    },
+    "299": {
+      "id": 299,
+      "title": "Jeremías 25 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/geremia/capitolo-25.index.html",
+      "verification": "directa"
+    },
+    "300": {
+      "id": 300,
+      "title": "Ezequiel 33 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/ezechiele/capitolo-33.index.html",
+      "verification": "directa"
+    },
+    "301": {
+      "id": 301,
+      "title": "Ezequiel 18 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/ezechiele/capitolo-18.index.html",
+      "verification": "directa"
+    },
+    "302": {
+      "id": 302,
+      "title": "Isaías 52 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-52.index.html",
+      "verification": "directa"
+    },
+    "303": {
+      "id": 303,
+      "title": "Isaías 41 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-41.index.html",
+      "verification": "directa"
+    },
+    "304": {
+      "id": 304,
+      "title": "Isaías 44 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-44.index.html",
+      "verification": "directa"
+    },
+    "305": {
+      "id": 305,
+      "title": "Isaías 45 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-45.index.html",
+      "verification": "directa"
+    },
+    "306": {
+      "id": 306,
+      "title": "Zacarías 9 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/zaccaria/capitolo-9.index.html",
+      "verification": "directa"
+    },
+    "307": {
+      "id": 307,
+      "title": "Salmos 137 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-137.index.html",
+      "verification": "directa"
+    },
+    "308": {
+      "id": 308,
+      "title": "Salmos 126 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-126.index.html",
+      "verification": "directa"
+    },
+    "309": {
+      "id": 309,
+      "title": "Salmos 42 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-42.index.html",
+      "verification": "directa"
+    },
+    "310": {
+      "id": 310,
+      "title": "Job 2 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/giobbe/capitolo-2.index.html",
+      "verification": "directa"
+    },
+    "311": {
+      "id": 311,
+      "title": "Proverbios 25 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-25.index.html",
+      "verification": "directa"
+    },
+    "312": {
+      "id": 312,
+      "title": "Proverbios 22 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-22.index.html",
+      "verification": "directa"
+    },
+    "313": {
+      "id": 313,
+      "title": "Eclesiastés 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/qoelet-ecclesiaste/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "314": {
+      "id": 314,
+      "title": "Eclesiástico 1 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/siracide/capitolo-1.index.html",
+      "verification": "directa"
+    },
+    "315": {
+      "id": 315,
+      "title": "Eclesiastés 7 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/qoelet-ecclesiaste/capitolo-7.index.html",
+      "verification": "directa"
+    },
+    "316": {
+      "id": 316,
+      "title": "Eclesiástico 15 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/siracide/capitolo-15.index.html",
+      "verification": "directa"
+    },
+    "317": {
+      "id": 317,
+      "title": "Proverbios 8 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-8.index.html",
+      "verification": "directa"
+    },
+    "318": {
+      "id": 318,
+      "title": "Eclesiastés 2 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/qoelet-ecclesiaste/capitolo-2.index.html",
+      "verification": "directa"
+    },
+    "319": {
+      "id": 319,
+      "title": "Eclesiástico 24 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/siracide/capitolo-24.index.html",
+      "verification": "directa"
+    },
+    "320": {
+      "id": 320,
+      "title": "Proverbios 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "321": {
+      "id": 321,
+      "title": "Proverbios 15 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-15.index.html",
+      "verification": "directa"
+    },
+    "322": {
+      "id": 322,
+      "title": "Proverbios 18 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-18.index.html",
+      "verification": "directa"
+    },
+    "323": {
+      "id": 323,
+      "title": "Proverbios 4 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/proverbi/capitolo-4.index.html",
+      "verification": "directa"
+    },
+    "324": {
+      "id": 324,
+      "title": "Daniel 9 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/daniele/capitolo-9.index.html",
+      "verification": "directa"
+    },
+    "325": {
+      "id": 325,
+      "title": "Tobías 12 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/tobi/capitolo-12.index.html",
+      "verification": "directa"
+    },
+    "326": {
+      "id": 326,
+      "title": "Ester 4 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/ester/capitolo-4.index.html",
+      "verification": "directa"
+    },
+    "327": {
+      "id": 327,
+      "title": "Baruc 4 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/baruc/capitolo-4.index.html",
+      "verification": "directa"
+    },
+    "328": {
+      "id": 328,
+      "title": "Deuteronomio 17 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/deuteronomio/capitolo-17.index.html",
+      "verification": "directa"
+    },
+    "329": {
+      "id": 329,
+      "title": "Miqueas 5 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/michea/capitolo-5.index.html",
+      "verification": "directa"
+    },
+    "330": {
+      "id": 330,
+      "title": "Salmos 146 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-146.index.html",
+      "verification": "directa"
+    },
+    "331": {
+      "id": 331,
+      "title": "Salmos 37 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-37.index.html",
+      "verification": "directa"
+    },
+    "332": {
+      "id": 332,
+      "title": "Levítico 13 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/levitico/capitolo-13.index.html",
+      "verification": "directa"
+    },
+    "333": {
+      "id": 333,
+      "title": "1 Reyes 17 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-1/capitolo-17.index.html",
+      "verification": "directa"
+    },
+    "334": {
+      "id": 334,
+      "title": "2 Reyes 4 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-storici/re-2/capitolo-4.index.html",
+      "verification": "directa"
+    },
+    "335": {
+      "id": 335,
+      "title": "Salmos 2 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-2.index.html",
+      "verification": "directa"
+    },
+    "336": {
+      "id": 336,
+      "title": "Salmos 31 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-31.index.html",
+      "verification": "directa"
+    },
+    "337": {
+      "id": 337,
+      "title": "Salmos 16 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-sapienziali/salmi/capitolo-16.index.html",
+      "verification": "directa"
+    },
+    "338": {
+      "id": 338,
+      "title": "Joel 3 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/gioele/capitolo-3.index.html",
+      "verification": "directa"
+    },
+    "339": {
+      "id": 339,
+      "title": "Éxodo 28 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-28.index.html",
+      "verification": "directa"
+    },
+    "340": {
+      "id": 340,
+      "title": "Isaías 65 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/libri-profetici/isaia/capitolo-65.index.html",
+      "verification": "directa"
+    },
+    "341": {
+      "id": 341,
+      "title": "Éxodo 19 · edición bíblica moderna (Santa Sede)",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Página consultada para cotejar los intervalos citados y las correspondencias de numeración con Torres Amat. Consultar el texto moderno para comparar variantes. No es reproducción en la aplicación.",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-19.index.html",
+      "verification": "directa"
+    },
+    "342": {
+      "id": 342,
+      "title": "Concilio Vaticano II, Dignitatis humanae (1965)",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Declaración sobre libertad religiosa; distinguir el deber de buscar la verdad de la inmunidad frente a la coacción (nn. 1–3, 10–11). Texto directamente consultado.",
+      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_sp.html",
+      "verification": "directa"
     }
   },
   "guides": {
@@ -3014,7 +3698,7 @@ window.RaicesBibliography = {
       ],
       [
         4,
-        "Proyecto del Israel Museum: localizá 1QIsaᵃ."
+        "Proyecto Leon Levy: conocé la digitalización y contrastá la ficha específica de 1QIsaᵃ."
       ]
     ],
     "28-1": [

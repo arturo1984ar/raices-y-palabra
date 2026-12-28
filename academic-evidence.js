@@ -42,6 +42,29 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Ubicá en Lc 4,16–21 una lectura pública, una cita escrita y una intervención oral; indicá cuál es la evidencia de cada una y qué no permite concluir sobre la lengua de Jesús."
   },
+  "1-5": {
+    "title": "Los cuatro sentidos de la Escritura y sus criterios de control",
+    "body": "El sentido literal se descubre examinando qué comunica el texto mediante su vocabulario, composición, género y contexto. No significa que las imágenes deban tomarse como descripciones materiales. La tradición católica reconoce además una lectura espiritual: alegórica o tipológica, cuando las realidades narradas se reciben dentro de la unidad del designio salvador; moral, cuando orientan el obrar; y anagógica, cuando iluminan la esperanza definitiva. No son cuatro interpretaciones competidoras ni permisos para inventar significados: los sentidos espirituales se apoyan en el literal. En Lucas 24, el Resucitado ofrece a los discípulos una relectura de las Escrituras de Israel. La lectura cristiana no cancela el significado que los textos poseen en su contexto israelita. Tampoco basta la asociación de dos palabras semejantes para demostrar una relación tipológica. Es necesario explicar el vínculo, atender al contexto y distinguir una confesión de fe de una demostración histórica.",
+    "sources": [
+      [
+        67,
+        "Catecismo, nn. 109–119"
+      ],
+      [
+        21,
+        "Dei Verbum, n. 12"
+      ],
+      [
+        1,
+        "El pueblo judío y sus Escrituras Sagradas, I–II"
+      ]
+    ],
+    "passages": [
+      "Lc 24,25–27",
+      "Lc 24,44–45"
+    ],
+    "task": "Redactá una observación literal del recurso a Moisés y los profetas en Lucas. Después formulá una aplicación tipológica y otra moral, justificando cada una; no las confundas con datos históricos del pasaje."
+  },
   "2-4": {
     "title": "Un canon no se identifica con un hallazgo manuscrito",
     "body": "En Qumrán se copiaban obras que después formarían parte de la Biblia hebrea, junto con escritos que no ingresaron en ella. La presencia material de un libro no demuestra por sí sola que todos los grupos lo considerasen canónico; tampoco su ausencia en los hallazgos demuestra que lo rechazaran. El catálogo católico del Catecismo 120 expresa la recepción eclesial, no un inventario de bibliotecas judías antiguas. El recuento judío de 24 y el protestante habitual de 39 comparten sustancialmente los mismos libros, agrupados de forma diferente; el canon católico agrega escritos y secciones. El estudio histórico requiere distinguir colección, autoridad atribuida a un libro y cierre del canon.",
@@ -64,6 +87,30 @@ window.RaicesAcademic.evidence = {
       "2 Mac 12,43–45"
     ],
     "task": "Compará los recuentos judío, protestante y católico usando como ejemplos Samuel, los Doce Profetas y Tobías. Explicá por qué una diferencia de número no siempre significa una diferencia de contenido."
+  },
+  "2-5": {
+    "title": "Inspiración, verdad y competencia del Magisterio",
+    "body": "La inspiración no convierte a los autores bíblicos en copistas pasivos de un dictado. La revelación se comunica en lenguaje humano, de modo que la investigación textual y la historia son instrumentos de lectura creyente. Dei Verbum distingue la finalidad salvadora de la verdad transmitida por los escritos de la reconstrucción científica de cada imagen del universo antiguo. Esto no autoriza descartar a voluntad pasajes difíciles: exige valorar intención, género y lugar dentro de la totalidad de la Escritura. La Tradición apostólica es la transmisión eclesial de la revelación, no una lista indiferenciada de costumbres históricas. El Magisterio tiene la tarea de interpretar auténticamente la Palabra y está a su servicio; no puede situarse por encima de ella. Por ello conviene distinguir un dogma, una enseñanza magisterial, una hipótesis exegética y una opción pastoral al estudiar una afirmación católica.",
+    "sources": [
+      [
+        21,
+        "Dei Verbum, nn. 7–12"
+      ],
+      [
+        67,
+        "Catecismo, nn. 101–114 y 132–133"
+      ],
+      [
+        24,
+        "La inspiración y la verdad de la Sagrada Escritura, introducción y conclusión"
+      ]
+    ],
+    "passages": [
+      "2 Tim 3,16–17",
+      "2 Pe 1,20–21",
+      "1 Tes 2,13"
+    ],
+    "task": "Clasificá estas afirmaciones: que Dios inspira las Escrituras, que un relato emplea un género literario y que una fecha de composición se propone como hipótesis. Explicá por qué requieren criterios de comprobación diferentes."
   },
   "3-2": {
     "title": "Cómo evaluar una afirmación histórica de una narración",
@@ -121,6 +168,49 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Leé Gn 1,26–31 y Gn 2,15; compará el motivo de la creación y la finalidad del trabajo con el argumento de la ficha del museo."
   },
+  "5-5": {
+    "title": "Creación, contingencia y el Hijo no creado",
+    "body": "La doctrina católica de la creación afirma que el universo depende radicalmente del amor libre de Dios, incluso cuando se estudia su desarrollo con explicaciones científicas. No es una teoría rival sobre un acontecimiento físico: responde a la pregunta por la existencia y el fundamento de las criaturas. Su dependencia no anula los procesos naturales ni la capacidad humana de actuar. Colosenses 1 presenta a Cristo en relación con todo lo creado y con la reconciliación. La primogenitura expresa su prioridad y señorío, no su inclusión entre las criaturas: el texto mismo señala que todo fue creado por medio de él. Esta lectura es coherente con la confesión del Hijo eterno en la fe trinitaria. La dignidad humana tampoco depende de utilidad, rendimiento o autonomía física; se funda en la vocación de cada persona a vivir en relación con Dios. Por ello interpretar la imagen divina como un privilegio de los fuertes contradice su alcance antropológico.",
+    "sources": [
+      [
+        6,
+        "Catecismo, nn. 290–301"
+      ],
+      [
+        7,
+        "Catecismo, nn. 355–357 y 369–372"
+      ],
+      [
+        46,
+        "Catecismo, nn. 464–469"
+      ]
+    ],
+    "passages": [
+      "Col 1,15–17",
+      "Col 1,18–20",
+      "Gn 1,31"
+    ],
+    "task": "Separá tres preguntas: qué afirma Colosenses sobre el Hijo, qué explica la doctrina de la creación y qué puede investigar la ciencia sobre el mundo. Mostrá por qué no son preguntas intercambiables."
+  },
+  "6-3": {
+    "title": "Pecado original: condición recibida y responsabilidad personal",
+    "body": "El relato de Génesis 3 utiliza figuras y situaciones narrativas para expresar una ruptura fundamental de confianza y comunión. La doctrina católica distingue el pecado original de los actos personales posteriores. El primero es una condición de privación de la santidad y justicia originales que afecta a la humanidad, no una falta moral personalmente elegida por cada recién nacido. La libertad humana no desaparece, aunque se encuentra herida e inclinada al desorden. Génesis 4 desarrolla una responsabilidad concreta: Caín recibe una advertencia y realiza una elección frente a su hermano. No se puede justificar su conducta diciendo que está predeterminada por su condición. La promesa de salvación, recibida cristológicamente por la Iglesia en Génesis 3,15, afirma que el mal no tiene la última palabra. Tampoco permite deducir qué culpa personal causa una enfermedad o desgracia; esas inferencias no son enseñanzas del texto.",
+    "sources": [
+      [
+        9,
+        "Catecismo, nn. 390, 404–409 y 410–411"
+      ],
+      [
+        6,
+        "Catecismo, nn. 309–314"
+      ]
+    ],
+    "passages": [
+      "Gn 3,8–13",
+      "Gn 4,6–9"
+    ],
+    "task": "Distinguí en los relatos una condición de ruptura, una elección libre y una acción de Dios. Redactá una explicación del pecado original que no atribuya culpa personal a un recién nacido."
+  },
   "6-5": {
     "title": "El lenguaje de Génesis y el contenido del pecado original",
     "body": "El Catecismo 390 reconoce el lenguaje figurado de Gn 3 a la vez que afirma un acontecimiento originario en la historia humana. La doctrina no depende de convertir la serpiente, el árbol o la conversación en una reconstrucción arqueológica. El pecado original es la privación de la santidad y justicia originales transmitida a los descendientes, no una acción personalmente cometida por cada recién nacido. Esto permite distinguir la afirmación dogmática de preguntas científicas acerca del origen biológico de la humanidad, que no resuelve una narración simbólica. Leé Romanos 5 desde la centralidad de Cristo: la afirmación acerca de Adán prepara la enseñanza sobre la gracia, no un juicio sobre el valor de las personas.",
@@ -135,6 +225,30 @@ window.RaicesAcademic.evidence = {
       "Rom 5,12–21"
     ],
     "task": "Explicá por qué «heredar una condición» no equivale a «haber cometido voluntariamente un acto». Fundamentá la distinción en los nn. 404–405."
+  },
+  "7-3": {
+    "title": "Alianza abrahámica: promesa, signo y lectura paulina",
+    "body": "La alianza de Génesis 15 expresa la iniciativa divina en forma narrativa y ritual, mientras Génesis 17 presenta un compromiso transmitido entre generaciones mediante la circuncisión. En su contexto, este signo pertenece a la identidad y la fidelidad de Israel; no es un artificio religioso sin valor. Pablo, en Romanos 4, relee el orden narrativo de los acontecimientos para argumentar que la justificación de Abrahán se vincula con su confianza anterior al signo. Su finalidad es explicar la pertenencia de creyentes de origen gentil a la promesa y no descalificar globalmente la observancia judía. La tradición católica reconoce la fe como respuesta a la iniciativa gratuita de Dios. Romanos 11 impide interpretar esa inclusión como rechazo definitivo de Israel. La misma palabra alianza adquiere matices en cada texto: no se debe confundir la escena ritual de Génesis con todos los desarrollos cristianos posteriores.",
+    "sources": [
+      [
+        12,
+        "Catecismo, nn. 145–147 y 153–155"
+      ],
+      [
+        1,
+        "El pueblo judío y sus Escrituras Sagradas, II: alianza"
+      ],
+      [
+        65,
+        "Nostra aetate, n. 4"
+      ]
+    ],
+    "passages": [
+      "Gn 15,7–18",
+      "Gn 17,1–6",
+      "Rom 4,9–12"
+    ],
+    "task": "Compará iniciativa, respuesta y signo en Génesis. Después explicá cuál es la cuestión de Romanos 4 y por qué su argumento no constituye una condena de la tradición judía."
   },
   "7-5": {
     "title": "La promesa y el olivo: una cuestión todavía abierta",
@@ -206,6 +320,30 @@ window.RaicesAcademic.evidence = {
       "Ex 20,1–17"
     ],
     "task": "Elegí Ex 21,28–36 y Ex 20,1–17. Diferenciá ley casuística y mandamiento; describí qué tipos de relaciones regulan."
+  },
+  "10-3": {
+    "title": "La ley antigua y la ley nueva: cumplimiento y distinción",
+    "body": "La instrucción de Israel organiza la vida de un pueblo en relación con su Dios. No todo precepto bíblico cumple idéntica función: hay normas de culto, reglas comunitarias y orientaciones morales. Una lectura católica distingue esa diversidad histórica del contenido ético recibido en Cristo. Jesús no propone una religión desligada de la Torá; su síntesis del doble mandamiento retoma Deuteronomio y Levítico. La ley nueva se entiende como la acción de la gracia del Espíritu que permite vivir la caridad, expresada también en la enseñanza de Jesús. No es una reducción de la responsabilidad moral ni un simple catálogo alternativo de prohibiciones. La diferencia entre continuidad y novedad debe explicarse con textos concretos. Una norma civil de una sociedad antigua no se traslada directamente a la legislación contemporánea, y una discusión cristiana sobre observancia no determina cómo el judaísmo actual comprende su propia tradición.",
+    "sources": [
+      [
+        19,
+        "Catecismo, nn. 1961–1974"
+      ],
+      [
+        21,
+        "Dei Verbum, nn. 14–16"
+      ],
+      [
+        65,
+        "Nostra aetate, n. 4"
+      ]
+    ],
+    "passages": [
+      "Dt 6,4–9",
+      "Mc 12,28–31",
+      "Dt 6,20–25"
+    ],
+    "task": "Identificá en los textos memoria, mandato y relación con el prójimo. Explicá cómo se pueden afirmar continuidad y novedad sin caricaturizar la Torá como mero legalismo."
   },
   "11-4": {
     "title": "Dos acciones diferentes en el Día de la Expiación",
@@ -318,6 +456,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Compará 1 Re 5 y 8,27–30: ¿qué condiciones materiales aparecen en el primero y qué límite teológico formula la oración en el segundo?"
   },
+  "15-5": {
+    "title": "El templo, el culto en espíritu y la materialidad sacramental",
+    "body": "El diálogo de Juan 4 nace de una disputa acerca del lugar legítimo del culto. Jesús anuncia una relación con el Padre vinculada a su propia revelación. La expresión en espíritu y verdad no elimina necesariamente todo espacio litúrgico, rito o gesto corporal. La fe católica reconoce una oración que no queda confinada a un santuario geográfico, pero mantiene el valor de los signos sacramentales y la asamblea. En Juan, el cuerpo de Jesús recibe un significado de templo; ello se comprende en relación con su muerte y resurrección, no como justificación de desprecio hacia el templo de Jerusalén. La oración de Salomón ya articula trascendencia divina y culto comunitario. Leídas juntas, estas escenas distinguen tres planos: historia de un lugar sagrado de Israel, cristología del Evangelio y recepción litúrgica de la Iglesia. Ninguno de ellos se deduce automáticamente de los otros.",
+    "sources": [
+      [
+        27,
+        "Catecismo, nn. 583–586"
+      ],
+      [
+        20,
+        "Catecismo, nn. 1324–1327 y 1373–1374"
+      ]
+    ],
+    "passages": [
+      "1 Re 8,41–43",
+      "Jn 4,19–26"
+    ],
+    "task": "Compará qué pregunta plantean los dos textos sobre el lugar de culto. Explicá por qué la oración cristiana no queda encerrada en un templo y, sin embargo, no elimina los signos corporales."
+  },
   "16-2": {
     "title": "Una campaña registrada por dos memorias contrapuestas",
     "body": "El prisma conservado por el Israel Museum documenta la campaña asiria de 701 a. C. contra Judá bajo Ezequías. Fue redactado posteriormente como representación del poder del soberano. La inscripción celebra sometimiento, tributo y conquistas, pero no afirma haber tomado Jerusalén; 2 Re 18–19 presenta la amenaza a la ciudad y su preservación desde la confianza en Dios. La convergencia sobre el escenario histórico es significativa, mientras las diferencias obligan a considerar los objetivos de cada fuente. Tampoco se debe confundir la campaña asiria con la destrucción del templo por Babilonia más de un siglo después. Este caso muestra cómo se construye una conclusión histórica sin exigir identidad narrativa.",
@@ -336,6 +493,29 @@ window.RaicesAcademic.evidence = {
       "2 Re 19,32–36"
     ],
     "task": "Redactá una tabla personal con el acontecimiento común y una afirmación propia de cada fuente. Diferenciá conclusión documental e interpretación de fe."
+  },
+  "16-5": {
+    "title": "La interpretación de una catástrofe no es una fórmula de castigo",
+    "body": "La destrucción de Jerusalén es un acontecimiento histórico que los escritos bíblicos elaboran desde distintas perspectivas. Los libros de Reyes vinculan la crisis con la infidelidad a la alianza. Lamentaciones, en cambio, deja espacio al dolor comunitario, la súplica y la tensión entre experiencia e interpretación. El lector no debe convertir una evaluación teológica de una crisis concreta en una regla universal según la cual todo sufrimiento sería castigo de una culpa individual. La doctrina católica distingue el mal físico del moral y la acción salvadora de Dios de la decisión libre de las criaturas. Reconoce que no conoce todos los caminos de la providencia. Ante las personas que padecen una pérdida, atribuirles sin fundamento responsabilidad espiritual puede ser una forma de injusticia. La memoria de la catástrofe invita a interrogar la responsabilidad colectiva sin silenciar a quienes sufren ni anular la esperanza.",
+    "sources": [
+      [
+        6,
+        "Catecismo, nn. 309–314"
+      ],
+      [
+        262,
+        "Pioske, Jerusalem: destrucción y reconstrucción"
+      ],
+      [
+        21,
+        "Dei Verbum, n. 12"
+      ]
+    ],
+    "passages": [
+      "Lam 3,17–26",
+      "Lam 1,1–5"
+    ],
+    "task": "Distinguí en Lamentaciones expresiones de dolor, juicio y esperanza. Elaborá una respuesta cuidadosa a quien pretende explicar automáticamente toda pérdida como castigo personal."
   },
   "17-3": {
     "title": "Amós: justicia que alcanza al propio pueblo",
@@ -374,6 +554,29 @@ window.RaicesAcademic.evidence = {
       "Mt 1,18–25"
     ],
     "task": "Identificá en Is 7,14–17 y Mt 1,18–25 qué situación, sujeto receptor y horizonte temporal presenta cada texto. Explicá por qué no son el mismo relato."
+  },
+  "19-3": {
+    "title": "Nueva alianza: continuidad de la promesa y don del Espíritu",
+    "body": "Jeremías anuncia una alianza nueva a Israel y Judá después de experiencias de ruptura; la instrucción divina escrita en el interior y el perdón expresan la restauración de una relación. Ezequiel emplea otras imágenes para vincular purificación y renovación de la capacidad de responder a Dios. La lectura cristiana de ambas promesas se articula a partir de Cristo y del don del Espíritu. No implica afirmar que Israel careciera antes de relación interior con Dios; Deuteronomio ya pide amar con todo el corazón. Tampoco equiparar la novedad cristiana a una revocación de las promesas divinas al pueblo judío. La Iglesia confiesa la unidad del designio de Dios y la mediación de Cristo, mientras reconoce el carácter irrevocable de su llamada a Israel. El estudio distingue lo que cada profeta dice a sus destinatarios y el desarrollo teológico que las comunidades cristianas realizan posteriormente.",
+    "sources": [
+      [
+        19,
+        "Catecismo, nn. 1965–1972"
+      ],
+      [
+        52,
+        "Catecismo, nn. 715–716"
+      ],
+      [
+        142,
+        "Los dones y la llamada de Dios son irrevocables, nn. 17–23"
+      ]
+    ],
+    "passages": [
+      "Jr 31,31–34",
+      "Ez 36,24–28"
+    ],
+    "task": "Identificá destinatarios, imágenes y promesa en cada profeta. Formulá luego la recepción cristiana, dejando claro qué pertenece al horizonte de Israel y qué a la teología posterior."
   },
   "19-4": {
     "title": "Nueva alianza: ¿qué permanece y qué cambia?",
@@ -432,6 +635,29 @@ window.RaicesAcademic.evidence = {
       "Esd 6,14–15"
     ],
     "task": "Compará el documento del museo con Esd 1,1–4 y Esd 6,14–15. Indicá qué dato comparten como marco histórico y qué afirmación pertenece al relato bíblico."
+  },
+  "22-5": {
+    "title": "Providencia, lamentación y cuidado: el problema del mal",
+    "body": "Job no ofrece una explicación de la desgracia como mecanismo previsible. El narrador muestra que sus amigos, convencidos de defender la justicia divina, no son capaces de hacer justicia a su experiencia. Sus primeros gestos de compañía silenciosa contrastan con las acusaciones que aparecen después. La tradición católica afirma la providencia sin hacer de Dios el causante del mal moral. Permitir un acto malo no equivale a quererlo como mal; confiar en que Dios puede sacar bien de sus consecuencias tampoco obliga a identificar cuál sería ese bien en cada caso. En un mundo creado y todavía en camino existe sufrimiento que no puede imputarse a una falta personal. La oración de lamentación admite preguntas y dolor; acompañar a quien sufre requiere escucha y responsabilidad concreta. La fe no exige renunciar a los cuidados humanos y médicos ni promete que la intensidad de una oración garantice una recuperación física.",
+    "sources": [
+      [
+        114,
+        "Introducción de Job: prosa, diálogos y cuestión del sufrimiento inocente"
+      ],
+      [
+        6,
+        "Catecismo, nn. 309–314"
+      ],
+      [
+        48,
+        "Catecismo, nn. 1500–1505 y 1508"
+      ]
+    ],
+    "passages": [
+      "Job 2,11–13",
+      "Job 42,7–9"
+    ],
+    "task": "Contrastá la actitud de los amigos al llegar con la valoración final del relato. Identificá dos frases de acompañamiento respetuosas y dos afirmaciones que sería injustificado dirigir a una persona que sufre."
   },
   "22-6": {
     "title": "El libro de Job cuestiona una teología de premio y castigo",
@@ -523,6 +749,30 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Compará Dn 11,28–35 y 1 Mac 1,41–50. Diferenciá un acontecimiento mencionado por ambos y una forma literaria particular de cada fuente."
   },
+  "24-4": {
+    "title": "Daniel y la esperanza de la resurrección: imágenes y afirmaciones",
+    "body": "Daniel 7 presenta la violencia imperial mediante imágenes animales y una figura semejante a un ser humano que recibe dominio. El capítulo vincula esa figura con el pueblo de los santos; su sentido no se agota en una única identificación individual. El Evangelio de Marcos relee ese horizonte en relación con Jesús, su vindicación y su autoridad. Daniel 12 y 2 Macabeos expresan, con lenguajes diferentes, la esperanza de que la fidelidad a Dios no termine en la muerte. La confesión cristiana distingue esa esperanza de una mera supervivencia inmaterial: espera la resurrección de la persona. La resurrección de Cristo es el centro de esa esperanza, no un ejemplo más de una técnica para recuperar la vida. El paso de las visiones de Daniel a la formulación cristiana debe argumentarse históricamente y teológicamente, evitando convertir cada imagen del género apocalíptico en predicción literal.",
+    "sources": [
+      [
+        38,
+        "Catecismo, nn. 988–1004"
+      ],
+      [
+        49,
+        "Catecismo, nn. 645–658"
+      ],
+      [
+        21,
+        "Dei Verbum, nn. 12 y 16"
+      ]
+    ],
+    "passages": [
+      "Dn 7,13–14",
+      "Mc 14,61–62",
+      "1 Cor 15,20–23"
+    ],
+    "task": "Distinguí la visión de Daniel, la identificación cristológica de Marcos y la afirmación paulina. Explicá cómo se relacionan sin sustituir el contexto literario e histórico de cada pasaje."
+  },
   "24-5": {
     "title": "Purgatorio: texto bíblico y formulación doctrinal",
     "body": "2 Mac 12,43–45 narra una iniciativa de oración y ofrenda por los muertos, vinculada a la esperanza de su resurrección. No describe un espacio, un lapso medible ni todos los aspectos de la doctrina católica del purgatorio. Esta doctrina, según el Catecismo 1030–1032, se refiere a la purificación final de quienes mueren en la gracia de Dios, cuya salvación está asegurada. Es distinta del destino de condenación. La Iglesia vincula la oración por los difuntos con su comunión en Cristo, no con una compra de salvación. La relación entre el texto y la doctrina requiere distinguir el testimonio judío antiguo y su recepción católica posterior.",
@@ -578,6 +828,25 @@ window.RaicesAcademic.evidence = {
       "Jn 10,22–30"
     ],
     "task": "Leé 1 Mac 4,36–59 y Jn 10,22–30. Identificá el acontecimiento conmemorado, el marco temporal y el propósito teológico de la escena evangélica."
+  },
+  "25-5": {
+    "title": "Libertad religiosa: fidelidad propia y dignidad ajena",
+    "body": "El testimonio de Eleazar en 2 Macabeos se sitúa en una crisis de coerción que afecta a la fidelidad religiosa de una comunidad concreta. Su negativa a fingir permite pensar la unidad de conciencia, palabra y acción. No impone, sin embargo, una regla para forzar a otros a compartir su convicción. El Concilio Vaticano II fundamenta la libertad religiosa en la dignidad de toda persona y distingue el deber moral de buscar la verdad de la inmunidad frente a la coacción externa. Esa inmunidad alcanza la dimensión pública y comunitaria dentro de límites justos. La fe cristiana se propone mediante el testimonio, la enseñanza y el diálogo, no por imposición. El mandato de amar al enemigo tampoco equivale a negar la injusticia ni a aceptar pasivamente la persecución: orienta la respuesta de manera que no desconozca la humanidad de los demás.",
+    "sources": [
+      [
+        342,
+        "Dignitatis humanae, nn. 2–3 y 10–11"
+      ],
+      [
+        65,
+        "Nostra aetate, nn. 4–5"
+      ]
+    ],
+    "passages": [
+      "2 Mac 6,18–31",
+      "Mt 5,44–48"
+    ],
+    "task": "Compará la fidelidad de Eleazar con el mandato de Jesús. Distingí la defensa de la libertad de conciencia, el testimonio personal y la imposición de creencias por coerción."
   },
   "25-6": {
     "title": "Historia y celebración: dos maneras de narrar la rededicación",
@@ -662,6 +931,26 @@ window.RaicesAcademic.evidence = {
       "Ex 24,3–4"
     ],
     "task": "Diferenciá la datación aproximada de una colección, la posible antigüedad de una tradición y la fecha del pasaje bíblico que se interpreta."
+  },
+  "28-5": {
+    "title": "Una lectura cristiana responsable de Romanos 11",
+    "body": "Pablo aborda el misterio de Israel y la incorporación de los gentiles mediante la imagen de un olivo. La rama incorporada no puede jactarse frente a las ramas que la preceden, porque depende de la raíz que la sostiene. La reflexión católica posterior debe respetar esta advertencia. Nostra aetate excluye la culpabilización indistinta del pueblo judío por la pasión de Jesús y rechaza el antisemitismo. El documento de diálogo de 2015 desarrolla las implicancias de la fidelidad divina, aunque no tiene el mismo rango que una declaración conciliar. Distinguir el rango de ambos textos permite valorar la autoridad doctrinal y la exploración teológica sin confundirlas. La confesión cristiana de Cristo no autoriza reducir el judaísmo vivo a una reliquia previa a la Iglesia. El estudio recíproco exige preguntar cómo cada tradición comprende sus textos y reconocer las diferencias reales sin convertirlas en antagonismo.",
+    "sources": [
+      [
+        65,
+        "Nostra aetate, n. 4"
+      ],
+      [
+        142,
+        "Los dones y la llamada de Dios son irrevocables, introducción y nn. 17–32"
+      ]
+    ],
+    "passages": [
+      "Rom 11,17–18",
+      "Rom 11,28–29",
+      "Mt 23,23"
+    ],
+    "task": "Explicá la prohibición de jactancia mediante la imagen del olivo. Elaborá una regla de interpretación para que una controversia de Mateo no se convierta en una acusación contra el pueblo judío."
   },
   "28-6": {
     "title": "La cadena de maestros de Avot y su valor histórico",
@@ -844,6 +1133,26 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Identificá en Mt 18,15–35 las diferencias entre corregir, perdonar y exigir responsabilidad. Formulá una aplicación que no confunda misericordia con impunidad."
   },
+  "35-3": {
+    "title": "Los signos de curación y la responsabilidad de acompañar",
+    "body": "La curación de Bartimeo y el signo de Caná pertenecen al género narrativo y al programa teológico de sus evangelistas. En Marcos, la petición de la persona concreta y el seguimiento dan sentido al encuentro. En Juan, el signo remite a la manifestación de la gloria de Jesús. La tradición católica inscribe las curaciones en el anuncio del Reino y advierte que Jesús no sanó físicamente a todas las personas que encontró. Por eso no deben presentarse como garantía de curación corporal de quien tenga suficiente fe. La unción de los enfermos fortalece y ofrece gracia en la enfermedad; puede incluir una recuperación física cuando convenga, pero no sustituye los cuidados ni es mecanismo automático. La compasión se hace efectiva al reconocer dignidad, escuchar necesidades concretas y procurar acompañamiento. La esperanza cristiana mira a la victoria definitiva sobre el pecado y la muerte.",
+    "sources": [
+      [
+        48,
+        "Catecismo, nn. 1503–1509 y 1520–1523"
+      ],
+      [
+        49,
+        "Catecismo, nn. 651–655"
+      ]
+    ],
+    "passages": [
+      "Mc 6,34",
+      "Mc 10,51–52",
+      "Jn 2,11"
+    ],
+    "task": "Compará qué produce el encuentro en los dos evangelios. Distinguí curación física, signo de fe, atención comunitaria y esperanza definitiva, sin prometer un resultado médico."
+  },
   "35-5": {
     "title": "La unción, la sanación y el cuidado de la persona real",
     "body": "Los relatos de curación muestran la cercanía del Reino y la compasión de Jesús, pero el Catecismo 1505 recuerda que no sanó a todas las personas enfermas. Sus signos remiten a una salvación más amplia y no establecen una equivalencia entre intensidad de fe y recuperación física. La unción de los enfermos es un sacramento orientado al fortalecimiento de la persona, unión con Cristo y reconciliación; sus frutos no deben reducirse a una garantía de restablecimiento corporal. La atención médica, el apoyo comunitario y la oración no son rivales. En Jn 9 la condición de la persona queda separada de una atribución automática de culpa.",
@@ -894,6 +1203,26 @@ window.RaicesAcademic.evidence = {
       "Jn 19,14"
     ],
     "task": "Compará Mc 14,12–16 y Jn 18,28; 19,14. Escribí qué marca temporal da cada narración y qué permanece común en su interpretación pascual."
+  },
+  "37-3": {
+    "title": "Memorial eucarístico: presencia y sacrificio único",
+    "body": "En la Pascua de Israel, la memoria de la liberación constituye una práctica comunitaria que transmite una identidad y una relación con Dios. La cena de Jesús se sitúa dentro de ese horizonte y la tradición cristiana recibe su entrega mediante el memorial eucarístico. El Catecismo distingue recordar subjetivamente un acontecimiento de celebrarlo sacramentalmente: en la Eucaristía se hace presente el único sacrificio de Cristo, sin repetir una nueva muerte en la cruz. La presencia sacramental no se limita a una imagen mental y la comunidad participa de la ofrenda de Cristo, no produce por sí misma otro sacrificio redentor. La recepción católica tampoco identifica la Eucaristía con la Pascua judía actual. Están relacionadas por sus raíces bíblicas, pero tienen formas celebrativas y confesiones propias. La exégesis de Éxodo y Lucas es el punto de partida; la formulación doctrinal exige leer la tradición eclesial.",
+    "sources": [
+      [
+        20,
+        "Catecismo, nn. 1362–1368 y 1373–1377"
+      ],
+      [
+        21,
+        "Dei Verbum, nn. 14–16"
+      ]
+    ],
+    "passages": [
+      "Ex 12,14",
+      "Ex 24,8",
+      "Lc 22,19–20"
+    ],
+    "task": "Separá las nociones de memoria, alianza y entrega en los tres textos. Explicá cómo la doctrina del memorial eucarístico afirma la presencia del único sacrificio sin convertir la Pascua judía en una celebración cristiana."
   },
   "37-5": {
     "title": "Transubstanciación y memorial: qué afirma cada concepto",
@@ -965,6 +1294,25 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Explicá con la imagen de la semilla la continuidad personal y la transformación. Señalá qué afirmaciones pertenecen a la fe y cuáles no describe el texto."
   },
+  "39-5": {
+    "title": "La Pascua como centro del anuncio: acontecimiento y consecuencias",
+    "body": "Pablo argumenta en 1 Corintios 15 a partir de la resurrección de Jesús y de la esperanza de los muertos. Su razonamiento muestra que la proclamación cristiana depende de un acontecimiento salvador, no únicamente de la memoria admirable de un maestro. La doctrina católica reconoce el carácter real y trascendente de la resurrección; los encuentros narrados son testimonios de una humanidad glorificada, no una explicación experimental de su modo de suceder. Juan 20 une paz, envío y don del Espíritu: el anuncio pascual no concluye en una demostración aislada, sino que genera misión y reconciliación. La esperanza de los creyentes depende de esa victoria sobre la muerte, no de la garantía de evitar el sufrimiento presente. Al estudiar la Pascua conviene diferenciar la proclamación apostólica, las formas narrativas que la transmiten y las consecuencias que la Iglesia confiesa.",
+    "sources": [
+      [
+        49,
+        "Catecismo, nn. 638–647 y 651–658"
+      ],
+      [
+        38,
+        "Catecismo, nn. 988–1004"
+      ]
+    ],
+    "passages": [
+      "1 Cor 15,12–22",
+      "Jn 20,19–23"
+    ],
+    "task": "Reconstruí el argumento de Pablo y señalá la consecuencia que extrae de negar la resurrección. Después explicá cómo el relato de Juan vincula el encuentro con la misión comunitaria."
+  },
   "40-2": {
     "title": "Pentecostés: cosecha, memoria y recepción cristiana",
     "body": "La fiesta bíblica de las Semanas está vinculada a la cosecha y la peregrinación. En la tradición judía desarrollada también recuerda el don de la Torá en el Sinaí. Hechos 2 utiliza el escenario festivo para narrar el don del Espíritu y la difusión de la palabra. El viento, el fuego y las voces pueden ponerse en relación con imágenes de manifestación divina en otros textos, pero Hechos no cita explícitamente Ex 19 para explicar cada signo. El paralelo Sinaí-Pentecostés es una lectura tipológica que debe presentarse como tal. La celebración cristiana posee significado propio y no sustituye ni invalida la conmemoración judía.",
@@ -1023,6 +1371,30 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Poné en paralelo Am 9,11–12 y Hch 15,16–18. Indicá las diferencias de vocabulario y la decisión comunitaria que la cita ayuda a fundamentar."
   },
+  "41-5": {
+    "title": "Pueblo de Dios, cuerpo de Cristo y templo del Espíritu",
+    "body": "La eclesiología católica emplea varias imágenes bíblicas complementarias. Pueblo de Dios destaca la vocación comunitaria y la historia de la salvación; cuerpo de Cristo pone de relieve la unión de los miembros con su Cabeza y entre sí; templo del Espíritu señala la presencia y actividad de Dios que vivifica y concede dones. Ninguna imagen permite identificar una decisión humana particular con la voluntad divina de modo automático. Hechos 10 muestra una iniciativa del Espíritu que sorprende a los propios discípulos; Hechos 15 describe escucha y discernimiento comunitario. La diversidad de carismas tiene su finalidad en el bien común y requiere discernimiento. La comunión no significa uniformidad cultural ni arbitrariedad individual. Distinguir la dimensión espiritual de la estructura visible de la Iglesia evita justificar la exclusión injustificada o atribuir carácter infalible a toda opinión pastoral. La tradición católica vincula ambos planos sin confundirlos.",
+    "sources": [
+      [
+        55,
+        "Catecismo, nn. 781–810"
+      ],
+      [
+        148,
+        "Lumen gentium, nn. 8–12"
+      ],
+      [
+        52,
+        "Catecismo, nn. 731–741"
+      ]
+    ],
+    "passages": [
+      "Hch 10,44–48",
+      "Hch 15,28–29",
+      "1 Cor 12,13"
+    ],
+    "task": "Relacioná cada imagen eclesial con un elemento de Hechos o de 1 Corintios. Describí cómo se discierne un don comunitario sin reducirlo a autoridad individual ni eliminar la diversidad."
+  },
   "42-2": {
     "title": "Gálatas: una carta situada y una cuestión de pertenencia",
     "body": "La identificación de los destinatarios de Gálatas continúa debatida: es posible referirse a Galacia en sentido étnico septentrional o a la provincia romana que incluía regiones más meridionales. Las propuestas de datación de la carta varían según esa identificación y su relación con Hechos. No es correcto construir una cronología exacta del viaje de Pablo a partir de una sola hipótesis. El conflicto de Antioquía, narrado por Pablo en primera persona, muestra la repercusión comunitaria de las comidas compartidas y de la inclusión de creyentes gentiles. Se debe leer su argumentación como una intervención en una disputa concreta, no como una caracterización global del judaísmo. Romanos ofrece otro contexto y otro desarrollo argumental.",
@@ -1041,6 +1413,26 @@ window.RaicesAcademic.evidence = {
       "Rom 14,1–6"
     ],
     "task": "Compará los problemas concretos de los dos textos. Distinguí lo que Pablo afirma sobre la convivencia de lo que no puede generalizarse a todos los judíos."
+  },
+  "42-3": {
+    "title": "Justificación y gracia: iniciativa divina y respuesta humana",
+    "body": "La argumentación de Pablo vincula la justificación con la gracia de Dios y la redención en Cristo. En la tradición católica, justificar no significa recompensar una vida moral previamente perfecta ni declarar irrelevante la transformación de la persona: Dios perdona, reconcilia y comunica vida nueva. Su iniciativa precede a la respuesta libre, que es también sostenida por la gracia. La fe que actúa por el amor en Gálatas no presenta la caridad como un precio para comprar la salvación; expresa el dinamismo de la vida creyente. La Declaración conjunta católico-luterana de 1999 reconoce un consenso sobre verdades fundamentales de la justificación, aunque las formulaciones doctrinales de ambas tradiciones conservan diferencias. No corresponde trasladar las discusiones confesionales del siglo XVI directamente a los conflictos de las comunidades paulinas. Cada texto y cada documento deben situarse en su horizonte histórico.",
+    "sources": [
+      [
+        66,
+        "Catecismo, nn. 1987–1999 y 2006–2011"
+      ],
+      [
+        143,
+        "Declaración conjunta sobre la justificación, nn. 14–18 y 37–39"
+      ]
+    ],
+    "passages": [
+      "Rom 3,24",
+      "Rom 5,1–2",
+      "Gal 5,6"
+    ],
+    "task": "Identificá iniciativa, fe y amor en los tres pasajes. Redactá una explicación de la justificación que no la convierta ni en mérito autónomo ni en indiferencia frente a la vida moral."
   },
   "42-5": {
     "title": "El acuerdo católico-luterano sobre la justificación",
@@ -1132,6 +1524,30 @@ window.RaicesAcademic.evidence = {
     ],
     "task": "Leé Heb 1,1–4 y 13,22–25. ¿Qué rasgos del comienzo y del cierre permiten pensar en una exhortación escrita que circula entre comunidades?"
   },
+  "45-3": {
+    "title": "Sacerdocio de Cristo y participación eclesial",
+    "body": "Génesis presenta a Melquisedec como figura regia y sacerdotal sin desarrollar una teoría del sacerdocio futuro. El Salmo 110 aporta el lenguaje que Hebreos recibe para explicar la mediación de Cristo. El argumento de Hebreos no consiste en reconstruir la biografía completa de Melquisedec, sino en interpretar la manera en que aparece en la Escritura. La doctrina católica afirma que Cristo es el sacerdote único y definitivo de la nueva alianza. Tanto el sacerdocio común de los bautizados como el ministerial participan de su sacerdocio de modos distintos; no son dos mediaciones independientes que compitan con él. La diferencia entre ambos tampoco elimina su relación de servicio a la comunidad. Los gestos y funciones sacerdotales del antiguo Israel tienen un contexto histórico propio. La recepción cristológica requiere señalar qué es figura, qué afirma el escrito neotestamentario y qué desarrolla la doctrina sacramental posterior.",
+    "sources": [
+      [
+        23,
+        "Catecismo, nn. 1539–1547"
+      ],
+      [
+        20,
+        "Catecismo, nn. 1366–1367"
+      ],
+      [
+        148,
+        "Lumen gentium, n. 10"
+      ]
+    ],
+    "passages": [
+      "Gn 14,18–20",
+      "Sal 110,4",
+      "Heb 7,1–17"
+    ],
+    "task": "Separá el personaje de Génesis, el uso del salmo y la argumentación de Hebreos. Explicá la diferencia entre sacerdocio de Cristo, sacerdocio común y ministerial sin presentar tres mediaciones competidoras."
+  },
   "45-5": {
     "title": "La singularidad de la entrega de Cristo en Hebreos",
     "body": "Heb 10,11–14 contrapone actos sacerdotales repetidos con el sacrificio único de Cristo y su sesión a la derecha de Dios. La palabra repetición tiene allí un significado en el argumento sobre la eficacia de la mediación, no una descripción de toda celebración religiosa como inútil. El Catecismo 1545 y 1366–1367 afirman que el sacrificio de Cristo permanece único, mientras la Eucaristía lo hace presente sacramentalmente. No hay una entrega históricamente adicional. La lectura católica no necesita degradar el significado histórico del culto de Israel: estudia cómo el autor de Hebreos lo utiliza para expresar la eficacia de la obra de Jesús.",
@@ -1150,6 +1566,30 @@ window.RaicesAcademic.evidence = {
       "1 Cor 11,23–26"
     ],
     "task": "Compará Heb 10,11–18 con 1 Cor 11,23–26. ¿Por qué la celebración de un memorial no equivale a repetir el acontecimiento único que se celebra?"
+  },
+  "46-1": {
+    "title": "Apocalipsis y discernimiento: esperanza sin calendarios secretos",
+    "body": "El Apocalipsis combina rasgos de carta, profecía y literatura apocalíptica. Está dirigido a comunidades reales de Asia y responde a la necesidad de perseverancia y discernimiento ante los poderes de su mundo. Las visiones del trono y del Cordero convierten la adoración en una crítica de las pretensiones absolutas del poder creado. Los símbolos tienen antecedentes en las Escrituras de Israel y un significado dentro de la secuencia narrativa del libro. Por eso el estudiante debe interpretar una imagen antes de identificarla con un acontecimiento contemporáneo. La tradición católica confiesa el retorno de Cristo y una consumación futura, pero reconoce que no sabemos el momento ni el modo de la transformación definitiva de la creación. La esperanza escatológica no permite fijar fechas secretas, despreciar la vida presente o justificar violencia. Invita a una fidelidad concreta que se sostiene en la victoria del Cordero.",
+    "sources": [
+      [
+        122,
+        "Introducción al Apocalipsis: género, destinatarios y propósito"
+      ],
+      [
+        60,
+        "Catecismo, nn. 1042–1050"
+      ],
+      [
+        21,
+        "Dei Verbum, n. 12"
+      ]
+    ],
+    "passages": [
+      "Ap 1,1–8",
+      "Ap 4,1–11",
+      "Ap 5,6–10"
+    ],
+    "task": "Identificá destinatarios, imágenes de poder y objeto de adoración. Explicá por qué un símbolo apocalíptico no constituye por sí solo una predicción cronológica contemporánea."
   },
   "46-3": {
     "title": "El número de la bestia en su horizonte histórico",

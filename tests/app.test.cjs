@@ -189,7 +189,7 @@ console.log("PASS: control de redundancia de preguntas y formato de referencias 
 const bib=context.window.RaicesBibliography;
 const sources=Object.values(bib.sources);
 assert.equal(Object.keys(bib.guides).length,48);
-assert.equal(sources.length,230);
+assert.equal(sources.length,306);
 assert.equal(new Set(sources.map(s=>s.url)).size,sources.length);
 for(const s of sources){
  assert.equal(new URL(s.url).protocol,'https:');
@@ -223,14 +223,14 @@ assert.match(doc.getElementById('view').innerHTML,/Bibliografía académica/);
 assert.match(run('catalogResults()'),/Septuagint/);
 assert.match(run('catalogResults()'),/Félix Torres Amat/);
 run('bibSearch="noexisteseguro"');assert.match(run('catalogResults()'),/No hay fuentes/);
-console.log('PASS: catálogo de 230 fuentes, 48 orientaciones, 336 bibliografías y referencias complementarias completas.');
+console.log('PASS: catálogo de 306 fuentes, 48 orientaciones, 336 bibliografías y referencias complementarias completas.');
 
 // Profundizaciones documentadas: datos, cobertura y acceso desde la sesión.
 const notes=context.window.RaicesAcademic.evidence;
-assert.equal(Object.keys(notes).length,65);
+assert.equal(Object.keys(notes).length,85);
 assert.equal(new Set(Object.keys(notes).map(k=>k.split('-')[0])).size,48);
-assert.equal(sources.filter(s=>s.verification==='directa').length,224);
-assert.equal(sources.filter(s=>s.verification==='índice').length,6);
+assert.equal(sources.filter(s=>s.verification==='directa').length,306);
+assert.equal(sources.filter(s=>s.verification==='índice').length,0);
 for(const source of sources.filter(s=>s.verification==='índice')){
  assert.ok(source.alternativeIds?.length,source.id);
  assert.ok(source.alternativeIds.every(id=>bib.sources[id]?.verification==='directa'),source.id);
@@ -253,7 +253,7 @@ for(const [key,note] of Object.entries(notes)){
  for(const ref of note.passages)assert.ok(view.includes(run('escape('+JSON.stringify(ref)+')')),key+': '+ref);
 }
 assert.ok(run('bibliographyForUnit(6).has(183)')||run('course.some(u=>bibliographyForUnit(u.id).has(183))'));
-console.log('PASS: 65 profundizaciones en 48 unidades, fuentes consultadas, bibliografía automática y alternativas verificadas.');
+console.log('PASS: 85 profundizaciones en 48 unidades, fuentes consultadas, bibliografía automática y alternativas verificadas.');
 
 // Control estructural de la adaptación de la clase (no equivale a una prueba visual).
 assert.match(html,/<meta name="viewport" content="width=device-width,initial-scale=1">/);

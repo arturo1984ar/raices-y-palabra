@@ -897,8 +897,8 @@ window.RaicesAcademic = {
       ],
       "sources": [
         [
-          "Israel Museum, Digital Dead Sea Scrolls",
-          "https://dss.collections.imj.org.il/"
+          "Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library",
+          "https://www.deadseascrolls.org.il/about-the-project/the-digital-library?locale=en_US"
         ],
         [
           "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
