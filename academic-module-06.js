@@ -925,14 +925,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La forma litánica permite una respuesta compartida."
       },
       {
-        "q": "¿Qué expresa la sed de Sal 42?",
+        "q": "¿Cómo se relaciona el temor del Señor con la petición de Sal 51?",
         "choices": [
-          "Una orden literal de evitar beber agua.",
-          "Una acusación contra toda persona triste.",
-          "El deseo de relación con Dios en una situación de distancia y dolor."
+          "Exige evitar toda tristeza por temor al castigo.",
+          "Describe miedo físico como única forma de oración.",
+          "Orienta la vida hacia Dios, con deseo de renovación interior."
         ],
         "right": 2,
-        "why": "La imagen es metafórica y expresa búsqueda."
+        "why": "El salmo pide un corazón limpio y espíritu firme; el horizonte de temor reverente en la tradición sapiencial orienta la vida y no equivale a terror."
       }
     ],
     "sources": [
@@ -2067,14 +2067,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Estos libros transmiten fe mediante narración didáctica, discursos, memoria de resistencia y visión simbólica. El tema compartido no elimina las diferencias. Deuterocanónico designa libros recibidos en el canon católico con historia diversa de reconocimiento."
       },
       {
-        "q": "¿Qué significa deuterocanónico en el ámbito católico?",
+        "q": "¿Qué vincula Tobías con la dimensión ética de la tradición bíblica?",
         "choices": [
-          "Grado inferior de inspiración.",
-          "Reconocimiento de libros cuya recepción canónica tuvo una historia particular.",
-          "Libro perteneciente exclusivamente al Nuevo Testamento."
+          "Su argumento central es la victoria militar de Macabeos.",
+          "Su historia familiar destaca fidelidad, oración y misericordia.",
+          "Es un tratado filosófico del destino de los justos."
         ],
         "right": 1,
-        "why": "El canon católico recibe estos libros como Escritura inspirada, sin establecer dos grados de inspiración."
+        "why": "La dimensión narrativa familiar distingue a Tobías de otros géneros deuterocanónicos, sin excluir su relación con la sabiduría."
       },
       {
         "q": "¿Cómo se debe clasificar Daniel?",

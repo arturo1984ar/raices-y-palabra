@@ -240,14 +240,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Zikkarón significa memorial o recuerdo celebrado; berit, alianza; eucharistía, acción de gracias. Memorial litúrgico es más que un recuerdo privado: la comunidad vuelve a reconocer la acción salvadora. La recepción cristiana interpreta la entrega pascual en relación con memoria y alianza."
       },
       {
-        "q": "¿Qué significa eucharistía?",
+        "q": "¿Cómo se entiende la memoria celebrada en Ex 12,14?",
         "choices": [
-          "Un título de autoridad romana.",
-          "Acción de gracias.",
-          "Únicamente reparto de alimentos."
+          "Es solamente una fecha para memorizar sin relación con la vida.",
+          "La comunidad reconoce su identidad presente a partir de la acción liberadora de Dios.",
+          "Es un rito que el texto prescribe únicamente a quienes vivieron el éxodo."
         ],
         "right": 1,
-        "why": "El término se vincula a la gratitud que acompaña la entrega de Jesús."
+        "why": "La memoria se transmite de generación en generación y pertenece a la vida ritual comunitaria."
       },
       {
         "q": "¿Qué tradición evoca la copa de la alianza?",
@@ -1598,14 +1598,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Anástasis significa resurrección. Pablo distingue cuerpo animado por vida presente y cuerpo espiritual, sin oponer materia mala a espíritu bueno. Los encuentros muestran continuidad personal y transformación. La fe católica no equivale a mera reanimación biológica."
       },
       {
-        "q": "¿Qué significa cuerpo espiritual en Pablo?",
+        "q": "¿Qué ilustra la imagen de la semilla en 1 Cor 15?",
         "choices": [
-          "Cuerpo vivificado y transformado por el Espíritu.",
-          "Un alma sin relación con la persona corporal.",
-          "Un cuerpo mortal sin cambio alguno."
+          "Continuidad personal y transformación, no simple retorno a la vida mortal.",
+          "La pérdida definitiva de la identidad de la persona.",
+          "Un mecanismo biológico detallado de la resurrección."
         ],
         "right": 0,
-        "why": "Pablo contrapone condiciones de existencia y afirma la resurrección."
+        "why": "Pablo explica la diferencia entre lo corruptible y lo incorruptible mediante una imagen de transformación."
       },
       {
         "q": "¿Qué relaciona a Tomás con el Resucitado?",
@@ -2083,14 +2083,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "El relato de ascensión orienta el deseo de tiempos y reinos hacia testimonio. Pentecostés utiliza imágenes de sonido, viento y fuego para expresar don divino. La diversidad de lenguas subraya comprensión y apertura universal."
       },
       {
-        "q": "¿Qué orienta la respuesta de Jesús en Hch 1?",
+        "q": "¿Qué muestra la diversidad de lenguas en Hch 2?",
         "choices": [
-          "El cálculo exacto del final de la historia.",
-          "La renuncia a toda misión.",
-          "La recepción del Espíritu y el testimonio desde Jerusalén."
+          "Que el Espíritu impone una única cultura como condición de fe.",
+          "Que el don elimina la necesidad del encuentro entre personas.",
+          "Que el anuncio se hace comprensible a personas de diversas procedencias."
         ],
         "right": 2,
-        "why": "Jesús desplaza la pregunta cronológica hacia el envío."
+        "why": "Pentecostés relaciona diversidad y comprensión en una misión impulsada por el Espíritu."
       },
       {
         "q": "¿Qué confiesa la Iglesia en la Ascensión?",
@@ -2374,14 +2374,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "El discurso de Pedro interpreta Pentecostés mediante un texto profético explícito. Las imágenes de Sinaí permiten comparar teofanías, sin afirmar una cita directa donde no aparece. El alcance de Joel incluye edades y situaciones diferentes."
       },
       {
-        "q": "¿Qué profeta cita Pedro explícitamente?",
+        "q": "¿Por qué fuego y sonido de Ex 19 ayudan a leer Hch 2?",
         "choices": [
-          "Ezequiel en lugar de toda otra fuente.",
-          "Isaías 61 como única cita.",
-          "Joel."
+          "Obligan a identificar cada imagen de Hechos con una palabra de Éxodo.",
+          "Descartan la función propia de Joel en el discurso.",
+          "Evocan motivos de manifestación divina, sin demostrar una cita literal de cada detalle."
         ],
         "right": 2,
-        "why": "Hch 2,16 atribuye la profecía a Joel."
+        "why": "Los motivos teofánicos permiten una comparación prudente; la cita explícita de Joel tiene una evidencia distinta."
       },
       {
         "q": "¿Qué diferencia una alusión de una cita explícita?",
@@ -2471,14 +2471,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La Iglesia confiesa al Espíritu como persona divina, no energía anónima. Su acción suscita fe, santificación, carismas y comunión. La diversidad no garantiza autenticidad sin discernimiento; los dones sirven al bien común."
       },
       {
-        "q": "¿Para qué se dan los carismas según Pablo?",
+        "q": "¿Qué criterio permite discernir un carisma según la lectura católica?",
         "choices": [
-          "Para el bien común.",
-          "Para establecer superioridad personal.",
-          "Para eliminar toda diversidad."
+          "Su coherencia con la fe y su servicio a otros.",
+          "La intensidad subjetiva de la experiencia como criterio único.",
+          "El prestigio de quien afirma recibirlo."
         ],
         "right": 0,
-        "why": "1 Cor 12,7 declara la finalidad comunitaria de los dones."
+        "why": "La diversidad de dones se discierne por su orientación eclesial; la experiencia individual no basta como prueba."
       },
       {
         "q": "¿Qué caracteriza la comunidad de Hch 2?",

@@ -519,14 +519,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Un oráculo tiene destinatario, acusación, evidencia retórica y exhortación o consecuencia. Separarlos mejora la lectura: no toda frase describe literalmente toda la sociedad. Aplicar el texto implica reconocer semejanzas y diferencias de instituciones actuales."
       },
       {
-        "q": "¿Qué debe preceder a una aplicación contemporánea?",
+        "q": "¿Qué función cumple el lenguaje de alianza en Oseas?",
         "choices": [
-          "Inferir que la palabra se dirige literalmente a cualquier persona de hoy.",
-          "Eliminar las preguntas históricas.",
-          "Identificar género, destinatarios y contexto del oráculo."
+          "Transforma toda imagen profética en legislación civil.",
+          "Elimina la necesidad de identificar el destinatario del oráculo.",
+          "Denuncia prácticas incompatibles con la fidelidad de la relación con Dios."
         ],
         "right": 2,
-        "why": "La observación del contexto limita aplicaciones anacrónicas."
+        "why": "Oseas utiliza el lenguaje de alianza para juzgar conductas en una relación concreta; el género y contexto siguen siendo relevantes."
       },
       {
         "q": "¿Qué exige una denuncia actual fundada en un criterio bíblico?",

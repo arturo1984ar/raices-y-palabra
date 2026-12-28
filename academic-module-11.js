@@ -153,14 +153,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "El relato sitúa el anuncio en una conversación interpretativa."
       },
       {
-        "q": "¿Qué papel cumple Antioquía en Hechos?",
+        "q": "¿Cómo favorecieron las redes urbanas romanas el desarrollo de la misión?",
         "choices": [
-          "Lugar donde desaparece toda vinculación con Israel.",
-          "Ciudad sin relación con Bernabé y Saulo.",
-          "Centro de crecimiento, enseñanza y encuentro."
+          "Garantizaron que todas las comunidades tuvieran idéntica organización.",
+          "Impidieron cualquier contacto fuera de Jerusalén.",
+          "Facilitaron movilidad, contactos y encuentros con comunidades de distinta procedencia."
         ],
         "right": 2,
-        "why": "Hch 11 describe su importancia comunitaria."
+        "why": "Las rutas y ciudades ofrecían posibilidades concretas de encuentro, aunque la organización y las respuestas eran diversas."
       }
     ],
     "sources": [
@@ -337,14 +337,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La argumentación conjuga testimonio de la acción de Dios y lectura de Escritura. La forma citada de Amós se aproxima a una tradición griega. El discernimiento evita hacer de todas las obligaciones de identidad judía condición previa para incorporar gentiles, sin negar la alianza."
       },
       {
-        "q": "¿Qué cuestión aborda Hch 15?",
+        "q": "¿Qué elementos se ponen en diálogo durante la deliberación de Jerusalén?",
         "choices": [
-          "Las condiciones de incorporación de gentiles a la comunidad creyente.",
-          "La negación de toda Escritura anterior.",
-          "La destrucción del templo como tema principal."
+          "Experiencia de misión, testimonio sobre el Espíritu y lectura profética.",
+          "Una sola opinión individual sin escuchar a la comunidad.",
+          "Una decisión civil romana ajena a la vida de la Iglesia."
         ],
         "right": 0,
-        "why": "El contexto es un debate de pertenencia y convivencia."
+        "why": "Hch 15 reúne testimonios y argumentación escriturística para discernir una cuestión de convivencia."
       },
       {
         "q": "¿Qué función cumple Amós en el discurso de Santiago?",
@@ -1315,14 +1315,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La síntesis paulina une gracia, fe, libertad y servicio. La justificación no se convierte en derecho a despreciar otras personas ni negar la historia de Israel. La respuesta a la gracia produce vida comunitaria y esperanza."
       },
       {
-        "q": "¿Qué orienta la libertad paulina?",
+        "q": "¿Qué consecuencia tiene Rom 11,29 para la relación con Israel?",
         "choices": [
-          "La indiferencia ante el bien del otro.",
-          "El servicio mutuo mediante el amor.",
-          "La superioridad de una procedencia cultural."
+          "Afirmar que la llamada de Israel quedó revocada.",
+          "Reconocer la fidelidad de Dios y evitar el desprecio.",
+          "Reducir la promesa a un logro merecido por los creyentes."
         ],
         "right": 1,
-        "why": "Gálatas une libertad recibida y responsabilidad."
+        "why": "Pablo afirma el carácter irrevocable de los dones y la llamada; su argumento excluye la arrogancia."
       },
       {
         "q": "¿Qué relación existe entre promesa y mérito?",
@@ -1412,14 +1412,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La metáfora del cuerpo confronta rivalidad y desprecio de miembros menos visibles. La variedad de carismas necesita relación y discernimiento. El himno al amor sitúa dones y conocimiento en función de la comunión."
       },
       {
-        "q": "¿Qué afirma la metáfora del cuerpo?",
+        "q": "¿Qué exige Rom 12 respecto de las capacidades personales?",
         "choices": [
-          "Los miembros menos visibles carecen de valor.",
-          "Todos deben asumir la misma función.",
-          "La unidad requiere miembros diversos e interdependientes."
+          "Medir la dignidad por el don más visible.",
+          "Que todos desempeñen la misma tarea.",
+          "Un juicio sobrio sobre uno mismo y cooperación entre distintos servicios."
         ],
         "right": 2,
-        "why": "Pablo reconoce la importancia de cada miembro."
+        "why": "Rom 12,3–8 une diversidad de dones y humildad para la vida común."
       },
       {
         "q": "¿Qué función tiene 1 Cor 13 en su contexto?",
@@ -1509,14 +1509,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Las comunidades domésticas reflejaban diferencias de recursos y prestigio. La Cena podía convertirse en ocasión de exclusión si algunos comían sin esperar a otros. Pablo corrige prácticas concretas a partir del significado de la fe."
       },
       {
-        "q": "¿Qué denuncia Pablo en 1 Cor 11?",
+        "q": "¿Qué precaución requiere estudiar las reuniones cristianas en hogares?",
         "choices": [
-          "Una celebración atravesada por desigualdad y humillación.",
-          "Que todas las personas posean igual dignidad.",
-          "La mera existencia de una mesa."
+          "Reconocer diferencias sociales y no suponer una organización uniforme.",
+          "Considerar que todos los hogares tenían idénticos recursos.",
+          "Excluir toda relación entre el espacio y las tensiones comunitarias."
         ],
         "right": 0,
-        "why": "El contraste de quienes comen y quienes quedan sin atención contradice la comunión."
+        "why": "Las reuniones en casas ofrecían acogida y también desafíos derivados de posición y recursos."
       },
       {
         "q": "¿Qué cuestiona la pregunta sobre Cristo dividido?",
@@ -1606,14 +1606,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Charisma designa don gratuito; ágape, amor en contextos determinados; koinonía, participación. La presencia de un don espectacular no prueba madurez. El criterio del bien común y el amor orientan el discernimiento."
       },
       {
-        "q": "¿Para qué se da la manifestación del Espíritu?",
+        "q": "¿Qué expresa koinonía en 2 Cor 13,13?",
         "choices": [
-          "Para obtener prestigio individual.",
-          "Para el bien común.",
-          "Para eliminar otras funciones."
+          "La uniformidad de experiencias personales.",
+          "Participación o comunión del Espíritu.",
+          "Una escala de prestigio entre carismas."
         ],
         "right": 1,
-        "why": "Pablo establece de manera explícita su finalidad comunitaria."
+        "why": "La comunión es una relación recibida y vivida, no la desaparición de la diversidad."
       },
       {
         "q": "¿Qué distingue ágape en el contexto de Corintios?",
@@ -1994,14 +1994,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La esperanza futura sostiene conducta presente, no evasión. La solidaridad comunitaria incluye acompañar el duelo, reconocer límites y servir. La vida en Cristo integra fe, carismas, ética y esperanza."
       },
       {
-        "q": "¿Qué relación tiene la esperanza con la ética?",
+        "q": "¿Cómo aplica Flp 2,4 el cuidado mutuo?",
         "choices": [
-          "Hace innecesario atender a otros.",
-          "Promete resultados inmediatos para todo esfuerzo.",
-          "Sostiene el servicio presente y la perseverancia."
+          "Obliga a ignorar las propias necesidades.",
+          "Autoriza buscar solamente el beneficio individual.",
+          "Invita a considerar también los intereses de los demás, sin negar la propia dignidad."
         ],
         "right": 2,
-        "why": "La resurrección orienta una responsabilidad concreta."
+        "why": "El texto fundamenta la solidaridad concreta y no exige aceptar daño."
       },
       {
         "q": "¿Qué busca Pablo en 1 Tes 4?",
@@ -2188,14 +2188,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Las comunidades desarrollaron formas de liderazgo y transmisión en situaciones diversas. Los vocablos de ministerio pueden variar; no se debe proyectar sin mediación toda estructura eclesiástica posterior. Las cartas subrayan carácter y fidelidad en quien enseña."
       },
       {
-        "q": "¿Qué destaca 2 Tim 2?",
+        "q": "¿Qué rasgos considera Tit 1 para los responsables comunitarios?",
         "choices": [
-          "Concentrar el conocimiento en un solo individuo.",
-          "Transmitir de manera fiable lo recibido a otras personas.",
-          "Eliminar toda enseñanza."
+          "Riqueza, origen privilegiado y dominio sin límites.",
+          "Conducta, hospitalidad y capacidad de mantener la enseñanza.",
+          "Únicamente la edad, sin atención a la conducta."
         ],
         "right": 1,
-        "why": "La instrucción presenta una cadena de transmisión."
+        "why": "Tit 1,5–9 vincula responsabilidad y coherencia de vida con la transmisión de la enseñanza."
       },
       {
         "q": "¿Qué precaución requiere una norma ministerial antigua?",
@@ -2285,14 +2285,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Pistis designa fe; erga, obras; ágape, amor. Santiago critica una afirmación de fe que no auxilia al necesitado, no una confianza auténtica en Dios. Pedro utiliza vocabulario de Éxodo para la comunidad; Juan fundamenta amor en Dios."
       },
       {
-        "q": "¿Qué critica Santiago?",
+        "q": "¿Cómo fundamenta 1 Jn 4,16 la vida fraterna?",
         "choices": [
-          "La confianza en Dios.",
-          "Toda obra de caridad.",
-          "La contradicción entre afirmar fe y desatender a quien necesita ayuda."
+          "Separa la confesión de la conducta entre hermanos.",
+          "Identifica la elección divina con superioridad social.",
+          "Relaciona permanecer en Dios con permanecer en el amor."
         ],
         "right": 2,
-        "why": "Su ejemplo muestra la insuficiencia de una confesión sin cuidado."
+        "why": "La iniciativa divina del amor se traduce en la relación fraterna y la vida creyente."
       },
       {
         "q": "¿Qué función cumplen los títulos de 1 Pedro?",

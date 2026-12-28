@@ -148,3 +148,37 @@ run('window.RaicesApp.loadAccount(null)');
 assert.equal(run('window.RaicesApp.snapshot().sessions["1-1"]'),undefined);
 assert.equal(run('window.RaicesApp.legacy().sessions["1-1"].notes'),'Apuntes de prueba');
 console.log("PASS: separación local de cuentas y preservación de copia anterior.");
+run('window.RaicesApp.loadAccount("project-a");study(48,1)');
+assert.ok(doc.getElementById("view").innerHTML.includes("Mi trabajo integrador"));
+assert.equal((doc.getElementById("view").innerHTML.match(/data-project="/g)||[]).length,7);
+listeners.input({target:{id:"project-1",value:"¿Cómo recibe Lucas a Isaías? <script>",dataset:{project:"1"}}});
+run('study(48,7)');
+assert.ok(doc.getElementById("view").innerHTML.includes("¿Cómo recibe Lucas a Isaías? &lt;script&gt;"));
+listeners.input({target:{id:"project-7",value:"Continuar estudiando",dataset:{project:"7"}}});
+run('prepareProject()');
+assert.match(doc.getElementById("copyText").value,/¿Cómo recibe Lucas a Isaías/);
+assert.match(doc.getElementById("copyText").value,/Continuar estudiando/);
+assert.equal(run('norm(window.RaicesApp.snapshot()).project["7"]'),"Continuar estudiando");
+run('window.RaicesApp.loadAccount("project-b")');
+assert.equal(run('Object.keys(window.RaicesApp.snapshot().project).length'),0);
+run('window.RaicesApp.loadAccount("project-a")');
+assert.equal(run('window.RaicesApp.snapshot().project["7"]'),"Continuar estudiando");
+const originalWrite=context.localStorage.setItem;
+context.localStorage.setItem=()=>{throw Error("Storage unavailable")};
+run('study(48,7)');
+listeners.input({target:{id:"lessonNotes",dataset:{},value:"Apunte no persistido"}});
+assert.equal(run('window.RaicesApp.isLocalSaved()'),false);
+assert.match(doc.getElementById("noteState").textContent,/No se pudo guardar/);
+context.localStorage.setItem=originalWrite;
+run('save()');assert.equal(run('window.RaicesApp.isLocalSaved()'),true);
+console.log("PASS: trabajo integrador de siete etapas, copia completa, separación por cuenta y alerta de almacenamiento.");
+const words=text=>new Set(text.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().match(/[a-z0-9]+/g)||[]);
+for(const [key,lesson] of Object.entries(context.window.RaicesAcademic.lessons)){
+ for(let i=0;i<lesson.quiz.length;i++)for(let j=i+1;j<lesson.quiz.length;j++){
+  const a=words(lesson.quiz[i].q),b=words(lesson.quiz[j].q);
+  const similarity=[...a].filter(t=>b.has(t)).length/new Set([...a,...b]).size;
+  assert.ok(similarity<.65,key+": preguntas demasiado parecidas");
+ }
+ for(const [label,url] of lesson.sources){assert.ok(label.length>0,key+": fuente sin identificación");if(url)assert.equal(new URL(url).protocol,'https:');}
+}
+console.log("PASS: control de redundancia de preguntas y formato de referencias de las clases.");

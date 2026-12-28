@@ -2073,14 +2073,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "El relato vincula retiro para orar y continuidad de la misión."
       },
       {
-        "q": "¿Qué muestra Lc 4,16?",
+        "q": "¿Qué plantea la controversia de Mc 2 acerca del sábado?",
         "choices": [
-          "La negación de sus raíces judías.",
-          "La participación habitual de Jesús en la práctica de sinagoga.",
-          "Una ceremonia romana."
+          "Que toda observancia judía carece de valor.",
+          "La relación del descanso con el bien de la persona.",
+          "Que Jesús no conocía las prácticas de Israel."
         ],
         "right": 1,
-        "why": "Lucas sitúa a Jesús dentro de una práctica comunitaria de Israel."
+        "why": "La discusión sucede dentro de la alianza y examina el sentido del sábado, sin justificar descalificar la tradición judía."
       }
     ],
     "sources": [

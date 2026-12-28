@@ -1392,14 +1392,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Los autores cristianos reciben Escrituras en un ambiente multilingüe. Qumrán permite estudiar manuscritos antiguos, y la Septuaginta ofrece una tradición griega. El uso común de Isaías no demuestra una relación institucional directa entre Juan y Qumrán."
       },
       {
-        "q": "¿Qué son los rollos del mar Muerto?",
+        "q": "¿Qué indica la existencia de variantes entre manuscritos antiguos?",
         "choices": [
-          "Una Biblia cristiana completa en un solo rollo.",
-          "Testigos bíblicos y otros escritos antiguos de diversa procedencia.",
-          "Un único comentario medieval."
+          "Que todos los testimonios antiguos contienen exactamente las mismas palabras.",
+          "Que la transmisión tuvo formas diversas que deben compararse.",
+          "Que ningún manuscrito medieval puede ser útil."
         ],
         "right": 1,
-        "why": "La colección incluye textos de distintas lenguas, funciones y tradiciones."
+        "why": "Las coincidencias y variantes permiten estudiar la historia textual, no invalidar sin más una tradición."
       },
       {
         "q": "¿Qué distingue un testigo textual de una interpretación?",
@@ -2653,14 +2653,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La unidad permite reconocer continuidad de Escrituras y múltiples tradiciones de interpretación. El diálogo requiere convicciones propias y respeto por el otro. La enseñanza católica se fundamenta en Cristo sin apropiarse de la historia judía como si hubiera perdido todo valor."
       },
       {
-        "q": "¿Qué caracteriza una comparación histórica responsable?",
+        "q": "¿Qué cautela introduce Rom 11 en el diálogo entre tradiciones?",
         "choices": [
-          "Trata todas las fuentes como simultáneas.",
-          "Supone que toda semejanza prueba dependencia directa.",
-          "Diferencia fechas, géneros y significado de las tradiciones."
+          "Afirmar que Israel carece de valor para la lectura cristiana.",
+          "Suponer que las dos tradiciones son idénticas.",
+          "Evitar la jactancia y reconocer las raíces de Israel."
         ],
         "right": 2,
-        "why": "La precisión hace posible una comparación que no borra las diferencias."
+        "why": "Pablo rechaza la arrogancia del injerto ante la raíz; reconocer continuidad no borra diferencias confesionales."
       },
       {
         "q": "¿Qué muestra el doble mandamiento en Mateo?",

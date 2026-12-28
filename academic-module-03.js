@@ -1655,14 +1655,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Hebreos emplea el lenguaje del santuario y la expiación para interpretar la entrega de Cristo. El contraste tiene finalidad cristológica y pastoral; no demuestra que todo sacrificio antiguo carecía de significado. El rito de Levítico expresa una forma particular de restauración de la relación de Israel con Dios."
       },
       {
-        "q": "¿Qué hace Hebreos con las categorías de Lv 16?",
+        "q": "¿Qué distingue la observancia de Yom Kipur actual del rito de Lv 16?",
         "choices": [
-          "Las utiliza para formular una comparación cristológica sobre la mediación.",
-          "Afirma que el rito de Israel no tuvo ninguna función.",
-          "Sostiene que Cristo necesita repetir su sacrificio indefinidamente."
+          "Tras la destrucción del templo se desarrollaron prácticas de oración y penitencia.",
+          "Se repite de manera idéntica todo el rito del santuario.",
+          "El judaísmo dejó de conservar la memoria del día."
         ],
         "right": 0,
-        "why": "La comparación parte de categorías israelitas y sostiene una mediación singular."
+        "why": "El rito descrito depende del santuario; la tradición judía mantiene el día mediante otras prácticas en las condiciones posteriores al templo."
       },
       {
         "q": "¿Cómo entiende la Iglesia el memorial eucarístico?",

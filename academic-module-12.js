@@ -240,14 +240,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Melquisedec aparece como rey de Salem y sacerdote. Hebreos desarrolla un argumento a partir del modo en que Génesis narra su figura y el salmo la recibe. No se requiere reconstruir su biografía más allá de lo que las fuentes proporcionan."
       },
       {
-        "q": "¿Qué función tiene Sal 110,4 en Hebreos?",
+        "q": "¿Qué aporta Gn 14,18-20 al horizonte de Melquisedec?",
         "choices": [
-          "Fundamentar un lenguaje de sacerdocio según el orden de Melquisedec.",
-          "Demostrar una genealogía biográfica detallada.",
-          "Eliminar toda referencia a Abrahán."
+          "Lo presenta como rey de Salem y sacerdote que bendice a Abraham.",
+          "Desarrolla una genealogía sacerdotal completa.",
+          "Lo identifica como uno de los descendientes de Aarón."
         ],
         "right": 0,
-        "why": "La cita es central para el razonamiento de Heb 7."
+        "why": "El relato breve aporta los rasgos narrativos que otros textos retoman; no permite inventar una biografía."
       },
       {
         "q": "¿Qué debe distinguirse de la ausencia de genealogía en Génesis?",
@@ -822,14 +822,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Las comunidades vivían en ciudades con vida económica, culto y poder imperial. No todas sufrían las mismas formas de presión; el propio libro distingue pobreza, conflicto y autosuficiencia. La investigación debe evitar afirmar una persecución uniforme sin evidencia."
       },
       {
-        "q": "¿Qué muestran los dos mensajes?",
+        "q": "¿Qué diferencia concreta existe entre Esmirna y Laodicea?",
         "choices": [
-          "Que existen comunidades con situaciones y necesidades distintas.",
-          "Que todas enfrentan exactamente el mismo problema.",
-          "Que el libro no tiene destinatarios históricos."
+          "Esmirna recibe ánimo en tribulación; Laodicea es cuestionada por autosatisfacción.",
+          "Ambas reciben únicamente advertencias sobre idéntica riqueza.",
+          "Esmirna y Laodicea no pertenecen a un contexto urbano."
         ],
         "right": 0,
-        "why": "La forma concreta de cada mensaje requiere lectura contextual."
+        "why": "Los mensajes de Ap 2 y 3 atienden a situaciones diversas; no debe generalizarse un único conflicto."
       },
       {
         "q": "¿Qué precaución exige hablar del poder romano?",
@@ -919,14 +919,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La inversión entre león y Cordero reorienta la victoria hacia la entrega. Las bestias evocan imperios y poderes simbólicos; la mujer tiene lecturas vinculadas al pueblo de Dios y recepción mariana. El propio texto y su tradición profética delimitan interpretaciones."
       },
       {
-        "q": "¿Qué redefine la victoria en Ap 5?",
+        "q": "¿Qué horizonte ofrecen Ap 21–22 después de las visiones de conflicto?",
         "choices": [
-          "La fuerza política de los creyentes.",
-          "La figura pascual del Cordero.",
-          "La identificación de adversarios actuales."
+          "Un conflicto interminable como objetivo de la esperanza.",
+          "Nueva creación y presencia de Dios entre los seres humanos.",
+          "Una autorización para identificar enemigos actuales por sus símbolos."
         ],
         "right": 1,
-        "why": "El contraste centra la victoria en Cristo."
+        "why": "La obra culmina en la restauración y comunión, no en la identificación arbitraria de adversarios."
       },
       {
         "q": "¿Qué orienta la lectura del conflicto simbólico?",
@@ -1113,14 +1113,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La consumación es don y transformación de la creación, no desprecio del mundo material ni cálculo de fechas. La esperanza escatológica sostiene justicia, oración y responsabilidad presente. La visión comunica la plenitud de comunión mediante imágenes, no detalle geopolítico."
       },
       {
-        "q": "¿Qué expresa la nueva Jerusalén?",
+        "q": "¿Qué relación bíblica evoca el río y árbol de vida de Ap 22?",
         "choices": [
-          "La comunión plena con Dios y la renovación de la creación.",
-          "Un plano arquitectónico que debe reproducirse literalmente.",
-          "Una fecha calculable del fin."
+          "El comienzo de la Escritura y motivos proféticos de restauración.",
+          "Un proyecto literal de planificación hidráulica.",
+          "La oposición definitiva entre creación y salvación."
         ],
         "right": 0,
-        "why": "La visión comunica esperanza mediante símbolos."
+        "why": "Las imágenes relacionan la esperanza escatológica con la vida y renovación de la creación."
       },
       {
         "q": "¿Qué exige esperar la renovación?",
@@ -1598,14 +1598,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Canon designa colección normativa; tipología, relación teológica de figuras y acontecimientos; recepción, modo histórico de leer el texto. Las conexiones requieren evidencia y respeto por su contexto. No todo parecido constituye una cita."
       },
       {
-        "q": "¿Qué distingue una tipología fundada?",
+        "q": "¿Cómo recibe Mateo el motivo de Os 11,1 en Mt 2,15?",
         "choices": [
-          "Cualquier semejanza encontrada de forma arbitraria.",
-          "La eliminación de toda historia previa.",
-          "Una relación textual o canónica argumentada que preserva el sentido original."
+          "Demuestra que Oseas no hablaba de la historia de Israel.",
+          "Concluye que la memoria del éxodo perdió todo significado.",
+          "Relaciona el llamado de Israel desde Egipto con la narración de Jesús."
         ],
         "right": 2,
-        "why": "La tipología relaciona continuidad y novedad."
+        "why": "La recepción cristológica se distingue del sentido histórico de Oseas y no elimina la memoria de Israel."
       },
       {
         "q": "¿Qué función tiene la imagen pascual en 1 Cor 5?",
@@ -1889,14 +1889,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La lectura canónica identifica continuidad de temas sin declarar dependencia directa de cada palabra. El alumno distingue promesa, misión profética y recepción apostólica. Una argumentación válida señala texto, vínculo, contexto, interpretación y límite."
       },
       {
-        "q": "¿Qué fundamenta una conexión canónica?",
+        "q": "¿Qué cautela requiere identificar al siervo de Is 49?",
         "choices": [
-          "Una coincidencia imaginada sin referencia.",
-          "La eliminación del sentido original.",
-          "Motivos o citas identificables y contextos comparados."
+          "Dar por supuesto un único sentido histórico sin estudiar el oráculo.",
+          "Omitir el contexto y partir solamente de Hechos.",
+          "Reconocer su contexto de restauración y las diversas interpretaciones de su identidad."
         ],
         "right": 2,
-        "why": "La argumentación debe mostrar evidencia textual."
+        "why": "Is 49 relaciona la restauración de Israel y la luz de las naciones; su recepción posterior no sustituye el estudio del contexto."
       },
       {
         "q": "¿Qué distingue las dos recepciones apostólicas?",
@@ -1986,14 +1986,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La síntesis del curso reconoce estudio serio, fe y humildad. La diversidad bíblica permite aprender y corregir interpretaciones, sin uniformar historia. La enseñanza tiene consecuencias en la vida y el diálogo con otros."
       },
       {
-        "q": "¿Qué actitud sintetiza el método?",
+        "q": "¿Qué pide Sant 1,22 al lector de la Escritura?",
         "choices": [
-          "Escuchar, fundamentar, reconocer límites y responder con la vida.",
-          "Afirmar con certeza todas las hipótesis.",
-          "Interpretar sin consultar los textos."
+          "Vincular la escucha con una respuesta concreta en la vida.",
+          "Reemplazar el estudio por afirmaciones sin lectura.",
+          "Declarar innecesaria la responsabilidad personal."
         ],
         "right": 0,
-        "why": "La formación une estudio riguroso y responsabilidad."
+        "why": "La escucha y realización de la palabra son inseparables; la aplicación debe ser responsable."
       },
       {
         "q": "¿Qué enseña la doxología de Romanos?",
@@ -2063,7 +2063,7 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Planificar la evidencia",
-        "Hch 17,11 presenta la actitud de examinar las Escrituras; Lc 1,1-4 muestra el propósito de transmitir un relato fundamentado. Para este trabajo, registrá la edición bíblica integrada, referencias de los paralelos y al menos dos recursos fiables que puedas identificar. Distingui una observación textual de una hipótesis histórica. Si el pasaje requiere una fuente a la que no tenés acceso, formulá un límite en lugar de aparentar haberla consultado."
+        "Hch 17,11 presenta la actitud de examinar las Escrituras; Lc 1,1-4 muestra el propósito de transmitir un relato fundamentado. Para este trabajo, registrá la edición bíblica integrada, referencias de los paralelos y al menos dos recursos fiables que puedas identificar. Distinguí una observación textual de una hipótesis histórica. Si el pasaje requiere una fuente a la que no tenés acceso, formulá un límite en lugar de aparentar haberla consultado."
       ],
       [
         "Explicación del pasaje",
@@ -2370,14 +2370,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Una conexión bíblica se clasifica como cita, alusión, correspondencia temática o tipología según evidencia. Se explican primero ambos textos por separado. El Nuevo Testamento puede recibir otro pasaje desde Cristo sin borrar su valor previo."
       },
       {
-        "q": "¿Qué hace sólida una conexión entre textos?",
+        "q": "¿Qué distingue una relación temática de una cita explícita?",
         "choices": [
-          "Una semejanza sin referencia.",
-          "Identificar evidencia textual y explicar el sentido en ambos contextos.",
-          "Afirmar que todos los textos antiguos predicen literalmente a Jesús."
+          "Reproduce siempre palabras identificables de un texto anterior.",
+          "Comparte una cuestión sin demostrar necesariamente dependencia literaria.",
+          "Prueba automáticamente que el segundo autor leyó el primero."
         ],
         "right": 1,
-        "why": "Una comparación debe justificar qué relación establece."
+        "why": "La clasificación depende de la evidencia: una semejanza temática no basta para establecer una cita."
       },
       {
         "q": "¿Qué debe reconocerse según Rom 11?",
@@ -2467,14 +2467,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La interpretación católica considera intención, género, unidad, tradición y coherencia de la fe. El proyecto debe distinguir sentido histórico, recepción cristiana y propuesta pastoral. Los juicios sobre otras confesiones se formulan con respeto y fuentes."
       },
       {
-        "q": "¿Qué no debe confundirse?",
+        "q": "¿Qué doble atención pide Dei Verbum 12 al interpretar?",
         "choices": [
-          "La fe con toda investigación.",
-          "La interpretación con el discernimiento.",
-          "El sentido histórico del texto, la recepción doctrinal y la aplicación propuesta."
+          "Solamente una conclusión pastoral sin analizar el texto.",
+          "Solamente datos históricos, excluyendo toda lectura en la fe.",
+          "Género y contexto históricos, junto con unidad de la Escritura, tradición y analogía de la fe."
         ],
         "right": 2,
-        "why": "Son niveles relacionados que requieren afirmaciones diferenciadas."
+        "why": "El documento integra la investigación de la intención de los autores y la lectura en el horizonte de la fe eclesial."
       },
       {
         "q": "¿Qué criterio protege una aplicación pastoral?",
@@ -2564,14 +2564,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "El trabajo final requiere introducción con pregunta, análisis, conexiones, conclusión y bibliografía. Cada cita debe tener referencia; hipótesis y desacuerdos se señalan. Revisar implica comprobar que la conclusión responde a la pregunta y es proporcional a las pruebas."
       },
       {
-        "q": "¿Qué organiza la revisión académica?",
+        "q": "¿Cómo debe distinguirse una paráfrasis de una cita textual?",
         "choices": [
-          "Comprobar que la tesis responde a la pregunta con evidencia citada.",
-          "Agregar referencias que no se consultaron.",
-          "Mantener afirmaciones aunque el texto las contradiga."
+          "Señalando cuándo se expresa una idea con palabras propias y cuándo se reproducen palabras verificadas.",
+          "Atribuyendo al autor literalmente cualquier frase aproximada.",
+          "Quitando todas las referencias al resumir una fuente."
         ],
         "right": 0,
-        "why": "La revisión contrasta tesis, fuentes y conclusiones."
+        "why": "La transparencia académica exige distinguir palabras propias de palabras citadas, con referencias comprobables."
       },
       {
         "q": "¿Qué datos requiere una cita bibliográfica?",
@@ -2657,14 +2657,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Presentar el trabajo supone comunicar una tesis y evidencias con claridad, escuchar observaciones y reconocer límites. La autoevaluación comprueba el proceso; las preguntas abiertas favorecen reflexión, no una calificación inventada. La formación continúa mediante lectura, comunidad y vida."
       },
       {
-        "q": "¿Qué diferencia la autoevaluación de la acreditación?",
+        "q": "¿Qué debe permitir una presentación final rigurosa?",
         "choices": [
-          "Ambas equivalen a un título automático.",
-          "La autoevaluación guía la revisión personal; una acreditación exige una autoridad y criterios oficiales.",
-          "Un cuestionario puede acreditar por sí solo una formación eclesiástica."
+          "Que el expositor evite mencionar sus fuentes.",
+          "Que otra persona siga el argumento, consulte la evidencia y reconozca los límites.",
+          "Que las preguntas abiertas se presenten como respuestas definitivas."
         ],
         "right": 1,
-        "why": "El itinerario ofrece formación y comprobación de comprensión, no titulación oficial."
+        "why": "La claridad de pregunta, fuentes, interpretación y conclusión permite compartir y revisar el trabajo sin pretender una acreditación."
       },
       {
         "q": "¿Qué caracteriza una conclusión responsable del trabajo?",

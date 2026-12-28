@@ -822,14 +822,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La economía agraria y la estructura familiar hacen comprensible la sorpresa. La parábola de los trabajadores no establece un régimen laboral moderno, y la del padre no niega consecuencias de las decisiones. Ambas cuestionan una lógica que reduce la gracia a mérito calculado."
       },
       {
-        "q": "¿Qué problema cuestiona Mt 20?",
+        "q": "¿Por qué la contratación diaria importa para entender Mt 20?",
         "choices": [
-          "La reducción de la gracia del Reino a una lógica de comparación y mérito.",
-          "La necesidad de remunerar justamente a trabajadores reales.",
-          "La existencia de tareas agrícolas."
+          "Ayuda a reconocer la incertidumbre de quienes necesitan encontrar trabajo.",
+          "Convierte la parábola en una normativa salarial universal.",
+          "Vuelve irrelevante la reacción de los jornaleros."
         ],
         "right": 0,
-        "why": "El conflicto figurado permite discernir la gratuidad sin derogar obligaciones laborales."
+        "why": "El mundo rural del relato permite comprender las expectativas y el conflicto, sin convertir el relato del Reino en legislación laboral."
       },
       {
         "q": "¿Qué vincula al hijo mayor con los trabajadores que reclaman?",
@@ -1608,14 +1608,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "El relato presenta diálogo, no solo intervención unilateral."
       },
       {
-        "q": "¿Qué significa sēmeion en Juan?",
+        "q": "¿Cómo se manifiesta la compasión de Jesús en Mc 6,34?",
         "choices": [
-          "Un signo que remite a la identidad y misión de Jesús.",
-          "Una técnica para garantizar curaciones.",
-          "Un espectáculo sin significado."
+          "En acciones de enseñanza y cuidado ante una multitud necesitada.",
+          "En una emoción que evita todo compromiso.",
+          "En el rechazo de quienes no tienen pastor."
         ],
         "right": 0,
-        "why": "El signo orienta la comprensión de la gloria de Jesús."
+        "why": "La imagen de las ovejas sin pastor expresa necesidad y la compasión se traduce en enseñanza y cuidado."
       }
     ],
     "sources": [
@@ -2277,14 +2277,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Christós significa ungido, relacionado con mashíaj. Kyrios significa señor según contexto y se usa en la confesión cristiana con densidad teológica. Hijo del hombre tiene usos diversos y en ciertos contextos evoca Daniel 7. No son etiquetas intercambiables."
       },
       {
-        "q": "¿Qué significa Christós?",
+        "q": "¿Cómo debe estudiarse la expresión Hijo del hombre en los Evangelios?",
         "choices": [
-          "Ungido, término griego correspondiente al título Mesías.",
-          "Un apellido familiar de Jesús.",
-          "Un cargo administrativo romano."
+          "Considerando sus diversos usos en autoridad, sufrimiento y venida gloriosa.",
+          "Tomando cada aparición como un título con función idéntica.",
+          "Reduciéndola a una descripción exclusiva de la genealogía."
         ],
         "right": 0,
-        "why": "El título remite a tradiciones bíblicas de unción."
+        "why": "Los contextos narrativos y el trasfondo de Dn 7 permiten distinguir funciones de una expresión con diversos matices."
       },
       {
         "q": "¿Qué distingue Jn 20,28?",
@@ -2568,14 +2568,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "El seguimiento tiene dimensión de relación y entrega. La expresión tomar la cruz se lee en su marco de conflicto y fidelidad; no exige soportar abusos ni buscar daño. El discípulo responde libremente y recibe una comunidad."
       },
       {
-        "q": "¿Qué no significa tomar la cruz?",
+        "q": "¿Qué relación establece Mt 16 entre seguimiento y ganancia?",
         "choices": [
-          "Buscar el daño o tolerar violencia como obligación religiosa.",
-          "Permanecer fiel ante dificultades inevitables.",
-          "Revisar prioridades ante el Evangelio."
+          "Invita a considerar el valor de la vida más allá de la ganancia.",
+          "Identifica la riqueza con la fidelidad al Evangelio.",
+          "Presenta el daño como bien que debe buscarse."
         ],
         "right": 0,
-        "why": "El significado se relaciona con el camino de Cristo, no con la idealización del daño."
+        "why": "El contraste entre ganar y perder permite comprender la exigencia del seguimiento sin negar la dignidad personal."
       },
       {
         "q": "¿Qué aporta Juan a la comparación?",

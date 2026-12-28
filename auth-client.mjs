@@ -45,18 +45,27 @@ async function api(method,body){
   if(!response.ok&&response.status!==409){const error=new Error(data.error||'No se pudo conectar a la nube');error.status=response.status;throw error;}
   return {data,conflict:response.status===409};
 }
+const localSaved=()=>app.isLocalSaved();
+function offlineText(){return localSaved()?'Sin conexión · guardado en este dispositivo':'Sin conexión y sin guardado local. Descargá una copia antes de cerrar.';}
+function syncFailureText(){return localSaved()?'No se pudo sincronizar. Los avances quedan guardados en este dispositivo.':'No se pudo guardar ni sincronizar. Descargá una copia antes de cerrar.';}
 function reportIssue(error){
-  if(error?.status===401){clearAccount();logout().catch(()=>{});showMode('login');message('Tu sesión venció. Volvé a iniciar sesión; los cambios locales se conservaron.',true);return;}
+  if(error?.status===401){if(dirty&&!localSaved()){status('Tu sesión venció y hay avances sin guardar. Descargá una copia antes de cerrar sesión.',true,true);return;}clearAccount();logout().catch(()=>{});showMode('login');message('Tu sesión venció. Volvé a iniciar sesión; los cambios locales se conservaron.',true);return;}
   if(error?.status===413){status('Tu copia supera el tamaño admitido. Descargala desde Mi cuenta.',true,false);return;}
-  status(navigator.onLine?'No se pudo sincronizar. Los avances quedan guardados en este dispositivo.':'Sin conexión · guardado en este dispositivo',true,true);
+  status(navigator.onLine?syncFailureText():offlineText(),true,true);
 }
 function showConflict(remote){
-  conflict=remote;status('Hay cambios de otra sesión. Elegí qué versión conservar.',true,true);
+  conflict=remote;
+  const hasRemote=!!remote.snapshot;
+  $('conflictTitle').textContent=hasRemote?'Hay dos versiones de tus avances':'Falta el respaldo en la nube';
+  $('conflictMessage').textContent=hasRemote?'Otra sesión modificó el progreso. Elegí qué versión conservar. Descargá una copia antes de reemplazarla.':'Hay avances en esta sesión, pero el respaldo remoto no está disponible. Podés volver a guardarlos en la nube o decidir más tarde.';
+  $('conflictCloud').hidden=!hasRemote;
+  $('conflictLocal').textContent=hasRemote?'Guardar mi versión local':'Restaurar mi respaldo en la nube';
+  status(hasRemote?'Hay cambios de otra sesión. Elegí qué versión conservar.':'Falta el respaldo remoto. Confirmá si querés restaurarlo.',true,true);
   if(!conflictDialog.open)conflictDialog.showModal();
 }
 function schedule(){
   clearTimeout(timer);if(!session||conflict||savingDisabled)return;
-  status(navigator.onLine?'Guardando cambios…':'Sin conexión · guardado en este dispositivo',!navigator.onLine,!navigator.onLine);
+  status(navigator.onLine?(localSaved()?'Guardando cambios…':'Sin guardado local · sincronización pendiente') :offlineText(),!navigator.onLine||!localSaved(),!navigator.onLine);
   if(navigator.onLine)timer=setTimeout(()=>syncNow(),1800);
 }
 function receive(snapshot){app.replace(snapshot);loadedLocal=true;}
@@ -68,8 +77,7 @@ async function initializeCloud(epoch){
     const remoteRevision=data.revision;
     if(dirty&&revision!==remoteRevision){
       if(remoteRevision===0&&revision===0){/* first write */}
-      else if(data.snapshot){showConflict(data);ready=true;return;}
-      else {status('No se encontró la copia remota. Se conserva la copia local.',true,true);return;}
+      else {showConflict(data);ready=true;return;}
     }
     if(!dirty&&!savingDisabled){
       if(data.snapshot)receive(data.snapshot);
@@ -91,7 +99,7 @@ async function syncNow(){
   if(!session||savingDisabled)return;
   if(conflict){showConflict(conflict);return;}
   if(inflight)return inflight;
-  if(!navigator.onLine){status('Sin conexión · guardado en este dispositivo',true,true);return;}
+  if(!navigator.onLine){status(offlineText(),true,true);return;}
   clearTimeout(timer);
   const epoch=generation, id=session.id;
   const work=async()=>{
@@ -186,7 +194,8 @@ $('accountLegacy').addEventListener('click',()=>{
 $('accountLogout').addEventListener('click',async()=>{
   if(!session)return;
   if(dirty&&navigator.onLine&&!conflict)await syncNow();
-  if(dirty&&!window.confirm('Hay avances pendientes de sincronizar. Se conservarán en este dispositivo para esta cuenta. ¿Cerrar sesión igualmente?'))return;
+  if(dirty&&!localSaved()&&!window.confirm('Hay avances que no se pudieron guardar. Descargá una copia antes de salir. Si cerrás sesión ahora, podrías perderlos. ¿Cerrar sesión igualmente?'))return;
+  if(dirty&&localSaved()&&!window.confirm('Hay avances pendientes de sincronizar. Se conservarán en este dispositivo para esta cuenta. ¿Cerrar sesión igualmente?'))return;
   const button=$('accountLogout');button.disabled=true;
   try{clearAccount();await logout();message('Cerraste sesión.');showMode('login');}
   catch{message('La sesión se cerró en este dispositivo. Volvé a ingresar cuando tengas conexión.');showMode('login');}
@@ -198,11 +207,12 @@ $('conflictCloud').addEventListener('click',()=>{
   receive(conflict.snapshot);revision=conflict.revision;lastSynced=conflict.updatedAt;dirty=false;conflict=null;ready=true;persistMeta();conflictDialog.close();status(syncedText());
 });
 $('conflictLocal').addEventListener('click',()=>{
-  if(!conflict)return;if(!window.confirm('¿Reemplazar la versión de la nube con tu versión de este dispositivo?'))return;
+  if(!conflict)return;if(!window.confirm(conflict.snapshot?'¿Reemplazar la versión de la nube con tu versión de este dispositivo?':'¿Restaurar el respaldo remoto con tus avances actuales?'))return;
   revision=conflict.revision;conflict=null;ready=true;dirty=true;persistMeta();conflictDialog.close();syncNow();
 });
+window.addEventListener('beforeunload',event=>{if(session&&dirty&&!localSaved()){event.preventDefault();event.returnValue='';}});
 window.addEventListener('online',()=>{if(session)syncNow();else if(gate.hidden===false&&form.hidden)startup()});
-window.addEventListener('offline',()=>{if(session)status('Sin conexión · guardado en este dispositivo',true,true)});
+window.addEventListener('offline',()=>{if(session)status(offlineText(),true,true)});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&dirty&&navigator.onLine)syncNow();});
 onAuthChange((event,user)=>{
   if(event==='logout'&&session){clearAccount();showMode('login');message('La sesión se cerró.');}

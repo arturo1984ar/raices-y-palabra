@@ -21,7 +21,7 @@ Despliegue: `npm ci && npm run build`; Netlify aplica las migraciones de `netlif
 
 ## Reconstrucción académica (rama de trabajo)
 
-Estado: 336 de 336 sesiones desarrolladas, sin guías vacías ni materiales de base pendientes. Todas cuentan con la edición bíblica católica completa integrada. La unidad 48 incluye un trabajo integrador formativo sin nota automática ni certificación oficial. Pendiente: revisión editorial y contraste de referencias, pruebas reales de funcionamiento, y autorización final de despliegue. No publicar ni fusionar en `main` hasta revisar las referencias y verificar registro, sincronización, caché, navegación, construcción completa y autorización final. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.
+Estado: 336 de 336 sesiones desarrolladas, sin guías vacías ni materiales de base pendientes. Todas cuentan con la edición bíblica católica completa integrada. La unidad 48 incluye un trabajo integrador formativo de siete apartados editables dentro de la aplicación, con guardado y copia, sin nota automática ni certificación oficial. Las comprobaciones automatizadas y el control de calidad se documentan en [QUALITY-REVIEW.md](QUALITY-REVIEW.md). Ejecutar `npm run check` para probar y construir la distribución completa. Pendiente: revisión editorial y contraste de referencias, pruebas reales de funcionamiento, y autorización final de despliegue. No publicar ni fusionar en `main` hasta revisar las referencias y verificar registro, sincronización, caché, navegación, construcción completa y autorización final. Las lecturas seleccionadas requieren revisión editorial y contraste de las referencias antes de publicación.
 
 
 ## Biblia integrada (edición histórica)

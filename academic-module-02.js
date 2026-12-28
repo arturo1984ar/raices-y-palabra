@@ -2246,14 +2246,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "José interpreta retrospectivamente lo sufrido. Gn 50,20 distingue mala intención humana y posibilidad de bien en la providencia. Hebreos selecciona su memoria del éxodo futuro como signo de fe. No afirma que el daño fuera moralmente bueno o que toda víctima deba aceptar una explicación inmediata."
       },
       {
-        "q": "¿Qué contrasta Gn 50,20?",
+        "q": "¿Cómo enlaza la historia de José Génesis con Éxodo?",
         "choices": [
-          "La intención dañina de los hermanos con la acción de Dios orientada a preservar vida.",
-          "Dos actos buenos idénticos.",
-          "La providencia y la inexistencia de libertad."
+          "Explica narrativamente la instalación de la familia de Jacob en Egipto.",
+          "Narra ya la salida de Israel bajo Moisés.",
+          "Demuestra por sí sola la identidad de un faraón concreto."
         ],
         "right": 0,
-        "why": "La estructura del versículo distingue el mal pretendido por los hermanos del bien al que Dios orienta la historia."
+        "why": "Gn 37–50 lleva a la familia a Egipto y prepara el escenario narrativo del libro de Éxodo; no establece por sí mismo una fecha histórica."
       },
       {
         "q": "¿Qué horizonte retoma Heb 11,22 al mencionar a José?",

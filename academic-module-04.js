@@ -887,14 +887,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "Mashíaj significa ungido; la unción puede referirse a rey o sacerdote según contexto. La promesa davídica habla de casa y continuidad. El título mesiánico posterior desarrolla esa esperanza sin convertir cada rey en el Mesías definitivo."
       },
       {
-        "q": "¿Qué significa mashíaj en su contexto lingüístico básico?",
+        "q": "¿Qué responsabilidad implica la unción de David en 1 Sam 16?",
         "choices": [
-          "Nombre propio exclusivo de David en todos los textos.",
-          "Una categoría política moderna.",
-          "Ungido, consagrado para una función."
+          "La posibilidad de gobernar sin criterio moral.",
+          "La desaparición de toda responsabilidad personal.",
+          "La elección para una misión que no garantiza infalibilidad moral."
         ],
         "right": 2,
-        "why": "El término se usa en contextos diversos y debe interpretarse en cada pasaje."
+        "why": "La unción caracteriza al elegido y su misión, pero los relatos posteriores someten sus decisiones a discernimiento."
       },
       {
         "q": "¿Qué aporta el lamento de Sal 89?",
@@ -1077,14 +1077,14 @@ Object.assign(window.RaicesAcademic.lessons, {
         "why": "La elección de David no justifica sus acciones. La palabra profética confronta la violencia y el abuso de autoridad. La metáfora de la oveja permite que el rey descubra su responsabilidad; el perdón no elimina consecuencias ni deber de justicia."
       },
       {
-        "q": "¿Qué implica la intervención de Natán?",
+        "q": "¿Qué dimensión de 2 Sam 11 resulta esencial al estudiar el poder?",
         "choices": [
-          "La autoridad del rey impide toda crítica.",
-          "El gobernante debe responder ante un criterio moral que no controla.",
-          "La promesa divina autoriza cualquier conducta."
+          "La idea de que la posición de David vuelve bueno su comportamiento.",
+          "La desigualdad entre el rey y las personas afectadas por su conducta.",
+          "La ausencia de consecuencias para Betsabé y Urías."
         ],
         "right": 1,
-        "why": "La parábola permite confrontar al rey con su responsabilidad."
+        "why": "La narración exige atender a las personas afectadas y a cómo la autoridad puede utilizarse indebidamente."
       },
       {
         "q": "¿Qué diferencia existe entre reconocimiento y reparación?",
