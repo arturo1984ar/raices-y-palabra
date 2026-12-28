@@ -79,7 +79,7 @@ test('concordancias verificadas de versificación y variantes textuales',()=>{
   assert.ok(nazareth.indexOf('Habiendo ido á Nazareth')>nazareth.indexOf('<details'));
   assert.ok(nazareth.indexOf('el dia de la retribucion')>nazareth.indexOf('<details'));
   assert.equal((nazareth.split('<details')[0].match(/class="bible-verse"/g)||[]).length,6);
-  assert.match(reader.passageHTML('Lc 4,19',corpus),/<details[^>]*><summary>Comparar las ediciones de este pasaje/);
+  assert.match(reader.passageHTML('Lc 4,19',corpus),/<details[^>]*><summary>Ver texto original de Torres Amat/);
   assert.match(reader.passageHTML('Mc 16,9–11',corpus),/Final largo de Marcos/);
   for(const [key,l] of Object.entries(course.lessons))for(const [ref] of l.readings)for(const p of reader.parse(ref).passages)for(const row of reader.resolve(p,corpus)){
     if(p.ranges&&!row.checked&&p.book!=='PSA'&&p.book!=='JOL'){
@@ -199,4 +199,72 @@ test('lecturas de los expedientes históricos: referencias y concordancias intac
   }
  }
  assert.equal(groups,47);assert.equal(blocks,83);
+});
+
+
+test('adaptación editorial: distingue texto principal, original y traducción propia',()=>{
+ const text=reader.passageHTML('Lucas 24,25-27.44-49',corpus);
+ const primary=text.split('<details')[0];
+ assert.match(primary,/Moisés/);
+ assert.match(primary,/Jerusalén/);
+ assert.match(primary,/Cristo/);
+ assert.match(primary,/Les dijo en seguida/);
+ assert.match(primary,/aún con vosotros/);
+ assert.equal((primary.match(/Moisés/g)||[]).length,2);
+ assert.doesNotMatch(primary,/Moysés|Jerusalem|Christo|Díjoles/);
+ assert.match(text.split('<details')[1],/Moysés/);
+ assert.match(text.split('<details')[1],/Jerusalem/);
+ assert.equal((primary.match(/class="bible-verse"/g)||[]).length,9);
+ for(const ref of ['Is 61,1–2','Is 58,6','Lv 25,8–12','Mt 5,1–12','Jdt 8','Sab 2,12–20','1 Mac 2,42–48','Ap 21,1–4']){
+  const html=reader.passageHTML(ref,corpus);
+  assert.match(html,/Torres Amat · escritura actualizada/,ref);
+  assert.match(html,/<details class="bible-context"><summary>Ver texto original de Torres Amat/,ref);
+  assert.doesNotMatch(html.split('<details')[0],/Moysés|Jerusalem|Israél|Christo|synagoga/,ref);
+ }
+ assert.equal(reader.modernize('Mas él dijo que el hombre es sabio y que hacia el este hay paz.'),'Mas él dijo que el hombre es sabio y que hacia el este hay paz.');
+ assert.equal(reader.modernize('La tierra empero estaba informe y vacía, y las tinieblas cubrian la superficie.'),'La tierra empero estaba informe y vacía, y las tinieblas cubrían la superficie.');
+ assert.equal(reader.modernize('Díjoles: fué Moysés á Jerusalem, y vió á Jesus.'),'Les dijo: fue Moisés a Jerusalén, y vio a Jesús.');
+ assert.equal(reader.modernize('No sembrareis ni segareis.'),'No sembraréis ni segaréis.');
+ assert.match(reader.studyEditionDetails(),/<summary>Ediciones y referencias bíblicas<\/summary>/);
+});
+test('aplicación del criterio al corpus íntegro sin modificar los datos de origen',()=>{
+ let books=0,total=0,changed=0;
+ for(const chapters of Object.values(corpus.text)){
+  let edited=0;
+  for(const verses of Object.values(chapters))for(const original of Object.values(verses)){
+   total++;
+   const revised=reader.modernize(original);
+   assert.ok(revised.trim());
+   assert.doesNotMatch(revised,/\b(?:Moysés|Jerusalem|Israél|Christo|synagoga)\b/i);
+   assert.equal(reader.modernize(revised),revised);
+   if(revised!==original){changed++;edited++}
+  }
+  if(edited)books++;
+ }
+ assert.equal(total,35807);
+ assert.equal(books,73);
+ assert.ok(changed>28000);
+ assert.match(corpus.text.LUK[24][27],/Moysés/);
+});
+test('todas las lecturas asignadas muestran la escritura actualizada y la comparación cerrada',()=>{
+ const refs=[...Object.values(course.lessons).flatMap(l=>l.readings.map(r=>r[0])), 'Lucas 4,16–21','Isaías 61,1–2','Isaías 58,6','Levítico 25,8–12','Lucas 24,25–27.44–49'];
+ assert.equal(refs.length,658);
+ let assessed=0;
+ for(const ref of refs){
+  const parsed=reader.parse(ref);
+  for(const p of parsed.passages)for(const row of reader.resolve(p,corpus)){
+   assert.ok(!row.missing&&!row.context&&row.selected.length,ref);
+   for(const [n,original] of row.selected){
+    assert.ok(reader.modernize(original).length,ref+' v.'+n);
+   }
+  }
+  if(parsed.passages.length){
+   const html=reader.passageHTML(ref,corpus);
+   assert.ok(html.includes('escritura actualizada')||html.includes('Lectura en español actual'),ref);
+   assert.match(html,/<details class="bible-context"><summary>(?:Ver texto original|Comparar con la Biblia histórica)/,ref);
+   assert.doesNotMatch(html,/<details[^>]*\sopen(?:\s|=|>)/,ref);
+   assessed++;
+  }
+ }
+ assert.ok(assessed>=640);
 });

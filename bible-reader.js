@@ -9,7 +9,7 @@ const names=Object.fromEntries(bookRows.map(([code,name])=>[code,name]));
 const html=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const attribution='Félix Torres Amat, La Sagrada Biblia, Barcelona, Montaner y Simón (1883–1884). Transcripción digital Emendatio, CC0 1.0.';
 const source='https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/';
-const note='Esta edición histórica se basa en la Vulgata y conserva su propia numeración, agrupación y variantes textuales. Indicamos las concordancias cotejadas con ediciones modernas; si la correspondencia exacta no es segura presentamos el capítulo íntegro. Conservamos la ortografía original.';
+const note='Las lecturas muestran una adaptación editorial de Torres Amat: se actualizan grafías, tildes y algunas construcciones antiguas sin sustituir la traducción. El original se conserva para comparar. Algunas sesiones incluyen traducciones de estudio propias, identificadas expresamente. La numeración de Torres Amat puede diferir de otras Biblias.';
 let corpusPromise;
 function parse(ref){
  const result=[],other=[];let book=null;
@@ -291,7 +291,64 @@ function resolve(p,corpus){
   return {ch,p,verses,selected:complete?verses:selected,context:complete};
  });
 }
-function verseText(verses){return verses.map(([n,t])=>'<p class="bible-verse"><sup>'+n+'</sup> '+html(t)+'</p>').join('');}
+// Adaptación editorial conservadora del castellano histórico. Solo reglas
+// declaradas y comprobables; no inferir tildes ambiguas (mas/más, el/él,
+// sabia/sabía, seria/sería, hacia/hacía), ni reescribir la teología.
+const orthography = new Map();
+function mapWords(pairs){
+ for(const pair of pairs.trim().split(/\s*;\s*/)){
+  if(!pair)continue;
+  const [before,after]=pair.split('=');
+  if(!after)throw Error('Regla editorial incompleta: '+pair);
+  if(before!==after)orthography.set(before,after);
+ }
+}
+mapWords(`á=a; é=e; ó=o; ú=u; tí=ti; fué=fue; fuí=fui; vió=vio; dió=dio; fé=fe; pié=pie; vé=ve; dén=den; sér=ser; és=es; hé=he; há=ha; én=en; fuése=fuese; fuésemos=fuésemos; hácia=hacia; miéntras=mientras; léjos=lejos; perpétuo=perpetuo; perpétua=perpetua; perpétuos=perpetuos; perpétuas=perpetuas; órden=orden; sábio=sabio; sábia=sabia; sábios=sabios; sábias=sabias; díme=dime; díle=dile; díles=diles; estáte=estate; véte=vete; véa=vea; pués=pues; pára=para; ántes=antes; 
+ dia=día; dias=días; tambien=también; despues=después; segun=según; corazon=corazón; corazones=corazones; razon=razón; razones=razones; perdon=perdón; varon=varón; varones=varones; comun=común; ningun=ningún; algun=algún; jamas=jamás; ademas=además; detras=detrás; atras=atrás; quizas=quizás; recien=recién; sermon=sermón; cañon=cañón; leon=león; ladron=ladrón; ladrones=ladrones; raton=ratón; monton=montón; rincon=rincón; balcon=balcón; carbon=carbón; baston=bastón; aguijon=aguijón; algodon=algodón; boton=botón; buzon=buzón; torreon=torreón; peon=peón; jabon=jabón; tapon=tapón; reunion=reunión; union=unión; opinion=opinión; religion=religión; region=región; legión=legión; legion=legión; guion=guion; millon=millón; peñasco=peñasco; sazon=sazón; melon=melón; reves=revés; interes=interés; frances=francés; ingles=inglés; japones=japonés; portugues=portugués; cortés=cortés; raiz=raíz; raices=raíces; rios=ríos; oir=oír; oido=oído; oidos=oídos; caido=caído; caidos=caídos; caida=caída; caidas=caídas; atraido=atraído; distraido=distraído; leido=leído; leidos=leídos; creido=creído; creidos=creídos; poseido=poseído; poseidos=poseídos; poseida=poseída; constituido=constituido; destruido=destruido; construido=construido; reir=reír; sonreir=sonreír; freir=freír; oiais=oíais; oisteis=oísteis; oiste=oíste; reiste=reíste; reisteis=reísteis; pais=país; paises=países; maiz=maíz; baul=baúl; ataud=ataúd; laud=laúd; tahur=tahúr; tahures=tahúres; ataudes=ataúdes; buho=búho; buhos=búhos; grua=grúa; gruas=grúas;  
+ israel=israel; israél=israel; moysés=moisés; moyses=moisés; moises=moisés; jesus=jesús; christo=cristo; christos=cristos; antechristo=anticristo; jerusalem=jerusalén; jerusalen=jerusalén; nazareth=nazaret; egypto=egipto; egypcio=egipcio; egypcios=egipcios; egypcia=egipcia; egypcias=egipcias; egypciaca=egipciaca; babylonia=babilonia; babylonio=babilonio; babylonios=babilonios; assyria=asiria; assyrio=asirio; assyrios=asirios; syria=siria; syro=sirio; syros=sirios; syra=siria; syrophenicia=sirofenicia; ethiopia=etiopía; ethiope=etíope; ethiopes=etíopes; galiléa=galilea; galiléo=galileo; galiléos=galileos; sion=sión; madian=madián; abraham=abraham; mathéo=mateo; bartholomé=bartolomé; thessalonicenses=tesalonicenses; gólgotha=gólgota; phariséo=fariseo; phariséos=fariseos; phariseo=fariseo; phariseos=fariseos; sadducéo=saduceo; sadducéos=saduceos; philisthéo=filisteo; philisthéos=filisteos; chaldéo=caldeo; chaldéos=caldeos; chananéo=cananeo; chananéos=cananeos; amorrhéo=amorreo; amorrhéos=amorreos; jebuséo=jebuseo; jebuséos=jebuseos; iduméo=idumeo; iduméos=idumeos;
+ synagoga=sinagoga; synagogas=sinagogas; synedrio=sinedrio; synonymo=sinónimo; ázymo=ázimo; ázymos=ázimos; hydria=hidria; hydrias=hidrias; myrrha=mirra; myrra=mirra; mysterio=misterio; mysterios=misterios; prophéta=profeta; prophetas=profetas; prophetico=profético; prophetica=profética`);
+// Imperfectos, condicionales e hiatos con acento inequívoco. Cada raíz fue
+// elegida de entre las grafías atestiguadas; no se tocan los homógrafos.
+const hiatusStems=`d hab ten dec pod ven deb quer ve sal parec viv tra sub o ofrec segu volv vend cubr prosegu cab padec reñ resplandec resarc escrib serv pon pose yac sol conoc com habr har conduc persegu asist ca hu sent extend corr beb tem dirig acud descend desped ard merec conven ped correspond consum aborrec her vest mov pertenec respond conten percib tendr dorm reprend nac crec divid manten favorec bendec aflig atrev suced opon resid presid defend ceñ discurr ascend cre prorump le permanec esparc bat sufr exist resplandec deshac instru circu imped entend distribu aparec cog mor refer combat consist repet dispon met tañ añad descubr permit multiplicar proteg repart admit pretend propon establec persuad compadec impon recib resist profer romp complac recog entreten vert resarc exced derret venc acomet compon preced reduc oprim engr disolv abr atend ced carec prend ejerc difund urg exig tej sosten deten emprend encubr infund conced exclu convert herv perd rug envolv amanec desfallec circunscrib revest produc gem par perec revolv constru embellec introduc ac og abat prevalec recorr adquir distingu expel apercib fortalec concurr prohib redargü predec cumpl re fre sonre prove retra corromp remov plañ insist pac ung anunci enqu transf cr gu f porf conf desv env`.split(/\s+/);
+// Evitar raíces demasiado genéricas o que producen palabras ambiguas.
+const safeHiatusStems=hiatusStems.filter(x=>!['ac','og','transf','enqu','anunci','v','multiplicar','f','par'].includes(x));
+for(const stem of safeHiatusStems)for(const [a,b] of [['ia','ía'],['ias','ías'],['ian','ían'],['iais','íais']])if(!orthography.has(stem+a))orthography.set(stem+a,stem+b);
+for(const stem of ['sab','hac','ser'])for(const [a,b] of [['ian','ían'],['iais','íais']])orthography.set(stem+a,stem+b);
+for(const stem of ['dar','har','dir','podr','habr','tendr','vendr','querr','saldr','cabr','pondr','valdr','oir','deber','estar','entrar','volver','seguir','recibir','subir','morir','comer','beber','conocer','destruir','vivir','amar','hablar','decir','cumplir','llegar','servir','llevar','pasar','hacer','dejar','guardar','tomar','responder','pedir','reinar','esperar','salvar','castigar','ver','ir','sufrir','recobrar','alcanzar','enseñar','repartir','sostener','reconocer','obtener','convertir','conceder','leer','escribir'])for(const [a,b] of [['ia','ía'],['ias','ías'],['ian','ían'],['iais','íais']]){
+ if(!orthography.has(stem+a))orthography.set(stem+a,stem+b);
+}
+// Los presentes siguientes se han comprobado por forma completa, en lugar
+// de aplicar una regla a todos los -eis (que afectaría a tiempos verbales).
+for(const w of `habeis teneis sabeis haceis quereis debeis creeis conoceis podeis temeis recibireis ofreceis valeis entendeis pretendeis traeis manteneis poneis volveis respondeis comprendeis exigis procedis comeis bebeis permaneceis aborreceis ejerceis prometeis deteneis deshaceis absolveis meteis pareceis naceis rompeis perteneceis poseeis vendeis obedeceis cogeis mordeis roeis complaceis dejeis esteis andeis lleveis toqueis guardeis penseis ameis lloreis quiteis abandoneis halleis separeis observeis aparteis habiteis pareis echeis entregueis mireis escucheis paseis repareis encontreis derrameis entreis rogueis trabajeis murmureis arranqueis tomeis useis alzareis hableis canseis conturbeis ayuneis imiteis provoqueis practiqueis juzgueis turbeis ignoreis trateis irriteis extrañeis hospedeis mancheis necesiteis desconsoleis conserveis alimenteis probeis rasgueis enseñeis formeis desvieis consulteis moreis arranqueis llameis salveis libreis corteis intimideis amedrenteis extermineis alejeis pegareis abuseis descuideis calmeis condeneis publiqueis holleis celebreis maltrateis amilaneis empeñeis espereis trazareis acabeis desespereis sembreis pronuncieis dudeis perdoneis escaseeis mateis reposeis cuideis confieis afecteis acongojeis arregleis eviteis compreis deseareis vedeis senteis confirmeis escandaliceis acordeis asusteis sosegueis vengueis busqueis glorifiqueis ayudeis ganeis comuniqueis reconcilieis inquieteis alcanceis persevereis gusteis acogeis ameis `.split(/\s+/))if(w.endsWith('eis')&&!w.endsWith('reis')&&w.length>3)orthography.set(w,w.slice(0,-3)+'éis');
+for(const w of `estais querais seais temais tengais hagais andais comais hayais podais vengais pensais sepais buscais vayais amais creais habitais ofrezcais deseais entrais conozcais veais acabais recibais adorais vivais sigais morais cometais salgais bebais llamais ignorais juzgais caigais escuchais sirvais volvais pongais esperais hallais hablais acordais digais llevais perezcais dejais tentais murais observais poseais entendais edificais aconsejais quedais quitais entregais gozais presentais formais matais perdonais pagais desatais abstengais detengais reconozcais oprimais peleais oigais subais pasais prestais armais endurezcais intentais guardais esforzais alcanzais respondais avergonzais aprendais juntais levantais tomais confiais jurais solazais derramais cazais contaminais echais adornais mostrais fabricais molestais llorais necesitais procedais conservais aguantais marchais quejais amotinais descubrais satisfagais expongais separais ensalzais desalentais añadais cojais cumplais ofendais emprendais cabalgais descifrais perdais prosigais repartais pecais asistais practicais cobrais gimais provocais pretendais disfrutais temblais arrojais defendais reputais empeñais cebais consolais gastais interrumpais ejecutais gobernais gloriais imitais despedazais agregais considerais arrastrais tirais despojais osais dominais encerrais torzais criais sembrais navegais comprendais encanezcais sacais pesais ajustais apellidais empleais apremiais ayunais encontrais hurtais engañais introduzcais aflijais continuais obstinais recelais encubrais saltais retozais sacrificais alimentais apacentais girais portais hollais desollais abominais trastornais adquirais nadais cantais fundais estrujais maquinais hollais despreciais ultrajais saludais orais traspasais cerrais devorais colais tragais limpiais reprobais discurrais exijais prohibais tocais aprobais acusais asustais procurais acariciais apedreais reflexionais sospechais maravillais metais maltratais imaginais rechazais convirtais obedezcais creiais contengais maldigais estimais tolerais agraviais defraudais congregais abandonais tornais destruyais enojais mantengais perseverais mintais leais crezcais entristezcais corrijais obtengais lograis litigais invocais concurrais intercedais`.split(/\s+/))if(w.endsWith('ais')&&w.length>3&&!orthography.has(w))orthography.set(w,w.slice(0,-3)+'áis');
+mapWords(`mio=mío; mios=míos; mia=mía; mias=mías; via=vía; vias=vías; jóven=joven; vírgen=virgen; vírgenes=vírgenes; estátua=estatua; estátuas=estatuas; régia=regia; régias=regias; reflexion=reflexión; cuestion=cuestión; centurion=centurión; septentrion=septentrión; gravámen=gravamen; carácter=carácter; héme=heme; estátua=estatua; rédito=rédito; pharaon=faraón; joseph=josé; saul=saúl; aaron=aarón; salomon=salomón; jordan=jordán; ephraim=efraín; jonathás=jonatán; jonathán=jonatán; benjamin=benjamín; simon=simón; manassés=manasés; ezechias=ezequías; judéa=judea; nabuchodonosor=nabucodonosor; chanaan=canaán; josaphat=josafat; eliséo=eliseo; ruben=rubén; antiocho=antíoco; hebron=hebrón; iduméa=idumea; jerichó=jericó; bethel=betel; tyro=tiro; sichem=siquén; zacharias=zacarías; euphrates=éufrates; gedeon=gedeón; adam=adán; zabulon=zabulón; esther=ester; asaph=asaf; nathán=natán; timothéo=timoteo; ephod=efod; phinées=finees; phelipe=felipe; machabéo=macabeo; machabéos=macabeos; judith=judit; bethlehem=belén; laban=labán; samson=sansón; rachel=raquel; urias=urías; sidon=sidón; nephthalí=neftalí; nephthali=neftalí; cyro=ciro; baruch=baruc; thomás=tomás; martha=marta; ruth=rut; capharnaum=cafarnaún; épheso=éfeso; phenicia=fenicia; thabor=tabor; raphael=rafael; gomorrha=gomorra; bethania=betania; genezareth=genesaret; quereis=queréis; lloreis=lloréis; padeceis=padecéis; contamineis=contaminéis; sereis=seréis; hareis=haréis; vereis=veréis; comereis=comeréis; conocereis=conoceréis; ofrecereis=ofreceréis; tendreis=tendréis; direis=diréis; podreis=podréis; recibireis=recibiréis; habreis=habréis; volvereis=volveréis; poseereis=poseeréis; perecereis=pereceréis; morireis=moriréis; bebereis=beberéis; pidiereis=pidiereis; saldreis=saldréis; vivireis=viviréis; sabreis=sabréis; vendreis=vendréis; servireis=serviréis; pondreis=pondréis; caereis=caeréis; repartireis=repartiréis; oireis=oiréis; entendereis=entenderéis; cogereis=cogeréis; huireis=huiréis; recogereis=recogeréis; padecereis=padeceréis; seguireis=seguiréis; escribireis=escribiréis; conocereis=conoceréis; 
+ traida=traída; traidas=traídas; traido=traído; traidos=traídos; oíd=oíd; oid=oíd; reune=reúne; reunen=reúnen; prohibe=prohíbe; prohiben=prohíben; preveia=preveía; leian=leían; leia=leía; movian=movían; caia=caía; caian=caían; decíase=se decía; acostóse=se acostó; lavóse=se lavó; partióse=se partió; desvióse=se desvió; súpolo=lo supo; metióselos=se los metió; presentábanle=le presentaban`);
+// Formas enclíticas históricas de indicativo: se conserva cada pronombre y
+// tiempo verbal, colocándolos delante del verbo como en el español actual.
+mapWords(`díjole=le dijo; díjoles=les dijo; díjome=me dijo; díjote=te dijo; dijéronle=le dijeron; dijéronles=les dijeron; dícele=le dice; díceles=les dice; dícenle=le dicen; dícenles=les dicen; respondióle=le respondió; respondióles=les respondió; respondiéronle=le respondieron; respondiéronles=les respondieron; replicóle=le replicó; replicóles=les replicó; replicáronle=le replicaron; preguntóle=le preguntó; preguntóles=les preguntó; hablóme=me habló; hablóle=le habló; hablóles=les habló; dióle=le dio; dióles=les dio; dióme=me dio; diósele=se le dio; diéronle=le dieron; diéronles=les dieron; hízole=le hizo; hízolo=lo hizo; hízome=me hizo; hízose=se hizo; hiciéronlo=lo hicieron; volvióse=se volvió; volviéronse=se volvieron; púsose=se puso; púsole=le puso; púsola=la puso; pusiéronle=le pusieron; pusiéronse=se pusieron; fuése=se fue; fuéronse=se fueron; levantóse=se levantó; sentóse=se sentó; hallábase=se hallaba; llamábase=se llamaba; sucedióle=le sucedió; retiróse=se retiró; echóse=se echó; marchóse=se marchó; postróse=se postró; acercóse=se acercó; vióle=le vio; hirióle=le hirió; quedóse=se quedó; vistióse=se vistió; llevóme=me llevó; llevóle=le llevó; llevóse=se llevó; llamóle=le llamó; encaminóse=se encaminó; apoderóse=se apoderó; apoderáronse=se apoderaron; envióle=le envió; condújolos=los condujo; entrególe=le entregó; entrególos=los entregó; entregósele=se le entregó; hallóse=se halló; hallóle=le halló; contóle=le contó; añadióles=les añadió; mandóle=le mandó; secóse=se secó; irritóse=se irritó; juntáronse=se juntaron; dijéronse=se dijeron; paróse=se paró; encendióse=se encendió; estremeciéronse=se estremecieron; suplicóle=le suplicó; ruégote=te ruego; suplícote=te suplico; decíale=le decía; decíales=les decía; dióse=se dio; abrióse=se abrió; entróse=se entró; entregóse=se entregó; cerróse=se cerró`);
+function matchCase(original,replacement){
+ if(original===original.toUpperCase()&&original!==original.toLowerCase())return replacement.toUpperCase();
+ if(original[0]===original[0].toUpperCase())return replacement[0].toUpperCase()+replacement.slice(1);
+ return replacement;
+}
+function modernize(text){
+ return String(text).replace(/\bJesu-Christo\b/gi,w=>matchCase(w,'jesucristo'))
+ .replace(/\bmas bien\b/gi,w=>matchCase(w,'más bien'))
+ .replace(/\bestaba aun con vosotros\b/gi,w=>matchCase(w,'estaba aún con vosotros'))
+ .replace(/\btercero dia\b/gi,w=>matchCase(w,'tercer día'))
+ .replace(/\bno sembrareis ni segareis\b/gi,w=>matchCase(w,'no sembraréis ni segaréis'))
+ .replace(/\p{L}+/gu,word=>{
+  const key=word.toLowerCase();
+  let adjusted=orthography.get(key);
+  // Sustantivos terminados en -ción/-sión: no se extrapola a otros -ion
+  // ni a nombres propios salvo las equivalencias explícitas anteriores.
+  if(adjusted===undefined&&/^[a-záéíóúüñ]+[cs]ion$/.test(key)&&key.length>4)adjusted=key.slice(0,-2)+'ón';
+  return adjusted===undefined?word:matchCase(word,adjusted);
+ });
+}
+function verseText(verses,adapt=false){return verses.map(([n,t])=>'<p class="bible-verse"><sup>'+n+'</sup> '+html(adapt?modernize(t):t)+'</p>').join('');}
+function historicalComparison(verses,extra=''){return '<details class="bible-context"><summary>Ver texto original de Torres Amat (1883–1884)</summary>'+verseText(verses)+extra+'</details>';}
+function studyEditionDetails(){return '<details class="bible-context"><summary>Ediciones y referencias bíblicas</summary><p>'+html(attribution)+'</p><p>'+html(note)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Fuente histórica y licencia</a> · <a href="https://www.vatican.va/archive/ESL0506/_INDEX.HTM" target="_blank" rel="noopener noreferrer">El Libro del Pueblo de Dios</a></p></details>';}
 // Traducción de estudio propia, cotejada con el texto griego de dominio público
 // de Westcott y Hort (1881), no una edición bíblica aprobada ni una cita moderna.
 const lukeNazarethStudy=[
@@ -299,7 +356,7 @@ const lukeNazarethStudy=[
   [17,'Le dieron el rollo del profeta Isaías. Al abrirlo, encontró el pasaje que decía:'],
   [18,'«El Espíritu del Señor está sobre mí, porque me ha ungido para llevar una buena noticia a los pobres. Me ha enviado a anunciar la libertad a los cautivos, la recuperación de la vista a los ciegos y a poner en libertad a los oprimidos,'],
   [19,'a proclamar un año de favor del Señor».'],
-  [20,'Enrolló el rollo, se lo devolvió al ayudante y se sentó. En la sinagoga, todos tenían la mirada fija en él.'],
+  [20,'Volvió a enrollar el escrito, se lo devolvió al ayudante y se sentó. En la sinagoga, todos tenían la mirada fija en él.'],
   [21,'Entonces comenzó a decirles: «Hoy se ha cumplido esta Escritura mientras ustedes la escuchaban».']
 ];
 const lukeNazarethNote='<p>La Biblia de Torres Amat, basada en una antigua edición latina, incluye en estos versículos dos expresiones adicionales: una sobre sanar a quienes tienen el corazón contrito y otra sobre el día de la retribución. No aparecen en el texto griego de Westcott y Hort utilizado para esta lectura. Es una diferencia entre las versiones transmitidas a lo largo de los siglos; no es necesario estudiarla para comprender la misión que Jesús anuncia aquí.</p><p><a href="https://www.vatican.va/archive/ESL0506/_PVM.HTM" target="_blank" rel="noopener noreferrer">Consultar El Libro del Pueblo de Dios</a>.</p>';
@@ -307,7 +364,7 @@ function isNazarethStudy(p,r){return p.book==='LUK'&&p.ch===4&&r.selected.length
 function nazarethStudyHTML(r){
  return '<div class="bible-passage"><h4>Lectura en español actual</h4><p class="muted">Traducción de estudio propia a partir del texto griego de Westcott y Hort (1881). No es una edición bíblica oficial.</p>'+verseText(lukeNazarethStudy)+
  '<details class="bible-context"><summary>Comparar con la Biblia histórica de Torres Amat (1883–1884)</summary>'+verseText(r.selected)+lukeNazarethNote+'<p><a href="https://ntarchive.org/bible/wh/luke/4/" target="_blank" rel="noopener noreferrer">Consultar el texto griego de referencia</a>.</p></details>'+
- '<details class="bible-context"><summary>Leer capítulo completo (Torres Amat)</summary>'+verseText(r.verses)+'</details></div>';
+ '<details class="bible-context"><summary>Leer capítulo completo (Torres Amat, escritura actualizada)</summary>'+verseText(r.verses,true)+historicalComparison(r.verses)+'</details></div>';
 }
 function passageHTML(ref,corpus){
  const {passages,other}=parse(ref);let body='';
@@ -315,22 +372,26 @@ function passageHTML(ref,corpus){
    const title=names[p.book]+' '+r.ch;
    if(r.missing){body+='<p class="edition-note">No se encuentra '+html(title)+' en el canon de la edición. Consultá las referencias complementarias de la clase.</p>';continue;}
    if(isNazarethStudy(p,r)){body+=nazarethStudyHTML(r);continue;}
-   body+='<div class="bible-passage"><h4>'+html(title)+(p.book==='PSA'?' (Vulgata; Sal '+p.ch+' en la referencia moderna)':p.book==='JOL'&&r.ch!==p.ch?' (Vulgata; Jl '+p.ch+' en la referencia moderna)':'')+'</h4>'+
-     (r.checked?'<p class="edition-note">Concordancia cotejada con una edición moderna: versículos '+html(r.selected.map(v=>v[0]).join(", "))+' de Torres Amat. '+html(r.checked.note||"")+' <a href="'+html(r.checked.url)+'" target="_blank" rel="noopener noreferrer">Comparar referencia moderna</a>.</p>':r.context&&p.ranges?'<p class="edition-note">Capítulo íntegro para contrastar la numeración; localizá el pasaje mediante el contexto.</p>':'')+
-     (p.book==="LUK"&&p.ch===4&&r.selected.some(v=>v[0]===19)?'<details class="bible-context"><summary>Comparar las ediciones de este pasaje</summary>'+lukeNazarethNote+'</details>':'')+
-     (p.book==="MRK"&&p.ch===16&&r.selected.some(v=>v[0]>=9)?'<p class="edition-note"><strong>Final largo de Marcos:</strong> los testimonios manuscritos no presentan una única conclusión; Mc 16,9–20 pertenece al canon católico, aunque su historia textual es distinta. <a href="https://bible.usccb.org/bible/mark/16" target="_blank" rel="noopener noreferrer">Consultar la nota textual</a>.</p>':'')+
-     verseText(r.selected)+
-     (r.selected.length!==r.verses.length?'<details class="bible-context"><summary>Leer capítulo completo</summary>'+verseText(r.verses)+'</details>':'')+'</div>';
+   const differentNumbering=r.ch!==p.ch||(r.checked&&p.ranges&&!r.selected.every(([n])=>p.ranges.some(([a,z])=>n>=a&&n<=z)));
+   const noteForRange=r.context&&p.ranges?'<p class="muted">La numeración de esta edición es diferente; se incluye el capítulo completo para ubicar el pasaje.</p>':differentNumbering?'<p class="muted">Los números de los versículos siguen la edición de Torres Amat.</p>':'';
+   const comparison=r.checked?'<p>La lectura corresponde al pasaje indicado. Versículos en numeración de Torres Amat: '+html(r.selected.map(v=>v[0]).join(", "))+'. '+html(r.checked.note||"")+' <a href="'+html(r.checked.url)+'" target="_blank" rel="noopener noreferrer">Consultar una edición de referencia</a>.</p>':'';
+   const lukeNote=(p.book==="LUK"&&p.ch===4&&r.selected.some(v=>v[0]===19))?lukeNazarethNote:'';
+   const markNote=(p.book==="MRK"&&p.ch===16&&r.selected.some(v=>v[0]>=9))?'<p><strong>Final largo de Marcos:</strong> Mc 16,9–20 pertenece al canon católico, aunque algunos manuscritos antiguos terminan antes. <a href="https://bible.usccb.org/bible/mark/16" target="_blank" rel="noopener noreferrer">Consultar la nota textual</a>.</p>':'';
+   body+='<div class="bible-passage"><h4>'+html(title)+'</h4>'+noteForRange+
+     '<p class="muted bible-edition">Torres Amat · escritura actualizada</p>'+
+     verseText(r.selected,true)+
+     historicalComparison(r.selected,comparison+lukeNote+markNote)+
+     (r.selected.length!==r.verses.length?'<details class="bible-context"><summary>Leer capítulo completo</summary>'+verseText(r.verses,true)+historicalComparison(r.verses)+'</details>':'')+'</div>';
  }
  if(other.length)body+='<p class="edition-note">Referencias complementarias (no forman parte de esta edición bíblica): '+html(other.join('; '))+'. Consultá la bibliografía de la sesión.</p>';
  return body||'<p class="edition-note">Esta referencia no pertenece al canon de la edición; consultá las fuentes de la clase.</p>';
 }
-function placeholder(ref){return '<div class="bible-text" data-bible-ref="'+html(ref)+'" aria-live="polite"><p class="muted">Cargando el texto bíblico de la edición histórica…</p></div>';}
+function placeholder(ref){return '<div class="bible-text" data-bible-ref="'+html(ref)+'" aria-live="polite"><p class="muted">Cargando la lectura bíblica…</p></div>';}
 function getCorpus(){
  if(!corpusPromise)corpusPromise=fetch('/bible-corpus.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error('No se pudo leer la Biblia');return r.json();}).then(c=>{if(c.meta?.id!=='es-torres-amat-1884'||Object.keys(c.text||{}).length!==73)throw Error('Edición incorrecta');return c;}).catch(e=>{corpusPromise=null;throw e;});
  return corpusPromise;
 }
-function libraryHTML(){return '<section class="card bible-library"><h2>Biblia completa</h2><p>'+html(attribution)+'</p><p class="edition-note">'+html(note)+'</p><div class="formgrid"><div><label for="bibleBook">Libro</label><select id="bibleBook">'+bookRows.map(([code,name])=>'<option value="'+code+'">'+html(name)+'</option>').join('')+'</select></div><div><label for="bibleChapter">Capítulo (numeración de Torres Amat)</label><select id="bibleChapter" disabled><option>Cargando…</option></select></div></div><div data-bible-library aria-live="polite" class="bible-text">Cargando biblioteca…</div><small><a href="'+source+'" target="_blank" rel="noopener">Ficha de la edición, licencia y facsímiles</a></small></section>';}
+function libraryHTML(){return '<section class="card bible-library"><h2>Biblia completa</h2><p>Torres Amat · escritura actualizada. Podés comparar cada capítulo con el original.</p>'+studyEditionDetails()+'<div class="formgrid"><div><label for="bibleBook">Libro</label><select id="bibleBook">'+bookRows.map(([code,name])=>'<option value="'+code+'">'+html(name)+'</option>').join('')+'</select></div><div><label for="bibleChapter">Capítulo (numeración de Torres Amat)</label><select id="bibleChapter" disabled><option>Cargando…</option></select></div></div><div data-bible-library aria-live="polite" class="bible-text">Cargando biblioteca…</div><small><a href="'+source+'" target="_blank" rel="noopener">Ficha de la edición, licencia y facsímiles</a></small></section>';}
 function hydrate(root){
  if(!root?.querySelectorAll)return;
  const targets=[...root.querySelectorAll('[data-bible-ref]')];
@@ -341,7 +402,7 @@ function hydrate(root){
   if(library?.isConnected){
    const books=root.querySelector('#bibleBook'),chapters=root.querySelector('#bibleChapter');
    if(!books||!chapters)return;
-   const show=()=>{const ch=chapters.value;library.innerHTML='<div class="bible-passage"><h4>'+html(names[books.value]+' '+ch)+'</h4>'+verseText(Object.entries(c.text[books.value][ch]||{}))+'</div>';};
+   const show=()=>{const ch=chapters.value;library.innerHTML='<div class="bible-passage"><h4>'+html(names[books.value]+' '+ch)+'</h4>'+verseText(Object.entries(c.text[books.value][ch]||{}),true)+historicalComparison(Object.entries(c.text[books.value][ch]||{}))+'</div>';};
    const setChapters=()=>{chapters.innerHTML=Object.keys(c.text[books.value]).map(n=>'<option value="'+n+'">'+n+'</option>').join('');chapters.disabled=false;show();};
    books.addEventListener('change',setChapters);chapters.addEventListener('change',show);setChapters();
   }
@@ -353,5 +414,5 @@ function hydrate(root){
  });
 }
 function comparisonSources(ref){return [...new Set(parse(ref).passages.map(p=>checkedPassage(p)?.url).filter(Boolean))];}
-window.RaicesBible={parse,resolve,comparisonSources,passageHTML,placeholder,hydrate,libraryHTML,attribution,note,source,bookRows};
+window.RaicesBible={parse,resolve,comparisonSources,passageHTML,placeholder,hydrate,libraryHTML,studyEditionDetails,modernize,attribution,note,source,bookRows};
 })();
