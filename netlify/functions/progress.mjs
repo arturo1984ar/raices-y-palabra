@@ -5,20 +5,16 @@ const MAX_BYTES = 2_000_000;
 const headers = {'Cache-Control':'private, no-store', 'Content-Type':'application/json; charset=utf-8', 'X-Content-Type-Options':'nosniff'};
 const json = (value,status=200) => new Response(JSON.stringify(value),{status,headers});
 const record = value => !!value && typeof value === 'object' && !Array.isArray(value);
-export function validSnapshot(value) {
-  return record(value) && value.version === 1 && record(value.last) &&
-    Number.isInteger(value.last.unit) && value.last.unit>=1 && value.last.unit<=48 &&
-    Number.isInteger(value.last.session) && value.last.session>=1 && value.last.session<=7 &&
-    record(value.sessions) && record(value.evaluations) && record(value.answers) &&
-    ['journal','vocabulary','connections'].every(k => Array.isArray(value[k]) && value[k].length<=2000) &&
-    Object.keys(value.sessions).length<=336 && Object.keys(value.evaluations).length<=48 &&
-    Object.keys(value.answers).length<=48;
-}
+export { validSnapshot } from './progress-schema.mjs';
+import { validSnapshot } from './progress-schema.mjs';
 export function createHandler({authenticate=getUser, origin=verifyRequestOrigin, database=getDatabase}={}) {
   return async (req) => {
     if (!['GET','PUT'].includes(req.method)) return json({error:'Método no permitido'},405);
     if (req.method==='PUT') { try { origin(req); } catch { return json({error:'Origen no autorizado'},403); } }
-    const user=await authenticate();
+    let user;try{user=await authenticate();}catch(error){
+      console.error('Identity unavailable',error?.code||error?.name||'unknown');
+      return json({error:'El servicio de cuentas no está disponible. Tu copia local se conserva.'},503);
+    }
     if (!user?.id || typeof user.id!=='string' || user.id.length>200) return json({error:'Iniciá sesión'},401);
     try {
       const db=database();

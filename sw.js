@@ -1,9 +1,9 @@
 "use strict";
 // Sólo se almacena el contenido estático de la escuela. Los apuntes permanecen
 // en el almacenamiento local del usuario; las bibliotecas externas no se cachean.
-const CACHE = "raices-y-palabra-shell-v3";
+const CACHE = "raices-y-palabra-shell-v13";
 const SHELL = [
-  "/", "/index.html", "/manifest.webmanifest", "/auth-client.js", "/auth.css",
+  "/", "/index.html", "/manifest.webmanifest", "/auth-client.js", "/auth.css", "/academic-content.js", "/bible-reader.js", "/bibliography.js", "/academic-evidence.js", "/academic-history.js", "/academic-module-02.js", "/academic-module-03.js", "/academic-module-04.js", "/academic-module-05.js", "/academic-module-06.js", "/academic-module-07.js", "/academic-module-08.js", "/academic-module-09.js", "/academic-module-10.js", "/academic-module-11.js", "/academic-module-12.js",
   "/icons/icon-192.png", "/icons/icon-512.png",
   "/icons/icon-maskable.png", "/icons/apple-touch-icon.png"
 ];
@@ -37,6 +37,17 @@ self.addEventListener("fetch", event => {
       } catch {
         return await cache.match("/") || Response.error();
       }
+    })());
+  } else if (url.pathname === "/bible-corpus.json") {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      const cached = await cache.match(url.pathname);
+      if (cached) return cached;
+      try {
+        const response = await fetch(request);
+        if (response.ok) await cache.put(url.pathname,response.clone());
+        return response;
+      } catch { return Response.error(); }
     })());
   } else if (STATIC.has(url.pathname)) {
     event.respondWith((async () => {
