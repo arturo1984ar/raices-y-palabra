@@ -73,10 +73,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -88,11 +88,11 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c1a1_sp.html"
       ],
       [
-        "TheTorah.com, Exodus: The History Behind the Story: hipótesis históricas y límites documentales",
+        "Israel Knohl (2019), TheTorah.com, Exodus: The History Behind the Story: hipótesis históricas y límites documentales",
         "https://thetorah.com/article/exodus-the-history-behind-the-story"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -170,10 +170,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -181,11 +181,11 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "TheTorah.com, What We Know about Slavery in Egypt: estudio del trabajo dependiente en las fuentes egipcias",
+        "Mark Janzen (2016), TheTorah.com, What We Know about Slavery in Egypt: estudio del trabajo dependiente en las fuentes egipcias",
         "https://thetorah.com/article/what-we-know-about-slavery-in-egypt"
       ],
       [
-        "TheTorah.com, Exodus: The History Behind the Story: hipótesis históricas y límites documentales",
+        "Israel Knohl (2019), TheTorah.com, Exodus: The History Behind the Story: hipótesis históricas y límites documentales",
         "https://thetorah.com/article/exodus-the-history-behind-the-story"
       ],
       [
@@ -267,10 +267,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -278,7 +278,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -360,10 +360,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -375,7 +375,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c1a1_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -453,10 +453,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -464,7 +464,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -550,10 +550,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -565,11 +565,11 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "TheTorah.com, Exodus: The History Behind the Story: hipótesis históricas y límites documentales",
+        "Israel Knohl (2019), TheTorah.com, Exodus: The History Behind the Story: hipótesis históricas y límites documentales",
         "https://thetorah.com/article/exodus-the-history-behind-the-story"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -647,10 +647,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -662,7 +662,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c1a1_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -744,10 +744,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -837,10 +837,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -930,10 +930,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -941,7 +941,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1023,10 +1023,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1038,7 +1038,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1116,10 +1116,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1131,7 +1131,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1209,10 +1209,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1302,10 +1302,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1317,7 +1317,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1399,10 +1399,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1414,7 +1414,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c3a6_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1496,10 +1496,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1511,7 +1511,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1589,10 +1589,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1600,7 +1600,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1682,10 +1682,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1701,7 +1701,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c3a6_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1779,10 +1779,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1794,7 +1794,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c3a6_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1872,10 +1872,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1883,7 +1883,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1965,10 +1965,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1984,7 +1984,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -2062,10 +2062,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2073,7 +2073,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2155,10 +2155,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2166,7 +2166,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2248,10 +2248,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2259,7 +2259,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2341,10 +2341,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2356,7 +2356,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -2434,10 +2434,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2449,7 +2449,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -2527,10 +2527,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2542,7 +2542,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -2620,10 +2620,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2631,7 +2631,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [

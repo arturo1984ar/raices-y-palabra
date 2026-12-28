@@ -9,7 +9,7 @@ const names=Object.fromEntries(bookRows.map(([code,name])=>[code,name]));
 const html=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const attribution='Félix Torres Amat, La Sagrada Biblia, Barcelona, Montaner y Simón (1883–1884). Transcripción digital Emendatio, CC0 1.0.';
 const source='https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/';
-const note='Esta edición histórica sigue la numeración de la Vulgata; puede variar respecto de las Biblias actuales. Conservamos su ortografía y presentamos el capítulo completo cuando la correspondencia de versículos no es segura.';
+const note='Esta edición histórica se basa en la Vulgata y conserva su propia numeración, agrupación y variantes textuales. Indicamos las concordancias cotejadas con ediciones modernas; si la correspondencia exacta no es segura presentamos el capítulo íntegro. Conservamos la ortografía original.';
 let corpusPromise;
 function parse(ref){
  const result=[],other=[];let book=null;
@@ -34,7 +34,43 @@ function psalmChapters(n){
 // Books/chapters with recurrent numbering differences: show contextual chapters rather than potentially inaccurate selected ranges.
 const uncertain=new Set(['PSA','ESG','DAG','JOL','TOB','JDT','SIR','BAR','1KI','2KI','1SA','2SA','EXO','LEV','NUM','DEU','HOS','MIC','MAL','ISA','JER','EZK','JOB','PRO','ECC','SNG','LAM','ZEC']);
 function chapterNumbers(p){if(p.book==='PSA')return psalmChapters(p.ch);if(p.book==='JOL'&&p.ch===3)return [2];if(p.book==='JOL'&&p.ch===4)return [3];return [p.ch];}
+// Correspondencias cotejadas por contenido (no extrapolar a versículos no revisados).
+const verifiedPassages={
+ "GEN:32:23-33":{segments:[[32,22,32]],url:"https://www.vatican.va/archive/ESL0506/_PX.HTM"},
+ "GEN:32:6-12":{segments:[[32,5,11]],url:"https://www.vatican.va/archive/ESL0506/_PX.HTM"},
+ "GEN:50:24-26":{segments:[[50,23,25]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/genesi/capitolo-50.index.html"},
+ "GEN:50:24-25":{segments:[[50,23,24]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/genesi/capitolo-50.index.html"},
+ "GEN:50:22-26":{segments:[[50,22,25]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/genesi/capitolo-50.index.html"},
+ "EXO:40:34-38":{segments:[[40,32,36]],url:"https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-40.index.html"},
+ "JDG:21:25-25":{segments:[[21,24,24]],url:"https://www.vatican.va/archive/ESL0506/_P6N.HTM",note:"El último versículo de la edición histórica reúne el retorno de las tribus y la conclusión que las ediciones modernas numeran como 24–25."},
+ "1KI:5:15-32":{segments:[[5,1,18]],url:"https://bible.usccb.org/bible/1kings/5"},
+ "1KI:5:all":{segments:[[4,21,34],[5,1,18]],url:"https://bible.usccb.org/bible/1kings/5",note:"El capítulo 5 en la numeración moderna utilizada en esta clase corresponde al final de 1 Reyes 4 y al capítulo 5 de la edición histórica."},
+ "1TH:4:13-18":{segments:[[4,12,17]],url:"https://www.vatican.va/content/bibbia/es/nuovo-testamento/lettere-paoline/tessalonicesi-1/capitolo-4.index.html"}
+};
+function checkedPassage(p){
+ const rangeKey=p.ranges?p.ranges.map(([a,z])=>a+"-"+z).join("."):"all";
+ const exact=verifiedPassages[p.book+":"+p.ch+":"+rangeKey];
+ if(exact)return exact;
+ const checkedSubset={"ISA:61":[1,4,"https://www.vatican.va/archive/ESL0506/_PBB.HTM"],"ISA:58":[5,8,"https://www.vatican.va/archive/ESL0506/_PB8.HTM"],"LEV:25":[8,12,"https://www.vatican.va/archive/ESL0506/_P3A.HTM"]}[p.book+":"+p.ch];
+ if(checkedSubset&&p.ranges?.every(([a,z])=>a>=checkedSubset[0]&&z<=checkedSubset[1]))return {segments:p.ranges.map(([a,z])=>[p.ch,a,z]),url:checkedSubset[2]};
+ return null;
+}
+function checkedPassageRows(p,corpus,check){
+ const rows=new Map();
+ for(const [ch,a,z] of check.segments){
+  const data=corpus.text[p.book]?.[ch];
+  if(!data)return null;
+  const verses=Object.entries(data).map(([n,t])=>[+n,t]);
+  const selected=verses.filter(([n])=>n>=a&&n<=z);
+  if(selected.length!==z-a+1)return null;
+  if(!rows.has(ch))rows.set(ch,{ch,p,verses,selected:[],context:false,checked:check});
+  const row=rows.get(ch);
+  for(const verse of selected)if(!row.selected.some(v=>v[0]===verse[0]))row.selected.push(verse);
+ }
+ return [...rows.values()];
+}
 function resolve(p,corpus){
+ const checked=checkedPassage(p);if(checked){const rows=checkedPassageRows(p,corpus,checked);if(rows)return rows;}
  const book=corpus.text[p.book]||{};const chapters=chapterNumbers(p);
  return chapters.map(ch=>{
   const data=book[ch];
@@ -52,7 +88,9 @@ function passageHTML(ref,corpus){
    const title=names[p.book]+' '+r.ch;
    if(r.missing){body+='<p class="edition-note">No se encuentra '+html(title)+' en el canon de la edición. Consultá las referencias complementarias de la clase.</p>';continue;}
    body+='<div class="bible-passage"><h4>'+html(title)+(p.book==='PSA'?' (Vulgata; Sal '+p.ch+' en la referencia moderna)':p.book==='JOL'&&r.ch!==p.ch?' (Vulgata; Jl '+p.ch+' en la referencia moderna)':'')+'</h4>'+
-     (r.context&&p.ranges?'<p class="edition-note">Capítulo íntegro para contrastar la numeración; localizá el pasaje mediante el contexto.</p>':'')+
+     (r.checked?'<p class="edition-note">Concordancia cotejada con una edición moderna: versículos '+html(r.selected.map(v=>v[0]).join(", "))+' de Torres Amat. '+html(r.checked.note||"")+' <a href="'+html(r.checked.url)+'" target="_blank" rel="noopener noreferrer">Comparar referencia moderna</a>.</p>':r.context&&p.ranges?'<p class="edition-note">Capítulo íntegro para contrastar la numeración; localizá el pasaje mediante el contexto.</p>':'')+
+     (p.book==="LUK"&&p.ch===4&&r.selected.some(v=>v[0]===19)?'<p class="edition-note"><strong>Variante de tradición textual:</strong> Torres Amat, siguiendo la Vulgata histórica, incluye al final del v. 19 una mención a la retribución. El texto griego crítico y las traducciones modernas de referencia no la incluyen en Lucas 4,19. <a href="https://www.vatican.va/archive/ESL0506/_PVM.HTM" target="_blank" rel="noopener noreferrer">Comparar una traducción moderna</a>.</p>':'')+
+     (p.book==="MRK"&&p.ch===16&&r.selected.some(v=>v[0]>=9)?'<p class="edition-note"><strong>Final largo de Marcos:</strong> los testimonios manuscritos no presentan una única conclusión; Mc 16,9–20 pertenece al canon católico, aunque su historia textual es distinta. <a href="https://bible.usccb.org/bible/mark/16" target="_blank" rel="noopener noreferrer">Consultar la nota textual</a>.</p>':'')+
      verseText(r.selected)+
      (r.selected.length!==r.verses.length?'<details class="bible-context"><summary>Leer capítulo completo</summary>'+verseText(r.verses)+'</details>':'')+'</div>';
  }

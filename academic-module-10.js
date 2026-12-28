@@ -73,10 +73,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -85,10 +85,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -104,12 +104,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Contextualizar peregrinación y comidas pascuales y reconocer diferencias cronológicas entre Evangelios.",
     "readings": [
       [
-        "Ex 12,14; Dt 16,1-8; Lc 22,7-15; Jn 18,28 · síntesis de lectura",
-        "La ley establece memoria pascual; Lucas sitúa la cena en relación con Pésaj; Juan presenta otra secuencia respecto de la fiesta."
-      ],
-      [
-        "Dt 16,1-8; Lc 22,7-15; Jn 18,28",
-        "Peregrinación y diferencias de marco narrativo."
+        "Ex 12,14; Dt 16,1-8; Lc 22,7-15; Jn 18,28",
+        "La ley establece memoria pascual; Lucas sitúa la cena en relación con Pésaj; Juan presenta otra secuencia respecto de la fiesta. Peregrinación y diferencias de marco narrativo."
       ]
     ],
     "theory": [
@@ -170,10 +166,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -181,11 +177,11 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "The Metropolitan Museum of Art, The World between Empires: Art and Identity in the Ancient Middle East, contexto histórico de Judea",
-        "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=104"
+        "Blair Fowlkes-Childs y Michael Seymour, The World between Empires: Art and Identity in the Ancient Middle East (Met, 2019), catálogo y ficha",
+        "https://www.metmuseum.org/es/met-publications/the-world-between-empires-art-and-identity-in-the-ancient-middle-east"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -201,12 +197,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Comprender memoria, alianza, acción de gracias y significado del pan y la copa.",
     "readings": [
       [
-        "Ex 12,14; Ex 24,8; Lc 22,19-20 · síntesis de lectura",
-        "Se establece memorial, se ratifica la alianza y Jesús relaciona pan y copa con su entrega."
-      ],
-      [
         "Ex 12,14; Ex 24,8; Lc 22,19-20",
-        "Memoria ritual, alianza y entrega de Cristo."
+        "Se establece memorial, se ratifica la alianza y Jesús relaciona pan y copa con su entrega. Memoria ritual, alianza y entrega de Cristo."
       ]
     ],
     "theory": [
@@ -267,10 +259,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -279,10 +271,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -298,12 +290,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Relacionar Éxodo 24, Jeremías 31, Lucas 22 y la tradición eucarística de Pablo.",
     "readings": [
       [
-        "Ex 24,3-8; Jr 31,31-34; Lc 22,19-20 · síntesis de lectura",
-        "La alianza del Sinaí se ratifica; Jeremías anuncia alianza nueva; Jesús vincula la copa con su sangre."
-      ],
-      [
         "Ex 24,3-8; Jr 31,31-34; Lc 22,19-20; 1 Cor 11,23-26",
-        "Alianza en Israel, renovación prometida y memorial de Cristo."
+        "La alianza del Sinaí se ratifica; Jeremías anuncia alianza nueva; Jesús vincula la copa con su sangre. Alianza en Israel, renovación prometida y memorial de Cristo."
       ]
     ],
     "theory": [
@@ -324,7 +312,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "Lucas reúne lenguaje de alianza y de entrega. La Iglesia reconoce en Cristo la nueva alianza anunciada, sin eliminar la fidelidad de Dios a Israel. Cada texto tiene un contexto propio y una forma distinta de presentar mediación y relación."
       ]
     ],
-    "work": "Construí una comparación con cuatro columnas: destinatario, signo o imagen, promesa y respuesta. Distingui la afirmación original de Jeremías y su recepción cristológica.",
+    "work": "Construí una comparación con cuatro columnas: destinatario, signo o imagen, promesa y respuesta. Distinguí la afirmación original de Jeremías y su recepción cristológica.",
     "quiz": [
       {
         "q": "¿Qué función tiene la copa en Lc 22?",
@@ -364,10 +352,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -376,10 +364,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -461,10 +449,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -473,7 +461,7 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
         "Concilio Vaticano II, Dei Verbum, especialmente nn. 11–13, 18–19 y 22",
@@ -554,10 +542,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -566,14 +554,14 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
         "Concilio Vaticano II, Dei Verbum, especialmente nn. 11–13, 18–19 y 22",
         "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -651,10 +639,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -663,10 +651,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -748,10 +736,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -767,7 +755,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -845,10 +833,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -857,15 +845,15 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Nostra aetate, n. 4",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 595–623: pasión y muerte redentora de Cristo",
         "https://www.vatican.va/archive/catechism_sp/p122a4p2_sp.html"
       ],
       [
-        "The Metropolitan Museum of Art, The World between Empires: Art and Identity in the Ancient Middle East, contexto histórico de Judea",
-        "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=104"
+        "Blair Fowlkes-Childs y Michael Seymour, The World between Empires: Art and Identity in the Ancient Middle East (Met, 2019), catálogo y ficha",
+        "https://www.metmuseum.org/es/met-publications/the-world-between-empires-art-and-identity-in-the-ancient-middle-east"
       ]
     ]
   },
@@ -942,10 +930,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -957,7 +945,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p122a4p2_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -973,12 +961,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Analizar citas y alusiones al Salmo 22 e Isaías 53 en Lucas y Juan.",
     "readings": [
       [
-        "Sal 22,19; Jn 19,23-24; Is 53,12; Lc 22,37 · síntesis de lectura",
-        "Juan relaciona vestiduras con el salmo y Lucas cita al Siervo entre transgresores."
-      ],
-      [
         "Sal 22,19; Jn 19,23-24; Is 53,12; Lc 22,37",
-        "Dos citas explícitas que relacionan la pasión con las Escrituras de Israel."
+        "Juan relaciona vestiduras con el salmo y Lucas cita al Siervo entre transgresores. Dos citas explícitas que relacionan la pasión con las Escrituras de Israel."
       ]
     ],
     "theory": [
@@ -1039,10 +1023,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1050,7 +1034,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1136,10 +1120,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1152,7 +1136,7 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Nostra aetate, n. 4",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
       ],
       [
         "Concilio Vaticano II, Dei Verbum, especialmente nn. 11–13, 18–19 y 22",
@@ -1167,12 +1151,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Comparar los desenlaces de la pasión atendiendo a la voz, los personajes y el sentido narrativo de cada Evangelio.",
     "readings": [
       [
-        "Mc 15,33-39; Lc 23,44-49; Jn 19,25-30 · síntesis de lectura",
-        "Los relatos expresan palabras finales y reacciones con diversos énfasis."
-      ],
-      [
         "Mc 15,33-39; Lc 23,44-49; Jn 19,25-30; Sal 31,6",
-        "Lamento, entrega filial y cumplimiento."
+        "Los relatos expresan palabras finales y reacciones con diversos énfasis. Lamento, entrega filial y cumplimiento."
       ]
     ],
     "theory": [
@@ -1233,10 +1213,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1252,7 +1232,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1264,12 +1244,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Integrar la pasión, el amor redentor y la responsabilidad ética sin culpabilización colectiva ni idealización del daño.",
     "readings": [
       [
-        "Is 53,11; Lc 23,34; 1 Pe 2,21-25 · síntesis de lectura",
-        "La tradición del Siervo y la oración de perdón se reciben en el seguimiento de Cristo."
-      ],
-      [
         "Is 53,11; Lc 23,34; 1 Pe 2,21-25",
-        "El motivo del siervo, la misericordia y la recepción cristiana."
+        "La tradición del Siervo y la oración de perdón se reciben en el seguimiento de Cristo. El motivo del siervo, la misericordia y la recepción cristiana."
       ]
     ],
     "theory": [
@@ -1330,10 +1306,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1346,10 +1322,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Nostra aetate, n. 4",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1431,10 +1407,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1450,7 +1426,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1528,10 +1504,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1539,7 +1515,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1625,10 +1601,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1656,12 +1632,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Interpretar el camino de Emaús y su relación con las Escrituras y la comprensión pascual.",
     "readings": [
       [
-        "Lc 24,13-35; Is 53,11; Sal 16,9-11 · síntesis de lectura",
-        "Dos discípulos releen su experiencia, escuchan las Escrituras y reconocen a Jesús al partir el pan."
-      ],
-      [
         "Lc 24,13-35; Is 53,11; Sal 16,9-11",
-        "Camino, lectura de las Escrituras y horizontes de esperanza."
+        "Dos discípulos releen su experiencia, escuchan las Escrituras y reconocen a Jesús al partir el pan. Camino, lectura de las Escrituras y horizontes de esperanza."
       ]
     ],
     "theory": [
@@ -1722,10 +1694,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1737,12 +1709,12 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p122a5p2_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ]
     ]
   },
@@ -1753,12 +1725,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Comprender la centralidad de la resurrección para la fe, el envío y la esperanza de la Iglesia.",
     "readings": [
       [
-        "1 Cor 15,12-22; Jn 20,19-23; Catecismo 638-658 · síntesis de lectura",
-        "Pablo vincula resurrección de Cristo con esperanza de los muertos; Juan presenta paz y misión."
-      ],
-      [
-        "1 Cor 15,12-22; Jn 20,19-23",
-        "Centralidad de la Pascua, esperanza y envío."
+        "1 Cor 15,12-22; Jn 20,19-23; Catecismo 638-658",
+        "Pablo vincula resurrección de Cristo con esperanza de los muertos; Juan presenta paz y misión. Centralidad de la Pascua, esperanza y envío."
       ]
     ],
     "theory": [
@@ -1819,10 +1787,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1876,7 +1844,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "El análisis distingue escena, personajes, reacción y encargo. La importancia del testimonio de las mujeres se reconoce sin armonizar toda secuencia. Los relatos orientan a anuncio y comunidad; no entregan un informe completo de cada momento."
       ]
     ],
-    "work": "Prepará una tabla con personajes, situación, anuncio o encuentro, respuesta y misión. Distingui los datos comunes de los detalles exclusivos de cada testimonio.",
+    "work": "Prepará una tabla con personajes, situación, anuncio o encuentro, respuesta y misión. Distinguí los datos comunes de los detalles exclusivos de cada testimonio.",
     "quiz": [
       {
         "q": "¿Qué conserva el análisis comparativo?",
@@ -1916,10 +1884,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -1935,7 +1903,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -1947,12 +1915,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Integrar testimonio, comprensión de la Escritura, esperanza y acción en la vida cristiana.",
     "readings": [
       [
-        "Lc 24,32-35; Hch 2,32; 1 Cor 15,58 · síntesis de lectura",
-        "Los discípulos reconocen a Jesús, la comunidad proclama resurrección y Pablo invita a perseverar."
-      ],
-      [
         "Lc 24,32-35; Hch 2,32; 1 Cor 15,58",
-        "Comprensión, proclamación y perseverancia."
+        "Los discípulos reconocen a Jesús, la comunidad proclama resurrección y Pablo invita a perseverar. Comprensión, proclamación y perseverancia."
       ]
     ],
     "theory": [
@@ -2013,10 +1977,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2110,10 +2074,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2129,7 +2093,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://press.vatican.va/archive/catechism_sp/p1s2c3a8_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]
@@ -2141,12 +2105,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Situar Pentecostés en la fiesta judía de Semanas y explicar la evolución de sus asociaciones tradicionales.",
     "readings": [
       [
-        "Lv 23,15-21; Dt 16,9-12; Hch 2,1 · síntesis de lectura",
-        "Se cuentan semanas hasta una celebración con ofrendas y alegría; Hechos sitúa Pentecostés."
-      ],
-      [
         "Lv 23,15-21; Dt 16,9-12; Hch 2,1-11",
-        "Cosecha, memoria de Israel y don del Espíritu en Jerusalén."
+        "Se cuentan semanas hasta una celebración con ofrendas y alegría; Hechos sitúa Pentecostés. Cosecha, memoria de Israel y don del Espíritu en Jerusalén."
       ]
     ],
     "theory": [
@@ -2207,10 +2167,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2218,11 +2178,11 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Sefaria, Shavuot 101: textos bíblicos y tradiciones de la fiesta",
-        "https://www.sefaria.org/Sheet.171818"
+        "My Jewish Learning, Shavuot 101: historia y tradiciones de la fiesta",
+        "https://www.myjewishlearning.com/article/shavuot-101/"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2238,12 +2198,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Comprender rúaj, pneuma y las imágenes de viento y fuego en la narración de Pentecostés.",
     "readings": [
       [
-        "Gn 1,2; Ez 37,9-14; Hch 2,2-4 · síntesis de lectura",
-        "Rúaj aparece en imágenes de creación y vida; Hechos describe don del Espíritu."
-      ],
-      [
         "Gn 1,2; Ez 37,9-14; Hch 2,2-4",
-        "Aliento, vida y signos del don del Espíritu."
+        "Rúaj aparece en imágenes de creación y vida; Hechos describe don del Espíritu. Aliento, vida y signos del don del Espíritu."
       ]
     ],
     "theory": [
@@ -2304,10 +2260,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2319,7 +2275,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://press.vatican.va/archive/catechism_sp/p1s2c3a8_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2335,12 +2291,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Relacionar el motivo del Sinaí y la profecía de Joel con el discurso de Pedro.",
     "readings": [
       [
-        "Ex 19,16-19; Jl 3,1-5; Hch 2,14-21 · síntesis de lectura",
-        "Sinaí se presenta con signos de presencia; Joel promete derramar espíritu; Pedro cita a Joel."
-      ],
-      [
         "Ex 19,16-19; Jl 3,1-5; Hch 2,14-21",
-        "Imágenes de presencia, promesa del Espíritu y explicación de Pedro."
+        "Sinaí se presenta con signos de presencia; Joel promete derramar espíritu; Pedro cita a Joel. Imágenes de presencia, promesa del Espíritu y explicación de Pedro."
       ]
     ],
     "theory": [
@@ -2361,7 +2313,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "El discurso de Pedro interpreta Pentecostés mediante un texto profético explícito. Las imágenes de Sinaí permiten comparar teofanías, sin afirmar una cita directa donde no aparece. El alcance de Joel incluye edades y situaciones diferentes."
       ]
     ],
-    "work": "Compará Ex 19, Joel y Hch 2. Distingui el motivo compartido de presencia divina y la cita explícita de Joel; anotá la diferencia de numeración entre ediciones.",
+    "work": "Compará Ex 19, Joel y Hch 2. Distinguí el motivo compartido de presencia divina y la cita explícita de Joel; anotá la diferencia de numeración entre ediciones.",
     "quiz": [
       {
         "q": "¿Qué profeta cita Pedro?",
@@ -2401,10 +2353,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2412,7 +2364,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2498,10 +2450,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2518,7 +2470,7 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Catecismo de la Iglesia Católica, nn. 1322–1419: Eucaristía y memorial",
-        "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p2s2c1a3_sp.html"
+        "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html"
       ]
     ]
   },
@@ -2529,12 +2481,8 @@ Object.assign(window.RaicesAcademic.lessons, {
     "goals": "Leer el discurso de Pedro atendiendo a su situación, argumentos escriturísticos y proclamación pascual.",
     "readings": [
       [
-        "Hch 2,14-36 · síntesis de lectura",
-        "Pedro cita Joel y salmos, recuerda la muerte de Jesús y proclama resurrección y don del Espíritu."
-      ],
-      [
         "Hch 2,14-36; Sal 16,9-11; Sal 110,1",
-        "Joel, resurrección y exaltación en la predicación."
+        "Pedro cita Joel y salmos, recuerda la muerte de Jesús y proclama resurrección y don del Espíritu. Joel, resurrección y exaltación en la predicación."
       ]
     ],
     "theory": [
@@ -2595,10 +2543,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2614,12 +2562,12 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p122a5p2_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
         "Concilio Vaticano II, Nostra aetate, n. 4",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html"
       ]
     ]
   },
@@ -2696,10 +2644,10 @@ Object.assign(window.RaicesAcademic.lessons, {
       ],
       [
         "Concilio Vaticano II, Dei Verbum, nn. 11–16",
-        "https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
+        "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001), I–II",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001), I–II",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ],
       [
@@ -2719,7 +2667,7 @@ Object.assign(window.RaicesAcademic.lessons, {
         "https://www.vatican.va/archive/catechism_sp/p122a5p2_sp.html"
       ],
       [
-        "Pontificia Comisión Bíblica, El pueblo judío y sus Sagradas Escrituras en la Biblia cristiana (2001)",
+        "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
         "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html"
       ]
     ]

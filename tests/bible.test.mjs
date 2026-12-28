@@ -48,3 +48,33 @@ test('selección de rangos, numeración de Salmos y Joel, y referencias no bíbl
   assert.match(reader.passageHTML('Lc 4,16',corpus),/Leer capítulo completo/);
   assert.match(reader.passageHTML('Dei Verbum 12',corpus),/Referencias complementarias/);
 });
+
+test('concordancias verificadas de versificación y variantes textuales',()=>{
+  const cases=[
+    ['Gn 32,23–33',32,22,32],['Gn 32,6–12',32,5,11],
+    ['Gn 50,24–26',50,23,25],['Gn 50,24–25',50,23,24],['Gn 50,22–26',50,22,25],
+    ['Ex 40,34–38',40,32,36],['Jue 21,25',21,24,24],
+    ['1 Re 5,15–32',5,1,18],['1 Tes 4,13–18',4,12,17],
+    ['Is 61,1–2',61,1,2],['Is 58,5–8',58,5,8],['Lev 25,8–12',25,8,12]
+  ];
+  for(const [ref,ch,a,z] of cases){
+    const [p]=reader.parse(ref).passages;
+    assert.ok(p,ref);
+    const [row]=reader.resolve(p,corpus);
+    assert.equal(row.ch,ch,ref);
+    assert.ok(row.checked,ref);
+    assert.equal(row.selected[0][0],a,ref);
+    assert.equal(row.selected.at(-1)[0],z,ref);
+    assert.equal(row.selected.length,z-a+1,ref);
+  }
+  const rows=reader.resolve(reader.parse('1 Re 5').passages[0],corpus);
+  assert.equal(rows.length,2);
+  assert.deepEqual(Array.from(rows.map(r=>[r.ch,r.selected[0][0],r.selected.at(-1)[0]]),r=>Array.from(r)),[[4,21,34],[5,1,18]]);
+  assert.match(reader.passageHTML('Lc 4,16–21',corpus),/Variante de tradición textual/);
+  assert.match(reader.passageHTML('Mc 16,9–11',corpus),/Final largo de Marcos/);
+  for(const [key,l] of Object.entries(course.lessons))for(const [ref] of l.readings)for(const p of reader.parse(ref).passages)for(const row of reader.resolve(p,corpus)){
+    if(p.ranges&&!row.checked&&p.book!=='PSA'&&p.book!=='JOL'){
+      assert.ok(p.ranges.every(([a,z])=>row.verses.some(v=>v[0]===a)&&(!Number.isFinite(z)||row.verses.some(v=>v[0]===z))),key+': rango fuera de la edición '+ref);
+    }
+  }
+});

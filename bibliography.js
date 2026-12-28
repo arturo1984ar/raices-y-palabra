@@ -1,0 +1,2291 @@
+// Catálogo editorial y orientaciones didácticas originales; fuentes comprobadas 2026-12-28.
+window.RaicesBibliography = {
+  "verificationDate": "2026-12-28",
+  "sources": {
+    "1": {
+      "id": 1,
+      "title": "Pontificia Comisión Bíblica, El pueblo judío y sus Escrituras Sagradas en la Biblia cristiana (2001)",
+      "category": "Estudio eclesial",
+      "language": "Español",
+      "note": "Examen de las Escrituras de Israel en la Biblia cristiana y de las relaciones entre lecturas judía y cristiana; especialmente I y II.A, nn. 19–22.",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_sp.html",
+      "verification": "directa"
+    },
+    "4": {
+      "id": 4,
+      "title": "The Israel Museum, Digital Dead Sea Scrolls",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Proyecto de digitalización de manuscritos, incluido el Gran Rollo de Isaías y la Regla de la Comunidad.",
+      "url": "https://dss.collections.imj.org.il/",
+      "verification": "índice"
+    },
+    "5": {
+      "id": 5,
+      "title": "Compendio del Catecismo de la Iglesia Católica (2005)",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Síntesis general de la fe; recurso transversal, no fundamenta por sí solo datos históricos o lingüísticos.",
+      "url": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html",
+      "verification": "directa"
+    },
+    "6": {
+      "id": 6,
+      "title": "Catecismo de la Iglesia Católica, nn. 279–324: creación y providencia",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p1s2c1p4_sp.html",
+      "verification": "directa"
+    },
+    "7": {
+      "id": 7,
+      "title": "Catecismo de la Iglesia Católica, nn. 355–384: ser humano e imagen de Dios",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p1s2c1p6_sp.html",
+      "verification": "directa"
+    },
+    "8": {
+      "id": 8,
+      "title": "Francisco, Laudato si’ (2015), nn. 65–75",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Lectura creyente de la creación, dignidad humana, responsabilidad por la tierra y ruptura de relaciones.",
+      "url": "https://press.vatican.va/content/francesco/es/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+      "verification": "directa"
+    },
+    "9": {
+      "id": 9,
+      "title": "Catecismo de la Iglesia Católica, nn. 385–421: caída, pecado original y promesa",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://press.vatican.va/archive/catechism_sp/p1s2c1p7_sp.html",
+      "verification": "directa"
+    },
+    "10": {
+      "id": 10,
+      "title": "The Metropolitan Museum of Art, Cuneiform tablet: Atra-hasis, Babylonian flood myth, objeto 321999",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Ficha de un testimonio material de la tradición mesopotámica del diluvio; no afirma dependencia literaria directa del Génesis.",
+      "url": "https://www.metmuseum.org/art/collection/search/321999",
+      "verification": "directa"
+    },
+    "11": {
+      "id": 11,
+      "title": "Ira Spar, Gilgamesh, The Metropolitan Museum of Art (2009)",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Marco de transmisión de la epopeya y sus tradiciones; sirve para comparar motivos, no para equiparar teologías.",
+      "url": "https://www.metmuseum.org/essays/gilgamesh",
+      "verification": "directa"
+    },
+    "12": {
+      "id": 12,
+      "title": "Catecismo de la Iglesia Católica, nn. 142–165: obediencia de la fe y Abraham",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p1s1c3a1_sp.html",
+      "verification": "directa"
+    },
+    "13": {
+      "id": 13,
+      "title": "Konrad Schmid, Genesis, Exodus, and the Composition of the Torah, TheTorah.com (2021)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Propuesta de historia literaria sobre la relación Génesis–Éxodo; hipótesis no doctrinal.",
+      "url": "https://thetorah.com/article/genesis-exodus-and-the-composition-of-the-torah",
+      "verification": "directa"
+    },
+    "14": {
+      "id": 14,
+      "title": "Marvin A. Sweeney, Israel’s History as a Family Narrative, TheTorah.com (2015)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Lectura de los relatos familiares y su relación con identidades colectivas.",
+      "url": "https://thetorah.com/article/israels-history-as-a-family-narrative",
+      "verification": "directa"
+    },
+    "15": {
+      "id": 15,
+      "title": "Edward L. Greenstein, Finding Meaning in Incoherence: The Joseph Story Beyond Source Criticism, TheTorah.com (2020)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Propuesta de análisis literario de la historia de José, no reconstrucción histórica automática.",
+      "url": "https://thetorah.com/article/finding-meaning-in-incoherence-the-joseph-story-beyond-source-criticism",
+      "verification": "directa"
+    },
+    "16": {
+      "id": 16,
+      "title": "Catecismo de la Iglesia Católica, nn. 1217–1222: figuras bíblicas del bautismo",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c1a1_sp.html",
+      "verification": "directa"
+    },
+    "17": {
+      "id": 17,
+      "title": "Israel Knohl, Exodus: The History Behind the Story, TheTorah.com (2019)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Hipótesis sobre memorias y contextos históricos del éxodo; no constituye demostración concluyente.",
+      "url": "https://thetorah.com/article/exodus-the-history-behind-the-story",
+      "verification": "directa"
+    },
+    "18": {
+      "id": 18,
+      "title": "Mark Janzen, What We Know about Slavery in Egypt, TheTorah.com (2016)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Marco de trabajo dependiente y esclavitud en fuentes egipcias; no demuestra por sí solo el relato bíblico.",
+      "url": "https://thetorah.com/article/what-we-know-about-slavery-in-egypt",
+      "verification": "directa"
+    },
+    "19": {
+      "id": 19,
+      "title": "Catecismo de la Iglesia Católica, nn. 1950–1986: ley antigua y ley nueva",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html",
+      "verification": "directa"
+    },
+    "20": {
+      "id": 20,
+      "title": "Catecismo de la Iglesia Católica, nn. 1322–1419: misterio eucarístico y memorial",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html",
+      "verification": "directa"
+    },
+    "21": {
+      "id": 21,
+      "title": "Concilio Vaticano II, Dei Verbum (1965)",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Constitución dogmática: transmisión de la Revelación (7–10), inspiración y exégesis (11–13), Testamentos (14–20) y acceso a la Escritura (21–26).",
+      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_sp.html",
+      "verification": "directa"
+    },
+    "22": {
+      "id": 22,
+      "title": "Museo del Louvre, El Código de Hammurabi",
+      "category": "Historia y patrimonio",
+      "language": "Español",
+      "note": "Ficha de la estela y colección jurídica babilónica; comparación de géneros legales, no identidad de leyes.",
+      "url": "https://www.louvre.fr/es/el-codigo-de-hammurabi",
+      "verification": "directa"
+    },
+    "23": {
+      "id": 23,
+      "title": "Catecismo de la Iglesia Católica, nn. 1536–1600: sacerdocio y orden sagrado",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c3a6_sp.html",
+      "verification": "directa"
+    },
+    "24": {
+      "id": 24,
+      "title": "Pontificia Comisión Bíblica, La inspiración y la verdad de la Sagrada Escritura (2014)",
+      "category": "Estudio eclesial",
+      "language": "Español",
+      "note": "Inspiración, verdad salvífica y problemas interpretativos, incluidos textos de violencia.",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20140222_ispirazione-verita-sacra-scrittura_sp.html",
+      "verification": "directa"
+    },
+    "25": {
+      "id": 25,
+      "title": "The Jewish Museum, Tel Dan Stele (exposición 2024–2025)",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Inscripción aramea del siglo IX a. C.; contexto extrabíblico de la expresión casa de David. No confirma todo el relato de Samuel.",
+      "url": "https://thejewishmuseum.org/exhibitions/tel-dan-stele/",
+      "verification": "directa"
+    },
+    "26": {
+      "id": 26,
+      "title": "Catecismo de la Iglesia Católica, nn. 430–455: Jesús, Cristo y la esperanza mesiánica",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p1s2c2a2_sp.html",
+      "verification": "directa"
+    },
+    "27": {
+      "id": 27,
+      "title": "Catecismo de la Iglesia Católica, nn. 583–586: Jesús y el templo",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a4p1_sp.html",
+      "verification": "directa"
+    },
+    "28": {
+      "id": 28,
+      "title": "Ira Spar, Phoenicia and the Bible, The Metropolitan Museum of Art (2014)",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Redes comerciales, vínculos de Israel y Judá con Fenicia y presiones asirias.",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/phoenicia-and-the-bible",
+      "verification": "directa"
+    },
+    "29": {
+      "id": 29,
+      "title": "The Israel Museum, The Assyrian Campaign in Judah as told in the Sennacherib Prism",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Inscripción real sobre la campaña contra Judá; comparar la retórica imperial y los relatos bíblicos.",
+      "url": "https://www.imj.org.il/en/exhibitions/special-display-assyrian-campaign-judah-told-sennacherib-prism",
+      "verification": "directa"
+    },
+    "30": {
+      "id": 30,
+      "title": "The Metropolitan Museum of Art, Cyrus and the Judean Diaspora",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Documentación e interpretación histórica de la crisis de Judá, el exilio y políticas persas.",
+      "url": "https://www.metmuseum.org/perspectives/cyrus-and-the-judean-diaspora",
+      "verification": "directa"
+    },
+    "31": {
+      "id": 31,
+      "title": "Ira Spar, Sennacherib and Jerusalem, The Metropolitan Museum of Art (2014)",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "La campaña asiria y sus testimonios; conviene distinguir versiones y sus objetivos.",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/sennacherib-and-jerusalem",
+      "verification": "directa"
+    },
+    "32": {
+      "id": 32,
+      "title": "Juan Pablo II, Preparación para la venida del Espíritu Santo a la luz del Antiguo Testamento (31 de mayo de 1989)",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Catequesis de lectura cristiana de la promesa del Espíritu; no sustituye el estudio histórico de los profetas.",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/audiences/1989/documents/hf_jp-ii_aud_19890531.html",
+      "verification": "directa"
+    },
+    "33": {
+      "id": 33,
+      "title": "Benedicto XVI, Las etapas de la Revelación (12 de diciembre de 2012)",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Catequesis sobre la historia de la salvación desde Abraham y su recepción cristiana.",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/audiences/2012/documents/hf_ben-xvi_aud_20121212.html",
+      "verification": "directa"
+    },
+    "34": {
+      "id": 34,
+      "title": "Catecismo de la Iglesia Católica, nn. 2568–2597: oración de Israel y salmos",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://press.vatican.va/archive/catechism_sp/p4s1c1a1_sp.html",
+      "verification": "directa"
+    },
+    "36": {
+      "id": 36,
+      "title": "Ethan Schwartz, Torah: Deuteronomy’s Version of Wisdom for Israel, TheTorah.com (2015)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Perspectiva literaria sobre Torá y sabiduría en Deuteronomio.",
+      "url": "https://thetorah.com/article/torah-deuteronomys-version-of-wisdom-for-israel",
+      "verification": "directa"
+    },
+    "37": {
+      "id": 37,
+      "title": "Reinhard G. Kratz, Antiochus IV’s Persecution as Portrayed in the Book of Daniel, TheTorah.com (2024)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Análisis de cómo Daniel representa la persecución; distingue el horizonte de narración y composición.",
+      "url": "https://thetorah.com/article/antiochus-iv-persecution-as-portrayed-in-the-book-of-daniel",
+      "verification": "directa"
+    },
+    "38": {
+      "id": 38,
+      "title": "Catecismo de la Iglesia Católica, nn. 987–1019: resurrección de los muertos",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p123a11_sp.html",
+      "verification": "directa"
+    },
+    "39": {
+      "id": 39,
+      "title": "Blair Fowlkes-Childs y Michael Seymour, The World between Empires: Art and Identity in the Ancient Middle East, The Metropolitan Museum of Art (2019)",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Ficha del catálogo (100 a. C.–250 d. C.), incluye Judea y sus redes. Acceso al catálogo desde la ficha; no se da por verificada una página PDF inaccesible.",
+      "url": "https://www.metmuseum.org/es/met-publications/the-world-between-empires-art-and-identity-in-the-ancient-middle-east",
+      "verification": "directa"
+    },
+    "41": {
+      "id": 41,
+      "title": "Israel Antiquities Authority, The Dead Sea Scrolls: Introduction",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Hallazgos, tipos de manuscritos, transmisión bíblica y otros textos antiguos.",
+      "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction",
+      "verification": "directa"
+    },
+    "42": {
+      "id": 42,
+      "title": "The Israel Museum, A Voice from the Desert",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Presentación del Gran Rollo de Isaías (1QIsaᵃ).",
+      "url": "https://www.imj.org.il/en/exhibitions/voice-desert",
+      "verification": "directa"
+    },
+    "43": {
+      "id": 43,
+      "title": "Israel Antiquities Authority, Languages and Scripts",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Lenguas y sistemas de escritura documentados en los rollos del desierto.",
+      "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/languages-and-scripts?locale=en_US",
+      "verification": "directa"
+    },
+    "44": {
+      "id": 44,
+      "title": "Mishná, Pirkei Avot 1,1 (Sefaria)",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Cadena de transmisión de la Torá en una tradición rabínica recopilada después del siglo I.",
+      "url": "https://www.sefaria.org/Pirkei_Avot.1.1?lang=en&with=Notes",
+      "verification": "directa"
+    },
+    "45": {
+      "id": 45,
+      "title": "Catecismo de la Iglesia Católica, nn. 512–570: los misterios de la vida de Cristo",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a3p3_sp.html",
+      "verification": "directa"
+    },
+    "46": {
+      "id": 46,
+      "title": "Catecismo de la Iglesia Católica, nn. 456–483: el Hijo de Dios se hizo hombre",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a3p1_sp.html",
+      "verification": "directa"
+    },
+    "47": {
+      "id": 47,
+      "title": "Catecismo de la Iglesia Católica, nn. 2759–2760: la oración del Señor",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p4s2_sp.html",
+      "verification": "directa"
+    },
+    "48": {
+      "id": 48,
+      "title": "Catecismo de la Iglesia Católica, nn. 1499–1532: Cristo médico y cuidado de los enfermos",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html",
+      "verification": "directa"
+    },
+    "49": {
+      "id": 49,
+      "title": "Catecismo de la Iglesia Católica, nn. 638–658: resurrección de Jesucristo",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a5p2_sp.html",
+      "verification": "directa"
+    },
+    "51": {
+      "id": 51,
+      "title": "Catecismo de la Iglesia Católica, nn. 595–623: pasión y muerte redentora de Cristo",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p122a4p2_sp.html",
+      "verification": "directa"
+    },
+    "52": {
+      "id": 52,
+      "title": "Catecismo de la Iglesia Católica, nn. 687–747: Espíritu Santo y Pentecostés",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://press.vatican.va/archive/catechism_sp/p1s2c3a8_sp.html",
+      "verification": "directa"
+    },
+    "53": {
+      "id": 53,
+      "title": "Catecismo de la Iglesia Católica, nn. 659–667: Ascensión",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://press.vatican.va/archive/catechism_sp/p1s2c2a6_sp.html",
+      "verification": "directa"
+    },
+    "54": {
+      "id": 54,
+      "title": "My Jewish Learning, Shavuot 101",
+      "category": "Tradición judía",
+      "language": "Inglés",
+      "note": "Presentación de la fiesta de las semanas, su dimensión agrícola y su asociación posterior con la entrega de la Torá.",
+      "url": "https://www.myjewishlearning.com/article/shavuot-101/",
+      "verification": "índice"
+    },
+    "55": {
+      "id": 55,
+      "title": "Catecismo de la Iglesia Católica, nn. 781–810: Iglesia, cuerpo de Cristo y carismas",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p123a9p2_sp.html",
+      "verification": "directa"
+    },
+    "56": {
+      "id": 56,
+      "title": "Catecismo de la Iglesia Católica, nn. 871–945: ministerios y vocación eclesial",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p123a9p4_sp.html",
+      "verification": "directa"
+    },
+    "57": {
+      "id": 57,
+      "title": "Christopher S. Lightfoot et al., Ennion: Master of Roman Glass, The Metropolitan Museum of Art (2014), mapa del Imperio romano a la muerte de Augusto, p. 15 del PDF",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Mapa del año 14 d. C. verificado visualmente; permite ubicar regiones, no reconstruir itinerarios exactos.",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Ennion_Master_of_Roman_Glass.pdf#page=15",
+      "verification": "directa"
+    },
+    "59": {
+      "id": 59,
+      "title": "Juan Pablo II, Ángelus del 31 de octubre de 1999",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Presenta la declaración católico-luterana sobre justificación; discurso de recepción, no el texto íntegro del acuerdo.",
+      "url": "https://www.vatican.va/content/john-paul-ii/es/angelus/1999/documents/hf_jp-ii_ang_31101999.html",
+      "verification": "directa"
+    },
+    "60": {
+      "id": 60,
+      "title": "Catecismo de la Iglesia Católica, nn. 1042–1050: esperanza de cielos nuevos y tierra nueva",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://press.vatican.va/archive/catechism_sp/p123a12_sp.html",
+      "verification": "directa"
+    },
+    "61": {
+      "id": 61,
+      "title": "Catecismo: las etapas de la Revelación, nn. 50–73",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p1s1c2a1_sp.html",
+      "verification": "directa"
+    },
+    "62": {
+      "id": 62,
+      "title": "The Metropolitan Museum of Art, Assyria, 1365–609 B.C.",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Marco cronológico y cultural del Imperio asirio.",
+      "url": "https://www.metmuseum.org/es/essays/assyria-1365-609-b-c",
+      "verification": "directa"
+    },
+    "63": {
+      "id": 63,
+      "title": "The Metropolitan Museum of Art, Babylon",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Marco histórico de Babilonia y sus períodos de desarrollo.",
+      "url": "https://www.metmuseum.org/es/essays/babylon",
+      "verification": "directa"
+    },
+    "65": {
+      "id": 65,
+      "title": "Concilio Vaticano II, Nostra aetate (1965), n. 4",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Relación con el pueblo judío, rechazo del antisemitismo y de la atribución colectiva de culpa por la pasión.",
+      "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_sp.html",
+      "verification": "directa"
+    },
+    "66": {
+      "id": 66,
+      "title": "Catecismo: la justificación y la gracia, nn. 1987–2029",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://press.vatican.va/archive/catechism_sp/p3s1c3a2_sp.html",
+      "verification": "directa"
+    },
+    "67": {
+      "id": 67,
+      "title": "Catecismo: la Sagrada Escritura, nn. 101–141",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Leer el apartado indicado en la clase; distinguir el contexto bíblico y la recepción doctrinal.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html",
+      "verification": "directa"
+    },
+    "68": {
+      "id": 68,
+      "title": "Levoratti y Trusso, El Libro del Pueblo de Dios, edición digital de la Santa Sede",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Versión católica moderna de consulta externa. No se reproduce como texto integrado.",
+      "url": "https://www.vatican.va/archive/ESL0506/_INDEX.HTM",
+      "verification": "directa"
+    },
+    "69": {
+      "id": 69,
+      "title": "Universidad de Navarra, Biblia de Navarra, ficha editorial EUNSA",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Ficha de edición de referencia y comentarios; no implica acceso completo de la obra.",
+      "url": "https://www.eunsa.es/libro/biblia-de-navarra_95099/",
+      "verification": "directa"
+    },
+    "71": {
+      "id": 71,
+      "title": "Rashi, Comentario a Isaías 61 (Sefaria)",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Comentario medieval a Isaías; lectura desde su tradición, no testimonio directo del siglo I.",
+      "url": "https://www.sefaria.org/Rashi_on_Isaiah.61",
+      "verification": "directa"
+    },
+    "72": {
+      "id": 72,
+      "title": "Pontificia Comisión Bíblica, índice de documentos de la Santa Sede",
+      "category": "Estudio eclesial",
+      "language": "Varios idiomas",
+      "note": "Catálogo oficial de documentos; consultar cada texto por título, fecha y apartado.",
+      "url": "https://press.vatican.va/roman_curia/congregations/cfaith/pcb_doc_index.htm",
+      "verification": "directa"
+    },
+    "73": {
+      "id": 73,
+      "title": "USCCB, Lucas 4: texto y referencias",
+      "category": "Introducción bíblica",
+      "language": "Español",
+      "note": "Lectura de Nazaret y conexiones con Isaías y Levítico.",
+      "url": "https://bible.usccb.org/es/bible/luke/4",
+      "verification": "directa"
+    },
+    "74": {
+      "id": 74,
+      "title": "Benedicto XVI, Verbum Domini (2010)",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Exhortación sobre Palabra de Dios y vida de la Iglesia, en especial nn. 29–49 sobre interpretación.",
+      "url": "https://www.vatican.va/content/benedict-xvi/es/apost_exhortations/documents/hf_ben-xvi_exh_20100930_verbum-domini.html",
+      "verification": "directa"
+    },
+    "75": {
+      "id": 75,
+      "title": "Santa Sede, La Biblia, índice de versiones",
+      "category": "Edición bíblica",
+      "language": "Varios idiomas",
+      "note": "Acceso a Biblias en línea; no sustituye la identificación de la edición consultada.",
+      "url": "https://www.vatican.va/content/bibbia/es.html",
+      "verification": "directa"
+    },
+    "76": {
+      "id": 76,
+      "title": "El Libro del Pueblo de Dios, Lucas 4",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Capítulo de la escena de Nazaret, verificado por libro y capítulo.",
+      "url": "https://www.vatican.va/archive/ESL0506/_PVM.HTM",
+      "verification": "directa"
+    },
+    "77": {
+      "id": 77,
+      "title": "El Libro del Pueblo de Dios, Isaías 61",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Capítulo del anuncio profético de liberación y restauración.",
+      "url": "https://www.vatican.va/archive/ESL0506/_PBB.HTM",
+      "verification": "directa"
+    },
+    "78": {
+      "id": 78,
+      "title": "Sefaria, Isaías 61",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Texto hebreo y recursos de la biblioteca digital para comparar el pasaje.",
+      "url": "https://www.sefaria.org/Isaiah.61",
+      "verification": "directa"
+    },
+    "79": {
+      "id": 79,
+      "title": "El Libro del Pueblo de Dios, Isaías 58",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Capítulo sobre ayuno y justicia, verificado por libro y capítulo.",
+      "url": "https://www.vatican.va/archive/ESL0506/_PB8.HTM",
+      "verification": "directa"
+    },
+    "80": {
+      "id": 80,
+      "title": "Sefaria, Isaías 58",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Texto hebreo del contexto de ayuno y justicia.",
+      "url": "https://www.sefaria.org/Isaiah.58",
+      "verification": "directa"
+    },
+    "81": {
+      "id": 81,
+      "title": "El Libro del Pueblo de Dios, Levítico 25",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Capítulo del jubileo y retorno a patrimonio y familia.",
+      "url": "https://www.vatican.va/archive/ESL0506/_P3A.HTM",
+      "verification": "directa"
+    },
+    "82": {
+      "id": 82,
+      "title": "Sefaria, Levítico 25",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Texto hebreo del calendario sabático y jubilar.",
+      "url": "https://www.sefaria.org/Leviticus.25",
+      "verification": "directa"
+    },
+    "83": {
+      "id": 83,
+      "title": "El Libro del Pueblo de Dios, Lucas 24",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Capítulo de la resurrección y relectura de las Escrituras.",
+      "url": "https://press.vatican.va/archive/ESL0506/_PW6.HTM",
+      "verification": "directa"
+    },
+    "84": {
+      "id": 84,
+      "title": "My Jewish Learning, Bible 101",
+      "category": "Tradición judía",
+      "language": "Inglés",
+      "note": "Presentación introductoria de las divisiones del Tanaj y sus 24 libros.",
+      "url": "https://www.myjewishlearning.com/article/bible-101/",
+      "verification": "índice"
+    },
+    "85": {
+      "id": 85,
+      "title": "A. J. Berkovitz, Creating the Jewish Canon, My Jewish Learning",
+      "category": "Tradición judía",
+      "language": "Inglés",
+      "note": "Introducción histórica a la selección de libros en el judaísmo.",
+      "url": "https://www.myjewishlearning.com/article/creating-the-jewish-canon/",
+      "verification": "índice"
+    },
+    "86": {
+      "id": 86,
+      "title": "SBL Greek New Testament, Lucas 4 (Bible Gateway)",
+      "category": "Fuente textual comparada",
+      "language": "Griego",
+      "note": "Texto griego de consulta externa; edición crítica moderna.",
+      "url": "https://www.biblegateway.com/passage/?search=Luke+4&version=SBLGNT",
+      "verification": "directa"
+    },
+    "87": {
+      "id": 87,
+      "title": "SBL Greek New Testament, Lucas 24,44–49 (Bible Gateway)",
+      "category": "Fuente textual comparada",
+      "language": "Griego",
+      "note": "Texto griego de consulta externa para cotejar Ley, Profetas y Salmos.",
+      "url": "https://www.biblegateway.com/passage/?search=Luke+24%3A44-49&version=SBLGNT",
+      "verification": "directa"
+    },
+    "88": {
+      "id": 88,
+      "title": "Leonard J. Greenspoon; William A. Ross (rev.), Septuagint, Oxford Bibliographies (2011, versión 2024)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Extracto sobre origen y diversidad del corpus griego. La obra completa puede requerir acceso. DOI 10.1093/obo/9780195393361-0097.",
+      "url": "https://academic.oup.com/reference/62341/reference-article-abstract/561720572",
+      "verification": "directa"
+    },
+    "89": {
+      "id": 89,
+      "title": "USCCB, Isaías 56 y notas",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Contexto de la comunidad posexílica y acogida en la alianza.",
+      "url": "https://bible.usccb.org/bible/isaiah/56?10=",
+      "verification": "directa"
+    },
+    "90": {
+      "id": 90,
+      "title": "USCCB, Isaías 61 y notas",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Contexto del anuncio a los pobres y la restauración de Sion.",
+      "url": "https://bible.usccb.org/bible/isaiah/61",
+      "verification": "índice"
+    },
+    "91": {
+      "id": 91,
+      "title": "Sefaria, Tanakh",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Biblioteca de los libros del Tanaj y su recepción judía.",
+      "url": "https://www.sefaria.org/texts/Tanakh",
+      "verification": "directa"
+    },
+    "101": {
+      "id": 101,
+      "title": "Félix Torres Amat, La Sagrada Biblia (1883–1884). Emendatio, ficha y facsímiles",
+      "category": "Edición bíblica",
+      "language": "Español",
+      "note": "Texto bíblico histórico integrado en la escuela; transcripción CC0.",
+      "url": "https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/",
+      "verification": "directa"
+    },
+    "102": {
+      "id": 102,
+      "title": "Jewish Publication Society, JPS Tanakh Customer Guide",
+      "category": "Tradición judía",
+      "language": "Inglés",
+      "note": "Presentación editorial judía de las tres partes del Tanaj y de sus traducciones; no es una historia crítica del canon.",
+      "url": "https://jps.org/resources/tanakh-customer-guide/",
+      "verification": "directa"
+    },
+    "103": {
+      "id": 103,
+      "title": "Timothy H. Lim, The Formation of the Jewish Canon (Yale University Press, 2013)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Ficha y resumen accesible del estudio sobre colecciones autoritativas y la formación del canon; el libro completo puede requerir acceso.",
+      "url": "https://academic.oup.com/yale-scholarship-online/book/29755",
+      "verification": "directa"
+    },
+    "104": {
+      "id": 104,
+      "title": "Pontificia Comisión Bíblica, La interpretación de la Biblia en la Iglesia (1993), I y III",
+      "category": "Estudio eclesial",
+      "language": "Inglés",
+      "note": "Texto inglés en el archivo académico Dialogika (no es una publicación directa de la Santa Sede). Presenta métodos y lectura en la Iglesia.",
+      "url": "https://www.ccjr.us/dialogika-resources/documents-and-statements/roman-catholic/vatican-curia/pbc-1993",
+      "verification": "índice"
+    },
+    "105": {
+      "id": 105,
+      "title": "USCCB, Introducción al Génesis (New American Bible, Revised Edition)",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Estructura, grandes relatos y composición del Génesis; orientación exegética, no definición doctrinal.",
+      "url": "https://bible.usccb.org/bible/genesis/0",
+      "verification": "directa"
+    },
+    "106": {
+      "id": 106,
+      "title": "USCCB, Introducción al Éxodo",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Liberación, alianza y santuario como ejes narrativos.",
+      "url": "https://bible.usccb.org/bible/exodus/0",
+      "verification": "directa"
+    },
+    "107": {
+      "id": 107,
+      "title": "USCCB, Introducción al Levítico",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Culto, pureza y santidad como temas literarios y religiosos.",
+      "url": "https://bible.usccb.org/bible/leviticus/0",
+      "verification": "directa"
+    },
+    "108": {
+      "id": 108,
+      "title": "USCCB, Introducción a Números",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Organización literaria del viaje por el desierto, censos y conflictos.",
+      "url": "https://bible.usccb.org/bible/numbers/0",
+      "verification": "directa"
+    },
+    "109": {
+      "id": 109,
+      "title": "USCCB, Introducción al Deuteronomio",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Discurso, alianza, ley y relación con la historia de Israel.",
+      "url": "https://bible.usccb.org/bible/deuteronomy/0",
+      "verification": "índice"
+    },
+    "110": {
+      "id": 110,
+      "title": "USCCB, Introducción a Jueces",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Ciclos de liberación, conflictos y evaluación de la conducta de Israel.",
+      "url": "https://bible.usccb.org/bible/judges/0",
+      "verification": "índice"
+    },
+    "111": {
+      "id": 111,
+      "title": "USCCB, Introducción a Amós",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Situación del profeta y alcance de la denuncia en el reino del norte.",
+      "url": "https://bible.usccb.org/bible/amos/0",
+      "verification": "índice"
+    },
+    "112": {
+      "id": 112,
+      "title": "USCCB, Introducción a Isaías",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Horizontes históricos y literarios de las diversas secciones del libro.",
+      "url": "https://bible.usccb.org/bible/isaiah/0",
+      "verification": "índice"
+    },
+    "113": {
+      "id": 113,
+      "title": "USCCB, Introducción a Jeremías",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Vocación del profeta, caída de Judá y desarrollo del libro.",
+      "url": "https://bible.usccb.org/bible/jeremiah/0",
+      "verification": "índice"
+    },
+    "114": {
+      "id": 114,
+      "title": "USCCB, Introducción a Job",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Estructura del relato y los diálogos sobre el sufrimiento.",
+      "url": "https://bible.usccb.org/bible/job/0",
+      "verification": "índice"
+    },
+    "115": {
+      "id": 115,
+      "title": "USCCB, Introducción a Sabiduría",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Contexto judío helenístico y temas de justicia y esperanza.",
+      "url": "https://bible.usccb.org/bible/wisdom/0",
+      "verification": "directa"
+    },
+    "116": {
+      "id": 116,
+      "title": "USCCB, Introducción a Daniel",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Relatos de corte, visiones y apocalíptica; contexto de composición y marco narrado.",
+      "url": "https://bible.usccb.org/bible/daniel/0",
+      "verification": "índice"
+    },
+    "117": {
+      "id": 117,
+      "title": "USCCB, Introducción a 1 Macabeos",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Marco helenístico y perspectiva histórica de la revuelta macabea.",
+      "url": "https://bible.usccb.org/bible/1maccabees/0",
+      "verification": "índice"
+    },
+    "118": {
+      "id": 118,
+      "title": "USCCB, Introducción al Evangelio de Marcos",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Estructura narrativa, identidad de Jesús y discipulado.",
+      "url": "https://bible.usccb.org/bible/mark/0",
+      "verification": "directa"
+    },
+    "119": {
+      "id": 119,
+      "title": "USCCB, Introducción al Evangelio de Lucas",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Narración lucana, salvación, misión y relación con Hechos.",
+      "url": "https://bible.usccb.org/bible/luke/0",
+      "verification": "índice"
+    },
+    "120": {
+      "id": 120,
+      "title": "USCCB, Introducción a Gálatas",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Contexto de la carta, libertad, circuncisión y fe.",
+      "url": "https://bible.usccb.org/bible/galatians/0",
+      "verification": "índice"
+    },
+    "121": {
+      "id": 121,
+      "title": "USCCB, Introducción a Hebreos",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Género exhortativo, sacerdocio y mediación de Cristo.",
+      "url": "https://bible.usccb.org/bible/hebrews/0",
+      "verification": "índice"
+    },
+    "122": {
+      "id": 122,
+      "title": "USCCB, Introducción al Apocalipsis",
+      "category": "Introducción bíblica",
+      "language": "Inglés",
+      "note": "Género apocalíptico, simbolismo y destinatarios históricos.",
+      "url": "https://bible.usccb.org/bible/revelation/0",
+      "verification": "índice"
+    },
+    "123": {
+      "id": 123,
+      "title": "Catecismo de la Iglesia Católica, nn. 1716–1729: nuestra vocación a la bienaventuranza",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Bienaventuranzas, deseo de felicidad y horizonte de comunión con Dios.",
+      "url": "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p3s1c1a2_sp.html",
+      "verification": "directa"
+    },
+    "124": {
+      "id": 124,
+      "title": "Flavio Josefo, Antigüedades judías, XVIII, 1, traducción inglesa de William Whiston (LacusCurtius, University of Chicago)",
+      "category": "Fuente histórica primaria",
+      "language": "Inglés",
+      "note": "Fuente antigua: describe corrientes judías y el contexto del censo. Se analiza su voz narrativa y no se toma como censo de todas las creencias.",
+      "url": "https://penelope.uchicago.edu/Josephus/ant-18.html",
+      "verification": "índice"
+    },
+    "125": {
+      "id": 125,
+      "title": "Library of Congress, Scrolls from the Dead Sea: The Qumran Community",
+      "category": "Historia y patrimonio",
+      "language": "Inglés",
+      "note": "Descripción institucional de la Regla de la Comunidad y sus manuscritos. No es una transcripción de 1QS VIII.",
+      "url": "https://www.loc.gov/exhibits/scrolls/late.html",
+      "verification": "índice"
+    },
+    "126": {
+      "id": 126,
+      "title": "Jesper Høgenhaven, The Book of Isaiah at Qumran, en The Cambridge Companion to the Book of Isaiah (2024), cap. 5",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Resumen del estudio sobre Isaías y su recepción, incluida la Regla de la Comunidad; el capítulo íntegro puede requerir acceso.",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-the-book-of-isaiah/book-of-isaiah-at-qumran/093B8E8A1EE04CEC1F0E44EBCB79BC92",
+      "verification": "índice"
+    },
+    "127": {
+      "id": 127,
+      "title": "Salmo 151, Septuaginta, edición inglesa de Lancelot C. L. Brenton (1851)",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Salmo adicional griego en una edición histórica de dominio público; se consulta como elemento comparativo, no como texto del canon católico.",
+      "url": "https://openscrollproject.org/app/lxx/PSA-151",
+      "verification": "índice"
+    },
+    "128": {
+      "id": 128,
+      "title": "Mishná, Yadayim 1,1 (Sefaria)",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Prescripciones sobre agua para la purificación de manos. La Mishná fue recopilada después de la época de Jesús.",
+      "url": "https://www.sefaria.org/Mishnah_Yadayim.1.1",
+      "verification": "directa"
+    },
+    "129": {
+      "id": 129,
+      "title": "Mishná, Yadayim 3,5 (Sefaria)",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Debates rabínicos sobre la condición de determinados escritos; no prueba un concilio único que cerrara el canon.",
+      "url": "https://www.sefaria.org/Mishnah_Yadayim.3.5",
+      "verification": "directa"
+    },
+    "130": {
+      "id": 130,
+      "title": "Mishná, Pirkei Avot 1,2 (Sefaria)",
+      "category": "Fuente judía primaria",
+      "language": "Hebreo / inglés",
+      "note": "Enseñanza atribuida a Simón el Justo sobre Torá, culto y obras de bondad; situar la recopilación en su época.",
+      "url": "https://www.sefaria.org/Pirkei_Avot.1.2",
+      "verification": "directa"
+    },
+    "131": {
+      "id": 131,
+      "title": "Catecismo de la Iglesia Católica, nn. 2558–2565: la oración en la vida cristiana",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Oración como don, alianza y comunión, con fundamento en la vida de fe.",
+      "url": "https://www.vatican.va/content/dam/wss/archive/catechism_sp/p4s1_sp.html",
+      "verification": "directa"
+    },
+    "132": {
+      "id": 132,
+      "title": "Michael A. Knibb, The Community Rule, en The Qumran Community (Cambridge University Press)",
+      "category": "Investigación académica",
+      "language": "Inglés",
+      "note": "Resumen del estudio de 1QS sobre las normas y la teología de la comunidad; el capítulo completo puede requerir acceso.",
+      "url": "https://www.cambridge.org/core/books/abs/qumran-community/community-rule/812EAE4C6CCE79501F0914FA6210AED7",
+      "verification": "índice"
+    },
+    "133": {
+      "id": 133,
+      "title": "Catecismo de la Iglesia Católica, nn. 683–686: Creo en el Espíritu Santo",
+      "category": "Magisterio",
+      "language": "Español",
+      "note": "Introducción doctrinal sobre el Espíritu Santo en la vida trinitaria y el don de la fe.",
+      "url": "https://www.vatican.va/archive/catechism_sp/p1s2c3_sp.html",
+      "verification": "directa"
+    },
+    "134": {
+      "id": 134,
+      "title": "El Libro del Pueblo de Dios, Génesis 32",
+      "url": "https://www.vatican.va/archive/ESL0506/_PX.HTM",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Cotejo de Gn 32,6–12 y 23–33 con numeración histórica.",
+      "verification": "directa"
+    },
+    "135": {
+      "id": 135,
+      "title": "Santa Sede, Biblia en castellano, Génesis 50",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/genesi/capitolo-50.index.html",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Compara Gn 50,22–26 con vv. 22–25 de Torres Amat.",
+      "verification": "directa"
+    },
+    "136": {
+      "id": 136,
+      "title": "Santa Sede, Biblia en castellano, Éxodo 40",
+      "url": "https://www.vatican.va/content/bibbia/es/antico-testamento/pentateuco/esodo/capitolo-40.index.html",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Compara Ex 40,34–38 con vv. 32–36 de la edición histórica.",
+      "verification": "directa"
+    },
+    "137": {
+      "id": 137,
+      "title": "El Libro del Pueblo de Dios, Jueces 21",
+      "url": "https://www.vatican.va/archive/ESL0506/_P6N.HTM",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "La conclusión numerada como 21,25 aparece en el v. 24 de Torres Amat.",
+      "verification": "directa"
+    },
+    "138": {
+      "id": 138,
+      "title": "USCCB, 1 Reyes 5 (New American Bible, Revised Edition)",
+      "url": "https://bible.usccb.org/bible/1kings/5",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Compara numeración moderna de 1 Re 5 con 1 Re 4,21–34 y 5,1–18 de Torres Amat.",
+      "verification": "directa"
+    },
+    "139": {
+      "id": 139,
+      "title": "Santa Sede, Biblia en castellano, 1 Tesalonicenses 4",
+      "url": "https://www.vatican.va/content/bibbia/es/nuovo-testamento/lettere-paoline/tessalonicesi-1/capitolo-4.index.html",
+      "category": "Fuente textual comparada",
+      "language": "Español",
+      "note": "Compara 1 Tes 4,13–18 con vv. 12–17 de Torres Amat.",
+      "verification": "directa"
+    },
+    "140": {
+      "id": 140,
+      "title": "Biblia Sacra Vulgata, Lucas 4,19–21 (Bible Gateway)",
+      "url": "https://www.biblegateway.com/passage/?search=Lucas+4%3A19-21&version=VULGATE",
+      "category": "Fuente textual comparada",
+      "language": "Latín",
+      "note": "Cotejo de la mención a la retribución con el texto griego crítico y las traducciones modernas.",
+      "verification": "índice"
+    },
+    "141": {
+      "id": 141,
+      "title": "USCCB, Marcos 16, notas a 16,1–8 y 16,9–20",
+      "url": "https://bible.usccb.org/bible/mark/16",
+      "category": "Fuente textual comparada",
+      "language": "Inglés",
+      "note": "Distingue los finales manuscritos, la historia literaria y la recepción canónica católica de Mc 16,9–20.",
+      "verification": "directa"
+    }
+  },
+  "guides": {
+    "1": [
+      "Jesús no leyó una Biblia cristiana de 73 libros. Compará la estructura actual del Tanaj con la diversidad documentada en la época del Segundo Templo. El reconocimiento de la Torá y los profetas no prueba que toda colección judía estuviera cerrada de forma idéntica. Lucas interpreta las Escrituras de Israel desde la misión y la Pascua de Jesús; esa afirmación confesional no elimina el sentido judío de los escritos.",
+      [
+        [
+          102,
+          "Identificá las tres divisiones del Tanaj."
+        ],
+        [
+          103,
+          "Contrastá la formación progresiva del canon con la diversidad manuscrita."
+        ],
+        [
+          41,
+          "Reconocé los tipos de documentos hallados."
+        ],
+        [
+          1,
+          "Leé los nn. 19–22 para distinguir recepción judía y cristiana."
+        ],
+        [
+          140,
+          "Lc 4,19: comparar la variante de la tradición latina con el texto griego crítico."
+        ]
+      ]
+    ],
+    "2": [
+      "Distinguí la composición de un escrito, las copias que lo transmiten y la lista canónica que reconoce una comunidad. Una variante manuscrita no implica que el relato carezca de sentido; constituye un dato para comparar testigos. La inspiración, en la perspectiva católica, reconoce tanto la iniciativa divina como la verdadera participación de autores humanos. El proceso literario no es una simple transcripción instantánea.",
+      [
+        [
+          103,
+          "Historia de colecciones y canon."
+        ],
+        [
+          41,
+          "Diversidad de testigos."
+        ],
+        [
+          21,
+          "Nn. 7–13: transmisión, inspiración e interpretación."
+        ],
+        [
+          67,
+          "Nn. 101–141: Escritura y canon."
+        ]
+      ]
+    ],
+    "3": [
+      "El género orienta qué tipo de verdad comunica un texto. Una genealogía, una parábola, una ley y un poema requieren preguntas diferentes. La investigación histórica compara fuentes y sus propósitos, sin confundir género con ausencia de verdad. En la lectura católica, atender a la intención de los autores y al conjunto de la Escritura son operaciones complementarias.",
+      [
+        [
+          104,
+          "Sección I: métodos y acercamientos."
+        ],
+        [
+          21,
+          "N. 12: géneros y circunstancias."
+        ],
+        [
+          24,
+          "Considerá las dificultades interpretativas de la verdad bíblica."
+        ]
+      ]
+    ],
+    "4": [
+      "Una investigación comienza con una pregunta delimitada, una observación textual y un contexto. La interpretación no termina en una hipótesis sobre el pasado: la recepción canónica, eclesial y pastoral exige distinguir evidencia y aplicación. En lugar de buscar un versículo que justifique una opinión, examiná qué dice el texto, cómo lo recibe la tradición y qué conclusión puede sostenerse.",
+      [
+        [
+          104,
+          "I y III: métodos y lectura en la Iglesia."
+        ],
+        [
+          74,
+          "Nn. 29–49: hermenéutica y vida eclesial."
+        ],
+        [
+          21,
+          "N. 12: criterios de interpretación."
+        ]
+      ]
+    ],
+    "5": [
+      "Gn 1 y Gn 2 presentan la creación con estructuras y énfasis diferentes. Leelos como relatos teológicos, no como modelos científicos rivales. La relación con Dios, la dignidad de la persona y el cuidado de la tierra son cuestiones centrales. El ser humano es criatura e imagen de Dios, por lo que el dominio no equivale al derecho de destruir.",
+      [
+        [
+          105,
+          "Estructura y relatos de origen."
+        ],
+        [
+          7,
+          "Imagen de Dios y unidad de la persona."
+        ],
+        [
+          8,
+          "Nn. 65–75: creación y relaciones humanas."
+        ]
+      ]
+    ],
+    "6": [
+      "En Gn 3–11 el mal se presenta en la ruptura de relaciones, la violencia y el juicio. Comparar narraciones de diluvio con Atrahasis y Gilgamesh permite advertir un horizonte cultural compartido. La existencia de semejanzas no demuestra por sí sola una dependencia concreta; observá qué afirma Génesis acerca de Dios, la vida y la alianza. La teología católica distingue el misterio del pecado de la responsabilidad de cada persona.",
+      [
+        [
+          105,
+          "Ubicá los relatos primordiales en el conjunto del libro."
+        ],
+        [
+          10,
+          "Evidencia material de una tradición de diluvio."
+        ],
+        [
+          11,
+          "Contexto literario de la epopeya."
+        ],
+        [
+          9,
+          "Ver pecado original y promesa de salvación."
+        ]
+      ]
+    ],
+    "7": [
+      "En Gn 12–22 la promesa de tierra, descendencia y bendición estructura la vida de Abraham y Sara. Leé las decisiones humanas dentro de los relatos sin transformar todas las conductas de los patriarcas en normas. Pablo recibe la figura de Abraham para pensar la fe y la promesa; su argumento no elimina el horizonte de Israel.",
+      [
+        [
+          105,
+          "Enlazá la historia patriarcal con los relatos de origen."
+        ],
+        [
+          12,
+          "Fe y obediencia de Abraham."
+        ],
+        [
+          13,
+          "Contrastá una hipótesis de composición con el sentido narrativo."
+        ]
+      ]
+    ],
+    "8": [
+      "Las historias de Jacob, José y las matriarcas vinculan parentesco, rivalidad, migración y reconciliación. El relato de José prepara el escenario de Éxodo y distingue la intención dañina de sus hermanos de la preservación de vida. La providencia no es justificación moral del daño ni exime de responsabilidad.",
+      [
+        [
+          14,
+          "Relaciones familiares e identidad colectiva."
+        ],
+        [
+          15,
+          "Coherencia y tensiones literarias del relato de José."
+        ],
+        [
+          6,
+          "Nn. 302–324: providencia y libertad."
+        ]
+      ]
+    ],
+    "9": [
+      "Éxodo sitúa la identidad de Israel en la liberación y la alianza. Las fuentes egipcias permiten estudiar condiciones de trabajo y relaciones de dependencia, pero no prueban cada episodio de la narración. La lectura cristiana del paso del mar en relación con el bautismo es una recepción tipológica, no sustitución de la memoria israelita.",
+      [
+        [
+          106,
+          "Arquitectura de liberación y alianza."
+        ],
+        [
+          17,
+          "Hipótesis históricas: distinguir evidencias y propuestas."
+        ],
+        [
+          18,
+          "Trabajo y esclavitud en documentación egipcia."
+        ],
+        [
+          16,
+          "Nn. 1217–1222: figuras del bautismo."
+        ]
+      ]
+    ],
+    "10": [
+      "La ley del Sinaí se presenta en relación con la liberación anterior, no como una exigencia separada de la historia de la alianza. Comparar leyes antiguas de Mesopotamia permite reconocer formas de argumentación jurídica y diferencias de finalidad. En la lectura católica, la Ley nueva se comprende desde Cristo y la caridad, no como desprecio de la Torá.",
+      [
+        [
+          106,
+          "Sinaí dentro de la narración de Éxodo."
+        ],
+        [
+          22,
+          "Compará la estela con los géneros jurídicos bíblicos."
+        ],
+        [
+          19,
+          "Ley antigua y ley evangélica, nn. 1961–1986."
+        ]
+      ]
+    ],
+    "11": [
+      "El santuario, las ofrendas y las normas de pureza ordenan relaciones de culto y comunidad. Pureza ritual no es sinónimo automático de culpa moral. Hebreos recibe el vocabulario cultual para pensar la mediación de Cristo, sin describir el judaísmo posterior a la destrucción del templo ni cada una de sus prácticas.",
+      [
+        [
+          107,
+          "Distinguir grandes secciones de culto y santidad."
+        ],
+        [
+          121,
+          "Mediación de Cristo en la argumentación de Hebreos."
+        ],
+        [
+          23,
+          "Orden sagrado en la recepción católica."
+        ]
+      ]
+    ],
+    "12": [
+      "La fiesta bíblica une calendario, memoria y vida comunitaria. El desierto presenta ensayo, conflicto, alimento y dependencia de Dios. No confundas las disposiciones del texto antiguo con todas las prácticas judías actuales. La Pascua cristiana y el memorial eucarístico reciben motivos de la historia de Israel en una confesión propia.",
+      [
+        [
+          108,
+          "Contexto narrativo de peregrinación."
+        ],
+        [
+          107,
+          "El calendario cultual en el horizonte de la santidad."
+        ],
+        [
+          54,
+          "Shavuot en su desarrollo histórico."
+        ],
+        [
+          20,
+          "Nn. 1362–1372: memorial eucarístico."
+        ]
+      ]
+    ],
+    "13": [
+      "Josué y Jueces forman parte de una historia teológica con relatos de tierra, conflicto y fidelidad. La retórica antigua de conquista no debe convertirse en permiso religioso para la violencia presente. La arqueología, la comparación literaria y la interpretación doctrinal tienen competencias distintas. Es necesario leer los relatos difíciles en contexto y en la unidad de la Escritura.",
+      [
+        [
+          110,
+          "Ciclos y composición de Jueces."
+        ],
+        [
+          24,
+          "Apartados sobre violencia y dificultad de la interpretación."
+        ],
+        [
+          21,
+          "Nn. 12 y 15: género y horizonte de los libros antiguos."
+        ]
+      ]
+    ],
+    "14": [
+      "La monarquía en Samuel aparece bajo evaluación profética: elección y autoridad no garantizan rectitud moral. La estela de Tel Dan constituye un testimonio extrabíblico limitado y no una confirmación de toda la biografía de David. La promesa dinástica se recibe de modos distintos en la historia de Israel y en la confesión mesiánica cristiana.",
+      [
+        [
+          25,
+          "Ficha epigráfica: qué afirma y qué no permite concluir."
+        ],
+        [
+          26,
+          "Nn. 436–440: el título Cristo."
+        ],
+        [
+          21,
+          "N. 15: valor de las narraciones de Israel."
+        ]
+      ]
+    ],
+    "15": [
+      "El templo y el reino dividido se comprenden en relación con las redes regionales, los recursos y la memoria de la alianza. El narrador de Reyes evalúa conductas de los reyes desde criterios religiosos. Las relaciones comerciales con Fenicia ayudan a contextualizar la construcción y la política, sin hacer de un relato antiguo una reconstrucción arqueológica completa.",
+      [
+        [
+          28,
+          "Vínculos con Fenicia y el comercio."
+        ],
+        [
+          25,
+          "Testimonio de la casa de David."
+        ],
+        [
+          27,
+          "Nn. 583–586: Jesús y el templo."
+        ]
+      ]
+    ],
+    "16": [
+      "Los imperios asirio, babilónico y persa no son etapas equivalentes. Reconocé sus diferentes cronologías, formas de dominación y testimonios. Una inscripción real busca afirmar autoridad: comparala con los relatos de Judá sin suponer que tienen idéntico propósito. El exilio y la restauración integran tanto procesos históricos como interpretaciones teológicas.",
+      [
+        [
+          62,
+          "Cronología y poder de Asiria."
+        ],
+        [
+          29,
+          "Campaña de Senaquerib: registro real y límites."
+        ],
+        [
+          63,
+          "Marco babilónico."
+        ],
+        [
+          30,
+          "Ciro, exilio y documentos."
+        ]
+      ]
+    ],
+    "17": [
+      "Amós, Oseas y Miqueas vinculan fidelidad religiosa con la vida social. Antes de aplicar una denuncia profética, identificá quién habla, qué conducta se critica y a qué comunidad se dirige. El contexto asirio ayuda a situar las tensiones, pero no reemplaza la lectura de cada oráculo. Una aplicación actual necesita hechos y responsabilidad.",
+      [
+        [
+          111,
+          "Contexto del profeta Amós."
+        ],
+        [
+          62,
+          "Hegemonía asiria y cronología."
+        ],
+        [
+          24,
+          "Criterios para pasajes difíciles."
+        ]
+      ]
+    ],
+    "18": [
+      "Isaías contiene horizontes literarios e históricos diversos. Las promesas de esperanza davídica en su contexto de crisis política no deben confundirse con una predicción fotográfica de acontecimientos posteriores. La tradición cristiana reconoce su recepción mesiánica, mientras la lectura del texto de Israel mantiene su propio valor.",
+      [
+        [
+          112,
+          "Distinguir secciones y momentos del libro."
+        ],
+        [
+          31,
+          "La crisis de Jerusalén y los testimonios asirios."
+        ],
+        [
+          26,
+          "El título mesiánico en la fe católica."
+        ]
+      ]
+    ],
+    "19": [
+      "Jeremías y Ezequiel interpretan una crisis nacional y religiosa con imágenes de juicio, restauración, corazón y Espíritu. La nueva alianza no debe presentarse como rechazo de Israel. La recepción cristiana articula estos motivos con Cristo y la vida sacramental; distinguí el mensaje profético de su recepción posterior.",
+      [
+        [
+          113,
+          "Ubicá a Jeremías en la crisis de Judá."
+        ],
+        [
+          30,
+          "Exilio y retorno: fuentes históricas."
+        ],
+        [
+          32,
+          "Recepción cristiana del anuncio del Espíritu."
+        ]
+      ]
+    ],
+    "20": [
+      "Los cantos del Siervo se inscriben en el horizonte de restauración de Israel. La identidad de la figura admite interpretaciones diversas, que deben argumentarse a partir del contexto. La lectura cristiana de su sufrimiento y misión no autoriza a negar el sentido judío ni a idealizar el sufrimiento de otras personas.",
+      [
+        [
+          112,
+          "Isaías 40–55 y el contexto del exilio."
+        ],
+        [
+          126,
+          "Recepción antigua de Isaías, accesible en resumen."
+        ],
+        [
+          33,
+          "Historia de la Revelación en clave católica."
+        ]
+      ]
+    ],
+    "21": [
+      "El retorno a Judá bajo dominio persa no fue un acontecimiento uniforme vivido por toda la población. El Segundo Templo, la reorganización comunitaria y la diáspora requieren distinguir testimonios, fechas e hipótesis. La memoria del exilio participa en el modo en que los escritos interpretan pertenencia y esperanza.",
+      [
+        [
+          30,
+          "Ciro y la diáspora de Judá."
+        ],
+        [
+          63,
+          "Contexto de Babilonia."
+        ],
+        [
+          39,
+          "Contexto posterior de Judea en redes regionales; no se usa para fechar el retorno persa."
+        ]
+      ]
+    ],
+    "22": [
+      "Los salmos ofrecen formas comunitarias de alabanza, súplica, confianza y lamento. Job cuestiona explicaciones que deducen la culpa personal a partir del sufrimiento. El género poético permite expresar dolor y protesta dentro de la relación con Dios. La fe no exige convertir cada desgracia en una explicación causal simple.",
+      [
+        [
+          114,
+          "Estructura y diálogo de Job."
+        ],
+        [
+          34,
+          "Nn. 2568–2597: oración de Israel."
+        ],
+        [
+          6,
+          "Nn. 309–314: providencia y misterio del mal."
+        ]
+      ]
+    ],
+    "23": [
+      "La sabiduría bíblica examina la vida cotidiana, el conocimiento, el deseo y la justicia. No todos los libros sapienciales ofrecen el mismo tipo de enseñanza: distinguí proverbio, diálogo, poema y reflexión. La recepción católica de los deuterocanónicos reconoce su inspiración, sin exigir que todas sus formulaciones sean idénticas.",
+      [
+        [
+          36,
+          "Torá y tradiciones de sabiduría."
+        ],
+        [
+          115,
+          "Marco literario de Sabiduría."
+        ],
+        [
+          67,
+          "N. 120: canon de la Escritura."
+        ]
+      ]
+    ],
+    "24": [
+      "Daniel conserva relatos y visiones donde se enfrentan poder y fidelidad. La composición apocalíptica y los contextos narrados requieren distinguir épocas y símbolos. Los deuterocanónicos incluyen géneros diversos; la recepción canónica católica no establece una inspiración de menor grado. La esperanza de resurrección se desarrolla históricamente sin reducirse a una única imagen.",
+      [
+        [
+          116,
+          "Daniel: estructura y género."
+        ],
+        [
+          37,
+          "Representación literaria de la persecución de Antíoco IV."
+        ],
+        [
+          115,
+          "Sabiduría y destino de los justos."
+        ],
+        [
+          38,
+          "Nn. 988–1019: resurrección."
+        ]
+      ]
+    ],
+    "25": [
+      "El helenismo abrió redes culturales y cambios de poder; la revuelta macabea y las intervenciones romanas corresponden a etapas distintas. Los libros de Macabeos interpretan los acontecimientos desde perspectivas propias. El conflicto no permite describir a todo el judaísmo antiguo como una sola posición religiosa o política.",
+      [
+        [
+          117,
+          "Marco de 1 Macabeos y su propósito."
+        ],
+        [
+          37,
+          "Daniel y el contexto de persecución."
+        ],
+        [
+          39,
+          "Contexto de Judea entre imperios en época posterior."
+        ]
+      ]
+    ],
+    "26": [
+      "El templo, las sinagogas y las distintas corrientes judías no eran instituciones o grupos idénticos. Josefo escribe retrospectivamente, en griego y para lectores del mundo romano. Comparar su clasificación con Hechos permite reconocer convergencias y diferencias sin tratar ambas obras como encuestas exhaustivas.",
+      [
+        [
+          124,
+          "Libro XVIII, cap. 1: corrientes judías y contexto político."
+        ],
+        [
+          39,
+          "Contexto material y cultural de Judea."
+        ],
+        [
+          41,
+          "Variedad de textos del desierto."
+        ],
+        [
+          65,
+          "N. 4: respeto al judaísmo en la lectura católica."
+        ]
+      ]
+    ],
+    "27": [
+      "Los rollos del desierto, la Septuaginta y la literatura de diáspora muestran diversidad de testimonios y de lenguas. Una traducción distinta puede provenir de una elección del traductor o de una variante del texto de base. No confundas ambas hipótesis. La consulta de Isaías en Qumrán permite comparar recepciones antiguas sin identificar automáticamente un grupo con el cristianismo.",
+      [
+        [
+          43,
+          "Lenguas y escrituras de los manuscritos."
+        ],
+        [
+          42,
+          "Gran Rollo de Isaías."
+        ],
+        [
+          88,
+          "Extracto sobre la Septuaginta."
+        ],
+        [
+          126,
+          "Recepción de Isaías en Qumrán."
+        ]
+      ]
+    ],
+    "28": [
+      "La Mishná y los midrashim son obras con historias de transmisión y recopilación que requieren datación. Una máxima atribuida a un maestro antiguo no es por ello una transcripción de una conversación del siglo I. La tradición oral se estudia comparando la forma conservada, su género y su posterior recepción.",
+      [
+        [
+          44,
+          "Avot 1,1: cadena de transmisión."
+        ],
+        [
+          130,
+          "Avot 1,2: enseñanza reunida."
+        ],
+        [
+          128,
+          "Yadayim 1,1: pureza ritual."
+        ],
+        [
+          129,
+          "Yadayim 3,5: debates sobre escritos."
+        ]
+      ]
+    ],
+    "29": [
+      "Los evangelios proclaman a Jesús mediante narraciones compuestas para comunidades concretas. La comparación literaria permite observar coincidencias y diferencias, sin que toda diferencia establezca una contradicción. La investigación histórica y la confesión de fe se distinguen y se relacionan. La Iglesia reconoce la verdad de los evangelios teniendo en cuenta la selección y organización de los evangelistas.",
+      [
+        [
+          118,
+          "Introducción a Marcos y su estructura."
+        ],
+        [
+          119,
+          "Introducción a Lucas."
+        ],
+        [
+          21,
+          "Nn. 18–19: carácter y transmisión de los evangelios."
+        ]
+      ]
+    ],
+    "30": [
+      "Los relatos de infancia de Mateo y Lucas tienen estructuras, genealogías y énfasis diferentes. Evitá armonizarlos de forma que borre su argumentación particular. La confesión de la encarnación no depende de resolver toda cuestión histórica acerca de la organización narrativa; el estudio de las promesas ayuda a conocer su recepción cristológica.",
+      [
+        [
+          46,
+          "Nn. 456–483: la encarnación."
+        ],
+        [
+          45,
+          "Nn. 522–534: preparación e infancia."
+        ],
+        [
+          119,
+          "Propósito del evangelio de Lucas."
+        ]
+      ]
+    ],
+    "31": [
+      "El bautismo, el desierto y la llamada de Jesús se leen en relación con el horizonte de Israel y la misión. El bautismo de Jesús en los evangelios y el sacramento cristiano no deben identificarse sin matices. Las escenas de tentación reciben textos de Deuteronomio para presentar fidelidad y misión.",
+      [
+        [
+          109,
+          "Deuteronomio: relación entre alianza y fidelidad."
+        ],
+        [
+          118,
+          "Desarrollo del comienzo de Marcos."
+        ],
+        [
+          45,
+          "Nn. 535–540: bautismo y tentaciones."
+        ],
+        [
+          16,
+          "Marco del bautismo cristiano."
+        ]
+      ]
+    ],
+    "32": [
+      "La vida religiosa de Jesús incluye oración, enseñanza y participación en las tradiciones de Israel. Una controversia concreta sobre sábado o pureza no permite juzgar a todo el judaísmo como legalista. La oración cristiana recibe la relación filial de Jesús con el Padre y el llamado a la caridad, sin convertir la fe en técnica de control de resultados.",
+      [
+        [
+          131,
+          "Nn. 2558–2565: oración como alianza y comunión."
+        ],
+        [
+          47,
+          "Nn. 2759–2760: tradición del Padrenuestro."
+        ],
+        [
+          65,
+          "N. 4: relación con el judaísmo."
+        ]
+      ]
+    ],
+    "33": [
+      "El Reino de Dios vincula acción divina, conversión, justicia, esperanza y comunidad. Las bienaventuranzas no idealizan la pobreza o el sufrimiento: anuncian la iniciativa de Dios y orientan la vida del discípulo. La plenitud del Reino no debe confundirse con el éxito de un poder político ni con fechas calculables.",
+      [
+        [
+          123,
+          "Nn. 1716–1729: felicidad y vocación cristiana."
+        ],
+        [
+          45,
+          "Nn. 541–546: anuncio del Reino."
+        ],
+        [
+          119,
+          "Horizonte de misericordia y salvación en Lucas."
+        ]
+      ]
+    ],
+    "34": [
+      "La parábola narra un mundo reconocible y puede provocar una inversión de expectativas. Identificá su destinatario, conflicto, desenlace y lugar en el Evangelio antes de decidir qué significa cada elemento. La parábola del Reino no equivale automáticamente a una normativa social aplicable palabra por palabra.",
+      [
+        [
+          119,
+          "Lugar de las parábolas en el relato de Lucas."
+        ],
+        [
+          45,
+          "N. 546: enseñanza mediante parábolas."
+        ],
+        [
+          39,
+          "Contexto cultural amplio, sin identificar automáticamente cada escena con datos arqueológicos."
+        ]
+      ]
+    ],
+    "35": [
+      "Los relatos de sanación presentan encuentros, signos de la misión de Jesús y atención a personas concretas. La enfermedad no debe interpretarse automáticamente como culpa o falta de fe. Los signos del cuarto Evangelio remiten a la identidad y misión de Cristo. La práctica sacramental y el cuidado responsable no sustituyen ni contradicen la atención profesional.",
+      [
+        [
+          45,
+          "Nn. 547–550: signos del Reino."
+        ],
+        [
+          48,
+          "Nn. 1500–1510: Cristo y los enfermos."
+        ],
+        [
+          118,
+          "Personajes y función narrativa de los encuentros."
+        ]
+      ]
+    ],
+    "36": [
+      "Los títulos Cristo, Señor e Hijo del hombre poseen trasfondos distintos y adquieren funciones concretas en cada evangelio. No todos los usos de un término son idénticos. El discipulado no exige desconocer la dignidad personal ni aceptar abusos; tomar la cruz se interpreta en relación con la fidelidad al Evangelio y toda la enseñanza de Jesús.",
+      [
+        [
+          26,
+          "Nn. 430–455: nombres y títulos."
+        ],
+        [
+          118,
+          "Identidad y discipulado como eje narrativo."
+        ],
+        [
+          46,
+          "Encarnación: quien es Jesús en la confesión católica."
+        ]
+      ]
+    ],
+    "37": [
+      "La Pascua de Israel y la Última Cena se estudian relacionando memoria, alianza y liberación. Los relatos evangélicos presentan diferencias de cronología que conviene reconocer. El memorial eucarístico católico actualiza sacramentalmente la única entrega pascual de Cristo; no constituye una repetición histórica de la crucifixión ni una sustitución de la identidad de Israel.",
+      [
+        [
+          106,
+          "El éxodo y la memoria pascual."
+        ],
+        [
+          20,
+          "Nn. 1322–1419; particularmente 1362–1372."
+        ],
+        [
+          1,
+          "Continuidad y diferencia entre lecturas."
+        ]
+      ]
+    ],
+    "38": [
+      "Los relatos de la pasión presentan hechos narrados y su interpretación teológica. No confundir la responsabilidad de personas o autoridades concretas con culpa colectiva del pueblo judío. Las alusiones a los salmos y profetas deben cotejarse dentro de ambos contextos. La fe católica confiesa el sentido redentor de la entrega de Cristo.",
+      [
+        [
+          51,
+          "Nn. 595–623: pasión y significado redentor."
+        ],
+        [
+          65,
+          "N. 4: rechazo expreso de atribución colectiva de culpa."
+        ],
+        [
+          21,
+          "N. 19: carácter de los evangelios."
+        ]
+      ]
+    ],
+    "39": [
+      "Los evangelios distinguen anuncio, encuentro y testimonio del Resucitado. La resurrección no equivale al retorno a la vida mortal anterior ni a un mecanismo biológico descrito por Pablo. La identidad del Crucificado y la transformación de su vida forman parte de la confesión cristiana. Emaús relaciona Escritura, encuentro y reconocimiento.",
+      [
+        [
+          49,
+          "Nn. 638–658: acontecimiento y significado de la resurrección."
+        ],
+        [
+          38,
+          "Nn. 988–1019: resurrección de los muertos."
+        ],
+        [
+          119,
+          "Cierre del relato lucano."
+        ]
+      ]
+    ],
+    "40": [
+      "La Ascensión y Pentecostés orientan la atención al señorío de Cristo y al testimonio con el don del Espíritu, no a cálculos del final. La fiesta judía de las semanas tiene una historia agrícola, cultual y de recepción de la Torá que debe respetarse en sus propios términos. Hechos presenta el don del Espíritu como apertura comunitaria a diversos pueblos.",
+      [
+        [
+          54,
+          "Historia y significado judío de Shavuot."
+        ],
+        [
+          53,
+          "Nn. 659–667: Ascensión."
+        ],
+        [
+          52,
+          "Nn. 687–747: Espíritu Santo."
+        ]
+      ]
+    ],
+    "41": [
+      "Hechos presenta el testimonio desde Jerusalén hacia otros pueblos y ciudades. Las redes urbanas romanas ayudan a comprender las ocasiones de viaje y encuentro, pero un mapa no prueba cada itinerario. La integración de gentiles, el discernimiento de la comunidad y la vida compartida aparecen como problemas históricos y teológicos relacionados.",
+      [
+        [
+          57,
+          "Ubicar regiones del Imperio romano en el mapa del año 14."
+        ],
+        [
+          55,
+          "Nn. 781–810: pueblo de Dios y cuerpo de Cristo."
+        ],
+        [
+          56,
+          "Nn. 871–945: vocaciones y ministerios."
+        ]
+      ]
+    ],
+    "42": [
+      "Pablo argumenta sobre promesa, fe, gracia y pertenencia a partir de problemas comunitarios concretos. El argumento de Gálatas contra imponer la circuncisión a los gentiles no equivale a condenar la Torá o a Israel. La justificación es don divino que se manifiesta en una vida de fe y amor, no mérito comprado mediante obras.",
+      [
+        [
+          120,
+          "Contexto y propósito de Gálatas."
+        ],
+        [
+          66,
+          "Nn. 1987–2029: gracia y justificación."
+        ],
+        [
+          59,
+          "Recepción ecuménica de la declaración sobre justificación."
+        ],
+        [
+          65,
+          "N. 4: respeto al pueblo judío."
+        ]
+      ]
+    ],
+    "43": [
+      "Las cartas paulinas vinculan comunión, dones y problemas concretos: rivalidades, desigualdades y conflictos de convivencia. La diversidad de carismas tiene sentido en el servicio al bien común, no como escala de dignidad. Leé la enseñanza sobre el amor en relación con la discusión de dones y comunidad que la rodea.",
+      [
+        [
+          55,
+          "Nn. 787–810: cuerpo de Cristo."
+        ],
+        [
+          52,
+          "Nn. 687–747: Espíritu Santo y misión eclesial. Para carismas, ver nn. 799–801 en el apartado del cuerpo de Cristo."
+        ],
+        [
+          20,
+          "Eucaristía y unidad de la comunidad."
+        ]
+      ]
+    ],
+    "44": [
+      "Las cartas pastorales y católicas ofrecen recomendaciones vinculadas a circunstancias y géneros propios. Las preguntas sobre transmisión y autoridad deben reconocer su contexto y recepción histórica. Santiago cuestiona la fe que no se manifiesta en responsabilidad concreta: no presenta las obras como compra de la gracia divina.",
+      [
+        [
+          56,
+          "Nn. 871–945: responsabilidades en la Iglesia."
+        ],
+        [
+          66,
+          "Nn. 1987–2029: relación entre gracia y vida creyente."
+        ],
+        [
+          55,
+          "Pueblo de Dios y comunidad."
+        ]
+      ]
+    ],
+    "45": [
+      "Hebreos interpreta la entrega de Cristo mediante imágenes de sacerdote, alianza y santuario. La relación con Melquisedec y el Día de la Expiación se construye mediante una argumentación propia que requiere atender a Génesis, Salmos y Levítico en sus contextos. La mediación única de Cristo fundamenta la recepción eucarística católica.",
+      [
+        [
+          121,
+          "Género y argumentación de Hebreos."
+        ],
+        [
+          107,
+          "Ritos y contexto de Levítico."
+        ],
+        [
+          20,
+          "Nn. 1366–1367: sacrificio y memorial."
+        ]
+      ]
+    ],
+    "46": [
+      "Apocalipsis presenta visiones para comunidades concretas de Asia Menor y utiliza imágenes de la Escritura de Israel. Las figuras no son claves para identificar a personas contemporáneas ni para calcular fechas del fin. La esperanza de la creación renovada orienta la perseverancia y el cuidado del presente.",
+      [
+        [
+          122,
+          "Género y destinatarios del Apocalipsis."
+        ],
+        [
+          57,
+          "Ubicá Asia Menor y el marco romano sin proyectar una situación uniforme."
+        ],
+        [
+          60,
+          "Nn. 1042–1050: esperanza de renovación."
+        ]
+      ]
+    ],
+    "47": [
+      "La unidad de la Biblia católica no exige homogeneizar sus géneros ni negar las voces históricas de Israel. La tipología cristiana se argumenta desde una conexión textual y canónica, preservando el sentido anterior. La relación con la comunidad judía no es una concesión metodológica opcional, sino un horizonte necesario para una lectura católica responsable.",
+      [
+        [
+          21,
+          "Nn. 12 y 14–16: interpretación y Testamentos."
+        ],
+        [
+          1,
+          "I y II.A: relación entre lecturas judía y cristiana."
+        ],
+        [
+          65,
+          "N. 4: reconocimiento y diálogo."
+        ],
+        [
+          74,
+          "Nn. 39–43: relación entre los Testamentos."
+        ]
+      ]
+    ],
+    "48": [
+      "El trabajo final debe permitir que otra persona compruebe lo que afirmás: pasaje delimitado, contexto, conceptos, conexión, recepción católica, bibliografía y límites. Diferenciá texto, paráfrasis y comentario, e identificá documento, autor, fecha, edición o apartado. Si no consultaste una obra completa, citá únicamente la ficha, resumen o fragmento que realmente utilizaste.",
+      [
+        [
+          101,
+          "Identificá la edición bíblica que estudiaste."
+        ],
+        [
+          104,
+          "Criterios de método para fundamentar el procedimiento."
+        ],
+        [
+          21,
+          "N. 12: relación entre investigación y lectura eclesial."
+        ],
+        [
+          1,
+          "Comparación respetuosa de recepciones."
+        ]
+      ]
+    ]
+  },
+  "supplements": {
+    "2-2": [
+      [
+        129,
+        "Debate sobre escritos y pureza ritual, no un acta de cierre del canon."
+      ]
+    ],
+    "26-6": [
+      [
+        124,
+        "Leé XVIII, 1, §§ 2–5: distinguí la descripción de fariseos, saduceos y esenios y considerá el propósito narrativo de Josefo."
+      ]
+    ],
+    "27-2": [
+      [
+        125,
+        "Descripción y ubicación documental de la Regla de la Comunidad."
+      ],
+      [
+        126,
+        "Para la recepción de Is 40,3 por la comunidad; resumen académico accesible."
+      ],
+      [
+        132,
+        "Marco interpretativo de 1QS."
+      ]
+    ],
+    "27-4": [
+      [
+        127,
+        "Sal 151: relato poético de David, su elección y victoria; no forma parte de los 150 salmos del canon católico."
+      ]
+    ],
+    "27-6": [
+      [
+        42,
+        "Identificá el Gran Rollo de Isaías; no afirmes variantes sin contrastar el manuscrito."
+      ],
+      [
+        4,
+        "Proyecto del Israel Museum: localizá 1QIsaᵃ."
+      ]
+    ],
+    "28-1": [
+      [
+        44,
+        "Avot 1,1, cadena de transmisión."
+      ]
+    ],
+    "28-2": [
+      [
+        128,
+        "Yadayim 1,1, instrucciones de purificación de manos."
+      ]
+    ],
+    "28-3": [
+      [
+        44,
+        "Avot 1,1, transmisión y enseñanza."
+      ]
+    ],
+    "28-6": [
+      [
+        44,
+        "Primer apartado."
+      ],
+      [
+        130,
+        "Segundo apartado: Torá, culto y bondad."
+      ]
+    ],
+    "32-5": [
+      [
+        131,
+        "Texto del Catecismo, nn. 2558–2565."
+      ]
+    ],
+    "33-5": [
+      [
+        123,
+        "Enseñanza sobre la bienaventuranza; para Reino, Catecismo 541–546."
+      ]
+    ],
+    "40-5": [
+      [
+        133,
+        "Nn. 683–686: introducción a la fe en el Espíritu Santo."
+      ],
+      [
+        52,
+        "Nn. 687–747: misión del Espíritu Santo."
+      ]
+    ],
+    "41-5": [
+      [
+        52,
+        "Catecismo 731–741: Espíritu y misión."
+      ]
+    ],
+    "43-5": [
+      [
+        55,
+        "Catecismo 799–801: carismas; no confundir con la sección 687–747."
+      ]
+    ],
+    "44-5": [
+      [
+        56,
+        "Catecismo 874–878: vocación y ministerio."
+      ]
+    ],
+    "48-5": [
+      [
+        104,
+        "Métodos y recepción eclesial."
+      ]
+    ],
+    "8-3": [
+      [
+        134,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "8-4": [
+      [
+        135,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "8-5": [
+      [
+        134,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "8-7": [
+      [
+        135,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "11-1": [
+      [
+        136,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "13-6": [
+      [
+        137,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "15-2": [
+      [
+        138,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "43-7": [
+      [
+        139,
+        "Cotejo de numeración: observá las equivalencias con la edición histórica."
+      ]
+    ],
+    "2-6": [
+      [
+        141,
+        "Leé las notas de Mc 16,1–8 y 16,9–20: observá por qué la historia textual es una cuestión diferente de la recepción canónica."
+      ]
+    ]
+  },
+  "supplementNotes": {
+    "Josefo, Antigüedades judías 18,1": [
+      "Historiador judío del siglo I; en el primer capítulo del libro XVIII describe el censo romano, diferentes corrientes judías y la perspectiva de cada una sobre cuestiones religiosas. La clasificación responde a su narración y a sus lectores. Observá la diferencia respecto del debate de Hch 23 sobre resurrección.",
+      124
+    ],
+    "Regla de la Comunidad 1QS VIII,12-16": [
+      "Escrito del Segundo Templo, en el que la imagen de preparar el camino del Señor en el desierto recibe una interpretación ligada a la vida y estudio de una comunidad. La relación con Is 40 permite comparar recepciones, pero no demuestra pertenencia de Juan Bautista a ese grupo. Se ofrece una síntesis didáctica, no una traducción crítica de las líneas del manuscrito.",
+      126
+    ],
+    "Sal 151 (tradición griega)": [
+      "Poema suplementario asociado con David: recuerda su condición menor entre los hermanos, su elección, la música y el enfrentamiento con Goliat. Existe en la tradición griega, fuera del canon católico de ciento cincuenta salmos; es útil para observar la diversidad textual.",
+      127
+    ],
+    "1QIsaᵃ": [
+      "El Gran Rollo de Isaías es un testigo antiguo de todo el libro, con particularidades gráficas y lecturas que deben contrastarse con ediciones críticas. Su antigüedad no convierte automáticamente cada variante en la lectura inicial. Consultá la ficha del manuscrito y diferenciá comparación de traducciones y cotejo paleográfico.",
+      42
+    ],
+    "Pirkei Avot 1,1": [
+      "La tradición rabínica presenta una cadena de transmisión que parte de Moisés y pasa por generaciones de maestros. La unidad acentúa el discernimiento judicial, la formación de discípulos y la protección de la Torá. La forma recopilada es posterior al siglo I.",
+      44
+    ],
+    "Pirkei Avot 1,1-2": [
+      "Avot 1,1 presenta la transmisión de la Torá; 1,2 vincula la enseñanza con el culto y las obras de bondad. Las máximas articulan memoria, práctica y formación. No deben tratarse como transcripción contemporánea de los debates evangélicos.",
+      130
+    ],
+    "Mishná Yadayim 1,1": [
+      "Este pasaje trata cantidades y condiciones del agua usada en la purificación ritual de las manos. Su interés al compararlo con Mc 7 es conocer una etapa de la tradición sobre pureza, distinguiendo fecha y género de cada obra.",
+      128
+    ],
+    "Catecismo 309-314": [
+      "La doctrina de la providencia no ofrece una causa simple para cada sufrimiento. Distingue el mal del bien que Dios puede suscitar y reconoce los límites de nuestra comprensión de la historia.",
+      6
+    ],
+    "Nostra aetate 4": [
+      "La declaración conciliar recuerda el vínculo espiritual entre la Iglesia y el pueblo judío, impulsa conocimiento y diálogo, y rechaza las expresiones de antisemitismo y la culpa colectiva por la pasión.",
+      65
+    ],
+    "Dei Verbum 22": [
+      "La Iglesia favorece el acceso de los fieles a la Escritura y la preparación de traducciones adecuadas, teniendo en cuenta los textos originales y la historia de las traducciones.",
+      21
+    ],
+    "Dei Verbum 19": [
+      "La constitución afirma la historicidad de los evangelios y reconoce el trabajo de los evangelistas: selección, síntesis y explicación de lo recibido conforme a las circunstancias de las Iglesias.",
+      21
+    ],
+    "Catecismo 456-483": [
+      "El misterio de la encarnación expresa que el Hijo asume verdaderamente la naturaleza humana para la salvación; la confesión distingue y une su divinidad y humanidad.",
+      46
+    ],
+    "Catecismo 535-540": [
+      "La escena del bautismo presenta el inicio de la misión pública de Jesús; las tentaciones muestran su fidelidad al Padre y su modo de realizar la misión.",
+      45
+    ],
+    "Catecismo 2558-2565": [
+      "La oración cristiana se comprende como relación viva con Dios, don e iniciativa recibida, alianza y comunión que comprometen a la persona.",
+      131
+    ],
+    "Catecismo 541-546": [
+      "Jesús inaugura el Reino y llama a la conversión y la acogida. La enseñanza mediante parábolas exige una respuesta personal; el Reino no se reduce al dominio político.",
+      45
+    ],
+    "Catecismo 1362-1377": [
+      "La Eucaristía es memorial de la Pascua y presencia sacramental de la entrega única de Cristo. El Catecismo distingue memorial, sacrificio y presencia real, sin presentar una nueva crucifixión.",
+      20
+    ],
+    "Catecismo 599-618": [
+      "La muerte de Jesús se entiende dentro del designio de salvación y de su entrega libre. La recepción creyente no elimina la responsabilidad humana ni justifica una imputación colectiva.",
+      51
+    ],
+    "Catecismo 638-658": [
+      "La resurrección constituye el centro de la fe pascual; el testimonio de los discípulos y la nueva condición del Resucitado se distinguen de un retorno a la vida mortal precedente.",
+      49
+    ],
+    "Catecismo 683-747": [
+      "La Iglesia confiesa al Espíritu Santo como Persona divina. Reconoce su acción en la revelación, la vida de Cristo, Pentecostés y la misión eclesial. El texto se distribuye en dos páginas complementarias.",
+      52,
+      133
+    ],
+    "Catecismo 731-741": [
+      "Pentecostés se interpreta en relación con el don del Espíritu, la misión y la vida de la comunidad. La acción del Espíritu reúne la diversidad y comunica la vida de Cristo.",
+      52
+    ],
+    "Catecismo 1987-2029": [
+      "La justificación y la gracia expresan iniciativa gratuita de Dios, renovación de la persona y respuesta de la libertad en la fe. Las obras no compran la gracia.",
+      66
+    ],
+    "Catecismo 799-801": [
+      "Los carismas son dones orientados al bien común y requieren discernimiento en la Iglesia. No establecen una escala de valor de las personas ni se verifican por su sola dimensión extraordinaria.",
+      55
+    ],
+    "Catecismo 874-878": [
+      "El ministerio eclesial procede de la misión de Cristo y posee un carácter de servicio. Su ejercicio se sitúa dentro de una comunión y responsabilidad concretas.",
+      56
+    ],
+    "Catecismo 1366-1367": [
+      "El memorial eucarístico hace sacramentalmente presente el único sacrificio de Cristo. Se distingue el acontecimiento histórico de la cruz del modo sacramental de su presencia.",
+      20
+    ],
+    "Catecismo 1042-1050": [
+      "La esperanza cristiana espera la consumación de la humanidad y la renovación de la creación. No conocemos el momento ni el modo exacto de esa transformación.",
+      60
+    ],
+    "Dei Verbum 14–16": [
+      "La constitución reconoce la historia de la alianza y el valor permanente del Antiguo Testamento; la relación con el Nuevo no elimina la voz propia de los textos de Israel.",
+      21
+    ],
+    "Dei Verbum 12.14-16": [
+      "Los criterios de interpretación del n. 12 incluyen géneros, contexto y unidad de la Escritura. Los nn. 14–16 sitúan el Antiguo Testamento dentro de la historia de la Revelación y su relación con Cristo.",
+      21
+    ],
+    "PCB, El pueblo judío y sus Sagradas Escrituras (2001)": [
+      "El estudio de la Comisión Bíblica examina las raíces escriturísticas del cristianismo y reconoce la legitimidad de la lectura judía en su propia tradición. Comparar no significa exigir identidad confesional.",
+      1
+    ],
+    "Dei Verbum 12": [
+      "El estudio del texto debe atender a lo que quisieron expresar los autores, a sus géneros y circunstancias, y a la unidad de toda la Escritura, tradición viva y coherencia de la fe.",
+      21
+    ]
+  }
+};

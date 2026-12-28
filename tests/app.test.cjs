@@ -16,6 +16,7 @@ const context=vm.createContext({document:doc,window:{scrollTo(){}},localStorage:
 vm.runInContext(fs.readFileSync(path.join(__dirname,"../bible-reader.js"),"utf8"),context,{filename:"bible-reader.js"});
 vm.runInContext(fs.readFileSync(path.join(__dirname,"../academic-content.js"),"utf8"),context,{filename:"academic-content.js"});
 for(const [,file] of html.matchAll(/<script src="\/(academic-module-\d+\.js)"><\/script>/g))vm.runInContext(fs.readFileSync(path.join(__dirname,"../",file),"utf8"),context,{filename:file});
+vm.runInContext(fs.readFileSync(path.join(__dirname,"../bibliography.js"),"utf8"),context,{filename:"bibliography.js"});
 vm.runInContext(source,context,{filename:"app-script.js"});
 const run=x=>vm.runInContext(x,context);
 context.URL=URL;
@@ -182,3 +183,43 @@ for(const [key,lesson] of Object.entries(context.window.RaicesAcademic.lessons))
  for(const [label,url] of lesson.sources){assert.ok(label.length>0,key+": fuente sin identificación");if(url)assert.equal(new URL(url).protocol,'https:');}
 }
 console.log("PASS: control de redundancia de preguntas y formato de referencias de las clases.");
+
+// Revisión editorial: cobertura íntegra, guías, fuentes y notas complementarias.
+const bib=context.window.RaicesBibliography;
+const sources=Object.values(bib.sources);
+assert.equal(Object.keys(bib.guides).length,48);
+assert.equal(sources.length,124);
+assert.equal(new Set(sources.map(s=>s.url)).size,sources.length);
+for(const s of sources){
+ assert.equal(new URL(s.url).protocol,'https:');
+ assert.ok(s.title&&s.note&&s.category&&s.language);
+ assert.ok(['directa','índice'].includes(s.verification));
+}
+for(const [u,guide] of Object.entries(bib.guides)){
+ assert.ok(guide[0].length>100,u);
+ assert.ok(guide[1].length>=2,u);
+ for(const [id,note] of guide[1])assert.ok(bib.sources[id]&&note,u+': '+id);
+}
+for(const list of Object.values(bib.supplements))for(const [id,note] of list)assert.ok(bib.sources[id]&&note);
+for(const [label,[note,...ids]] of Object.entries(bib.supplementNotes))assert.ok(note&&ids.length&&ids.every(id=>bib.sources[id]),label);
+const urls=new Set(sources.map(s=>s.url));
+for(const [key,l] of Object.entries(context.window.RaicesAcademic.lessons)){
+ const [u,s]=key.split('-').map(Number);
+ for(const [,url] of [...l.sources,...(context.window.RaicesAcademic.referenceSources?.[u]||[])])if(url)assert.ok(urls.has(url),key+': '+url);
+ const readKeys=l.readings.map(([ref])=>ref.split(' · ')[0]);
+ assert.equal(new Set(readKeys).size,readKeys.length,key+' lecturas repetidas');
+ for(const [ref] of l.readings)for(const other of context.window.RaicesBible.parse(ref).other)assert.ok(bib.supplementNotes[other],other);
+ run('study('+u+','+s+')');
+ const view=doc.getElementById('view').innerHTML;
+ assert.match(view,/Orientación bibliográfica de la unidad/,key);
+ for(const [ref] of l.readings)for(const other of context.window.RaicesBible.parse(ref).other)assert.ok(view.includes('lectura complementaria'),other);
+}
+run('study(1,1)');assert.match(doc.getElementById('view').innerHTML,/Orientación bibliográfica de la unidad/);
+assert.match(doc.getElementById('view').innerHTML,/retribución/);
+run('study(2,6)');assert.match(doc.getElementById('view').innerHTML,/Mc 16,9–20/);
+run('bibUnit="27";bibCategory="all";bibSearch="";setPage("biblioteca")');
+assert.match(doc.getElementById('view').innerHTML,/Bibliografía académica/);
+assert.match(run('catalogResults()'),/Septuagint/);
+assert.match(run('catalogResults()'),/Félix Torres Amat/);
+run('bibSearch="noexisteseguro"');assert.match(run('catalogResults()'),/No hay fuentes/);
+console.log('PASS: catálogo de 124 fuentes, 48 orientaciones, 336 bibliografías y referencias complementarias completas.');
